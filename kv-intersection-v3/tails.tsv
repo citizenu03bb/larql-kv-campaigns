@@ -1,0 +1,9 @@
+form	arm	ids	decoded	repeated_id
+G1	AA	3640 15305 236761 1030	""" United Kingdom. It"""	False
+G1	BB	3640 4184 236761 1030	""" United States. It"""	False
+G1	IBA	3640 4184 236761 1030	""" United States. It"""	False
+G1	IAB	3640 15305 236761 1030	""" United Kingdom. It"""	False
+H1	AA	4257 14277 236761 108	""" South Carolina.\n\n"""	False
+H1	BB	4257 39253 236761 106	""" South Dakota.<turn|>"""	False
+H1	IBA	4257 39253 236761 106	""" South Dakota.<turn|>"""	False
+H1	IAB	4257 14277 236761 106	""" South Carolina.<turn|>"""	False

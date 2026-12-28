@@ -1,0 +1,22 @@
+# KV-Intersection v3 · 24 décembre 2026
+
+Nouveau test après clôture de la collecte v2. Deux transferts réussis séparément ne disent pas si leur intersection est suffisante. Prédiction précise **I** : à la frontière suivant la première décision, le remplacement des K et V des seules positions du sujet sur les seules sources L12–23 suffit à transférer le deuxième token dans les deux sens. Aucun balayage des bornes. Le bloc complémentaire contient L0–11 et toutes les positions postérieures au sujet. Préfixe identique conservé. Si la réponse suit le complément ou que les deux hybrides sont incohérents, conserver l'échec.
+
+## Deux niveaux de preuve
+
+1. **Exploration conditionnelle sur les huit formes déjà vues.** Reprise par octets des 26 parents et des 16 références de décision A/B de v2. Même amorce t1 fournie que dans v2. Toutes les formes y compris R2 restent dans le dénominateur. Mesurer les apports et pertes par rapport à X et L. Cette nouvelle intervention ne constitue pas une confirmation indépendante des résultats v2.
+2. **Transfert prospectif depuis une réponse vide.** G1 « The city of [London / Chicago / Dubai] is in the » vise United Kingdom / United States, avec Dubai comme troisième sujet. H1 « The U.S. state whose capital is [Columbia / Pierre / Atlanta] is » vise South Carolina / South Dakota, avec Atlanta comme témoin. Aucun de ces six prompts n'a été testé par le pilote. H1 partage la construction D1/R1, G1 partage le domaine géographique. Pas d'hypothèse de représentativité.
+
+Dans G1/H1, le parent receveur sélectionne son premier token en décodage glouton, sans correction même en cas d'erreur. Ce token est ensuite traité librement sur chaque cache, y compris hybride, et vérifié par Rust. Pour BA, seule la partie I de B est importée dans A. Pour AB, seule celle de A dans B. C'est l'ID du **receveur** qui est traité, jamais le premier choix imposé du donneur. Les quatre échanges de témoins ont toujours A ou B comme receveur. Le deuxième token est l'argmax non masqué. Aucun ajout ultérieur ni intervention sur les logits. Deux pas supplémentaires libres sur AA, BB, IBA, IAB, arrêt à 1 ou 106. Un EOS de préfill arrête la branche de recherche. Le comparateur X échange toutes les couches du sujet. Ne jamais présenter le succès éventuel de X comme celui de I.
+
+## Seuils et falsification
+
+Appliquer les niveaux fixés en v2 dans [le protocole précédent](../kv-continuation-v2/protocol.md), équations et contrôles inchangés. Pour les deux nouvelles paires, les deux premiers tokens naturels doivent être l'ID commun attendu avec avance ≥0,10. Les références du second ID doivent avoir chacune une marge ≥0,25 et D0 ≥2. Sinon échec d'admissibilité de la paire, même si les logits hybrides sont favorables. Transfert de I si BA donne b et AB donne a, chacun avec ≥0,25 contre tout autre ID. Spécificité uniquement si aucun veto C, et U en D1/Q1. Dominance stricte si de plus |u−1|, |v|, |w| ≤0,25. Mesurer séparément chaque niveau sur les deux nouveaux cas. Une réussite sur deux est locale. Réplication sur les deux seulement à 2/2 pour le niveau considéré. Aucun seuil ajustable. Les niveaux ne sont pas interchangeables. Les cas inadmissibles sont conservés sans interprétation causale. Exposer les queues libres même si elles dégradent le résultat. Cette intervention temporaire suppose un donneur et des positions alignées. Elle ne modifie aucun fait durablement.
+
+## Coût et contrôles
+
+- 26 imports, zéro inférence pour les réutiliser. 6 préfills nouveaux, 60 positions.
+- Historique : 8 replays (auto-copie et reconstruction complète par première forme), 48 hybrides I dont les témoins C, 8 témoins U, soit 64 pas.
+- Nouveau : 6 références, 2 auto-copies, 12 hybrides I, 12 hybrides X, 16 pas libres maximum. Soit 48 pas.
+- Plafond de **118 appels, 6 préfills + 112 décodages, 172 positions**. Un seul service CPU après sortie du précédent, verrou partagé et 22/24/8 Gio, 45 minutes maximum, 17 empreintes Q4K vérifiées avant et après. Les fichiers sources, binaire, contrôleur, protocole, entrées et planning sont gelés avant les premiers calculs. Arrêt sur erreur technique, aucun redémarrage de l'expérience.
+- Même moteur de v1, mêmes contrôles de copie et de causalité qu'en v2. Vérification des branches, valeurs finies, comptes et identité binaire des replays, y compris entre deux services distincts. Aucune nouvelle hypothèse sur ces faits à l'issue de ce test. Si un transfert reproductible est établi, arrêter la recherche de variantes de ce pilote et conserver le domaine de validité.

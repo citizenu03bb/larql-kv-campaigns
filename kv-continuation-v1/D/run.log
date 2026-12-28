@@ -1,0 +1,7 @@
+Running as unit: larql-kvc-d-a9abdb2524.service; invocation ID: d5774c2af70b45038e5db42b89866a83
+D STOP_T1 6
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 2min 517ms
+             CPU time consumed: 2min 43.933s
+                   Memory peak: 20.8G (swap: 5G)

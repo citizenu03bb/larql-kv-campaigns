@@ -1,0 +1,12 @@
+{
+  "rc": 0,
+  "elapsed": 1358.0708054290008,
+  "after": {
+    "time": 1798094929.6500864,
+    "memory_kib": {
+      "MemAvailable": 28182264,
+      "SwapFree": 12392632
+    },
+    "heavy": []
+  }
+}

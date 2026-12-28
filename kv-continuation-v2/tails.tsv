@@ -1,0 +1,33 @@
+form	arm	ids	decoded	repeated_id
+D1	AA	1799 15766 236761 106	""" New Jersey.<turn|>"""	False
+D1	BB	1799 46051 236761 106	""" New Hampshire.<turn|>"""	False
+D1	XBA	1799 46051 236761 106	""" New Hampshire.<turn|>"""	False
+D1	XAB	1799 15766 236761 106	""" New Jersey.<turn|>"""	False
+D2	AA	1799 15766 236761 108	""" New Jersey.\n\n"""	False
+D2	BB	1799 46051 236761 108	""" New Hampshire.\n\n"""	False
+D2	XBA	1799 46051 236761 108	""" New Hampshire.\n\n"""	False
+D2	XAB	1799 15766 236761 108	""" New Jersey.\n\n"""	False
+Q1	AA	5054 22424 236761 108	""" San Juan.\n\n"""	False
+Q1	BB	5054 25120 236761 108	""" San José.\n\n"""	False
+Q1	XBA	5054 25120 236761 108	""" San José.\n\n"""	False
+Q1	XAB	5054 22424 236761 108	""" San Juan.\n\n"""	False
+Q2	AA	5054 22424 236761 108	""" San Juan.\n\n"""	False
+Q2	BB	5054 25120 236761 108	""" San José.\n\n"""	False
+Q2	XBA	5054 25120 236761 108	""" San José.\n\n"""	False
+Q2	XAB	5054 22424 236761 108	""" San Juan.\n\n"""	False
+R1	AA	4695 14277 236761 106	""" North Carolina.<turn|>"""	False
+R1	BB	4695 39253 236761 108	""" North Dakota.\n\n"""	False
+R1	XBA	4695 39253 236761 108	""" North Dakota.\n\n"""	False
+R1	XAB	4695 14277 236761 108	""" North Carolina.\n\n"""	False
+R2	AA	4695 14277 236761 108	""" North Carolina.\n\n"""	False
+R2	BB	4695 14277 236761 108	""" North Carolina.\n\n"""	False
+R2	XBA	4695 39253 236761 108	""" North Dakota.\n\n"""	False
+R2	XAB	4695 14277 236761 108	""" North Carolina.\n\n"""	False
+S1	AA	4257 7959 236761 106	""" South Africa.<turn|>"""	False
+S1	BB	4257 15400 236761 106	""" South Korea.<turn|>"""	False
+S1	XBA	4257 15400 236761 106	""" South Korea.<turn|>"""	False
+S1	XAB	4257 7959 236761 106	""" South Africa.<turn|>"""	False
+S2	AA	4257 7959 236761 1030	""" South Africa. It"""	False
+S2	BB	4257 15400 236761 1030	""" South Korea. It"""	False
+S2	XBA	4257 15400 236761 1030	""" South Korea. It"""	False
+S2	XAB	4257 7959 236761 1030	""" South Africa. It"""	False

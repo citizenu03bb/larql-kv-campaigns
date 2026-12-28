@@ -1,0 +1,103 @@
+{
+  "steps": 491,
+  "jobs": 91,
+  "seconds": 1325.1056647320074,
+  "methods": {
+    "B": {
+      "reference_ok": [
+        "P",
+        "T",
+        "N"
+      ],
+      "moved": [],
+      "kept": [
+        "P",
+        "T",
+        "N"
+      ],
+      "selective_before_tail_review": false
+    },
+    "J": {
+      "reference_ok": [
+        "P",
+        "T",
+        "N"
+      ],
+      "moved": [
+        "P",
+        "T",
+        "N",
+        "M"
+      ],
+      "kept": [],
+      "selective_before_tail_review": false
+    },
+    "C": {
+      "reference_ok": [
+        "P",
+        "T",
+        "N",
+        "U"
+      ],
+      "moved": [],
+      "kept": [
+        "P",
+        "T",
+        "N",
+        "U"
+      ],
+      "selective_before_tail_review": false
+    },
+    "X": {
+      "reference_ok": [
+        "P",
+        "T",
+        "N",
+        "U"
+      ],
+      "moved": [
+        "P",
+        "T"
+      ],
+      "kept": [
+        "N",
+        "U"
+      ],
+      "selective_before_tail_review": false
+    },
+    "I": {
+      "reference_ok": [
+        "P",
+        "T",
+        "N",
+        "U"
+      ],
+      "moved": [
+        "P",
+        "T"
+      ],
+      "kept": [
+        "N",
+        "U"
+      ],
+      "selective_before_tail_review": false
+    },
+    "V": {
+      "reference_ok": [
+        "P",
+        "T",
+        "N",
+        "U"
+      ],
+      "moved": [
+        "P",
+        "T"
+      ],
+      "kept": [
+        "N",
+        "U"
+      ],
+      "selective_before_tail_review": false
+    }
+  }
+}

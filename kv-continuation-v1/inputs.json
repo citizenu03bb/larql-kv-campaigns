@@ -1,0 +1,389 @@
+[
+  {
+    "phase": "D",
+    "form": "F1",
+    "role": "A",
+    "prompt": "The U.S. state whose capital is Trenton is",
+    "ids": [
+      2,
+      818,
+      749,
+      236761,
+      236773,
+      236761,
+      1883,
+      5769,
+      5279,
+      563,
+      134364,
+      563
+    ],
+    "i": 10,
+    "j": 11,
+    "target": [
+      1799,
+      15766
+    ],
+    "t": 1799
+  },
+  {
+    "phase": "D",
+    "form": "F1",
+    "role": "B",
+    "prompt": "The U.S. state whose capital is Concord is",
+    "ids": [
+      2,
+      818,
+      749,
+      236761,
+      236773,
+      236761,
+      1883,
+      5769,
+      5279,
+      563,
+      56380,
+      563
+    ],
+    "i": 10,
+    "j": 11,
+    "target": [
+      1799,
+      46051
+    ],
+    "t": 1799
+  },
+  {
+    "phase": "D",
+    "form": "F1",
+    "role": "C",
+    "prompt": "The U.S. state whose capital is Albany is",
+    "ids": [
+      2,
+      818,
+      749,
+      236761,
+      236773,
+      236761,
+      1883,
+      5769,
+      5279,
+      563,
+      61773,
+      563
+    ],
+    "i": 10,
+    "j": 11,
+    "target": [
+      1799,
+      3773
+    ],
+    "t": 1799
+  },
+  {
+    "phase": "D",
+    "form": "F2",
+    "role": "A",
+    "prompt": "In the United States, Trenton is the capital of",
+    "ids": [
+      2,
+      902,
+      506,
+      3640,
+      4184,
+      236764,
+      134364,
+      563,
+      506,
+      5279,
+      529
+    ],
+    "i": 6,
+    "j": 7,
+    "target": [
+      1799,
+      15766
+    ],
+    "t": 1799
+  },
+  {
+    "phase": "D",
+    "form": "F2",
+    "role": "B",
+    "prompt": "In the United States, Concord is the capital of",
+    "ids": [
+      2,
+      902,
+      506,
+      3640,
+      4184,
+      236764,
+      56380,
+      563,
+      506,
+      5279,
+      529
+    ],
+    "i": 6,
+    "j": 7,
+    "target": [
+      1799,
+      46051
+    ],
+    "t": 1799
+  },
+  {
+    "phase": "D",
+    "form": "F2",
+    "role": "C",
+    "prompt": "In the United States, Albany is the capital of",
+    "ids": [
+      2,
+      902,
+      506,
+      3640,
+      4184,
+      236764,
+      61773,
+      563,
+      506,
+      5279,
+      529
+    ],
+    "i": 6,
+    "j": 7,
+    "target": [
+      1799,
+      3773
+    ],
+    "t": 1799
+  },
+  {
+    "phase": "D",
+    "form": "F1",
+    "role": "U",
+    "prompt": "The U.S. state whose capital is Austin is",
+    "ids": [
+      2,
+      818,
+      749,
+      236761,
+      236773,
+      236761,
+      1883,
+      5769,
+      5279,
+      563,
+      24278,
+      563
+    ],
+    "i": 10,
+    "j": 11,
+    "target": [
+      9539
+    ],
+    "t": 1799
+  },
+  {
+    "phase": "D",
+    "form": "N",
+    "role": "N",
+    "prompt": "The name of the U.S. state is",
+    "ids": [
+      2,
+      818,
+      1463,
+      529,
+      506,
+      749,
+      236761,
+      236773,
+      236761,
+      1883,
+      563
+    ],
+    "i": 0,
+    "j": 0,
+    "target": [],
+    "t": 1799
+  },
+  {
+    "phase": "Q",
+    "form": "F1",
+    "role": "A",
+    "prompt": "The capital of Puerto Rico is",
+    "ids": [
+      2,
+      818,
+      5279,
+      529,
+      34499,
+      43008,
+      563
+    ],
+    "i": 4,
+    "j": 6,
+    "target": [
+      5054,
+      22424
+    ],
+    "t": 5054
+  },
+  {
+    "phase": "Q",
+    "form": "F1",
+    "role": "B",
+    "prompt": "The capital of Costa Rica is",
+    "ids": [
+      2,
+      818,
+      5279,
+      529,
+      25796,
+      50325,
+      563
+    ],
+    "i": 4,
+    "j": 6,
+    "target": [
+      5054,
+      25120
+    ],
+    "t": 5054
+  },
+  {
+    "phase": "Q",
+    "form": "F1",
+    "role": "C",
+    "prompt": "The capital of El Salvador is",
+    "ids": [
+      2,
+      818,
+      5279,
+      529,
+      2876,
+      43644,
+      563
+    ],
+    "i": 4,
+    "j": 6,
+    "target": [
+      5054,
+      43644
+    ],
+    "t": 5054
+  },
+  {
+    "phase": "Q",
+    "form": "F2",
+    "role": "A",
+    "prompt": "In Puerto Rico, the capital city is",
+    "ids": [
+      2,
+      902,
+      34499,
+      43008,
+      236764,
+      506,
+      5279,
+      3207,
+      563
+    ],
+    "i": 2,
+    "j": 4,
+    "target": [
+      5054,
+      22424
+    ],
+    "t": 5054
+  },
+  {
+    "phase": "Q",
+    "form": "F2",
+    "role": "B",
+    "prompt": "In Costa Rica, the capital city is",
+    "ids": [
+      2,
+      902,
+      25796,
+      50325,
+      236764,
+      506,
+      5279,
+      3207,
+      563
+    ],
+    "i": 2,
+    "j": 4,
+    "target": [
+      5054,
+      25120
+    ],
+    "t": 5054
+  },
+  {
+    "phase": "Q",
+    "form": "F2",
+    "role": "C",
+    "prompt": "In El Salvador, the capital city is",
+    "ids": [
+      2,
+      902,
+      2876,
+      43644,
+      236764,
+      506,
+      5279,
+      3207,
+      563
+    ],
+    "i": 2,
+    "j": 4,
+    "target": [
+      5054,
+      43644
+    ],
+    "t": 5054
+  },
+  {
+    "phase": "Q",
+    "form": "F1",
+    "role": "U",
+    "prompt": "The capital of New Zealand is",
+    "ids": [
+      2,
+      818,
+      5279,
+      529,
+      1799,
+      17564,
+      563
+    ],
+    "i": 4,
+    "j": 6,
+    "target": [
+      52587
+    ],
+    "t": 5054
+  },
+  {
+    "phase": "Q",
+    "form": "N",
+    "role": "N",
+    "prompt": "The name of the capital city is",
+    "ids": [
+      2,
+      818,
+      1463,
+      529,
+      506,
+      5279,
+      3207,
+      563
+    ],
+    "i": 0,
+    "j": 0,
+    "target": [],
+    "t": 5054
+  }
+]

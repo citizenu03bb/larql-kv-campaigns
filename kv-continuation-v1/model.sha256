@@ -1,0 +1,17 @@
+71f906c9effc2dbc06df38482ffa6654409c611a2647936d27dba79ae3330410  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/attn_weights_kquant.bin
+27ce751f025016fab13f367a25e3f8a541460a262dbe8a79f98807b4d79d1897  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/attn_weights_kquant_manifest.json
+33204f1acb5bd0002713e16a593847f24ceeafe711ed88bda2a352dc996a3373  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/chat_template.jinja
+10713e674477d40c69baf55137758f3bede0e7ead765c474ba1d577355099c4c  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/down_features_kquant.bin
+e038cd471988389b45b817a04afbc52b836f07214f0107818ea93e1dbd142718  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/down_features_kquant_manifest.json
+05d9e327154c8a2482d237cac07f680b7603faea3c035ff935b6007dee3d56d3  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/down_meta.bin
+0c6dfaaeb399afef0982fa32b7bbe2ef6ce9e46e3c63f4efc00395eac6e4868a  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/embeddings.bin
+5c6c309d8e46cadb1889aaa2a6afa7f6ac59840c0b7a29311a3bcec04b562d5d  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/gate_vectors.bin
+d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/generation_config.json
+7c2f11694efcb76fb5ba9d37f6a175a281c97d171f309340bdc774dced47c89b  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/index.json
+68eb6b896a763de3e9567fd1b2a668a28bde4ab302e648c9ec17f270ee1c14d8  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/interleaved_kquant.bin
+8e5fb719c71f3900a8273a0bf0cd8f90707b93b34a708b4b187d253b470512a1  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/interleaved_kquant_manifest.json
+e465d21094296f8864f60efb8ec3843edb7e76737c6661bb0ed3b40a3b66ad58  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/norms.bin
+c4e575d99fc50ce72a7ec90426c564b00d8cf9342fbe0fc2307b57eb6d3605d0  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/ple_weights.bin
+cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/tokenizer.json
+90c3a3ba5bf53818383a58e1a776cbcacd2a038d4812eaa373e1522f2d06f3df  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/tokenizer_config.json
+0e903431ebfdd7f85358ad99c6ed876ac22618a377ad0985958e274b2a83866d  /mnt/models/larql-vindexes/gemma-4-e4b-upstream-20260811-q4k.vindex/weight_manifest.json

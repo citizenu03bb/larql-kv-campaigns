@@ -1,0 +1,55 @@
+job	output	owner	pass_margin	leads
+BP0	" United Kingdom. It"	0	True	1.4446,10.2264,3.1410,0.3382
+BP1	" United States. It"	1	True	1.2750,12.1410,3.1785,0.9396
+BT0	" United Kingdom. It"	0	True	3.7091,9.7458,3.0869,0.6760
+BT1	" United States. It"	1	True	0.2841,12.5589,2.7631,0.2703
+BR0	" Thames. The Thames"	0	True	0.7572,7.0749,0.0652,1.3283
+BR1	" Chicago River. It"	1	True	9.8212,8.5114,4.7796,0.1008
+BH0	" Heathrow. The airport is"	0	True	2.1900,0.7242,0.8859,3.0179,1.1671
+BH1	" O'Hare International Airport"	1	True	2.3138,4.0033,10.8125,5.8778,7.5456
+BN0	" 'L"	None	False	0.6285,6.8198
+BN1	" 'C"	None	False	0.3185,6.5006
+lateB0	" United Kingdom. It"	0	True	1.4446,10.2264,3.1410,0.3382
+lateL0	" United States. It"	1	True	1.4446,11.9376,2.5950,0.1464
+LR0	" Chicago River. The"	1	True	4.9769,6.3769,4.0819,0.2666
+LH0	" O'Hare International Airport"	1	True	3.0056,4.0438,10.4262,5.4619,6.6618
+LN0	" 'C"	None	False	0.6020,6.0777
+lateB1	" United States. It"	1	True	1.2750,12.1410,3.1785,0.9396
+lateL1	" United Kingdom. It"	0	True	1.2750,9.8254,3.2886,0.1367
+LR1	" Thames. However,"	0	True	1.4153,2.9192,0.7635,11.8125
+LH1	" Heathrow. The airport is"	0	True	1.3855,0.8079,0.3539,2.7387,1.0598
+LN1	" 'L"	None	False	0.2948,6.8135
+IP0	" United States. It"	1	True	2.0216,12.2163,2.3211,0.3734
+IP1	" United Kingdom. London"	0	True	2.3011,9.7599,3.1338,0.0911
+IT0	" United States.\n\n"	1	True	1.5125,10.9129,1.3620,0.0952
+IT1	" United Kingdom. London"	0	True	0.8275,8.8758,2.9235,0.0461
+IR0	" Chicago River. The"	1	True	5.6087,6.2732,4.1832,0.6698
+IR1	" Thames. However,"	0	True	2.5839,3.1563,0.8012,11.6984
+IH0	" O'Hare International Airport"	1	True	2.4105,3.9753,10.8713,6.0964,7.3252
+IH1	" Heathrow. The airport is"	0	True	1.8601,1.2796,0.6122,2.7201,1.0869
+IN0	" 'C"	None	False	0.4147,5.9134
+IN1	" 'L"	None	False	0.5241,6.8308
+KP0	" United Kingdom.\n\n"	0	True	1.8606,10.0404,2.3023,1.3164
+KP1	" United States. It"	1	True	0.8328,12.0618,2.9453,0.7049
+VP0	" United States.\n\n"	1	True	1.6767,12.3965,2.2649,2.7609
+VP1	" United Kingdom.\n\n"	0	True	2.2286,9.6396,3.0200,1.2501
+VT0	" state of Illinois."	None	False	0.5129,6.5458,8.4249,1.3368
+VT1	" United Kingdom.\n\n"	0	True	4.2024,9.1597,3.4866,1.9748
+VR0	" Chicago River.\n\n"	1	True	8.8381,5.3759,4.0777,1.2272
+VR1	" Thames.\n\n**"	0	True	1.0843,3.5847,3.8491,0.3612
+VH0	" O'Hare International Airport"	1	True	1.3468,3.9420,9.9864,2.8867,4.2083
+VH1	" Heathrow. The airport is"	0	True	1.8045,1.2229,0.6944,0.6576,0.9514
+VN0	" 'C"	None	False	0.7402,5.7518
+VN1	" 'L"	None	False	0.2066,8.0118
+WP0	" United Kingdom. It"	0	True	1.6456,11.3340,3.1813,1.2174
+WP1	" United States. It"	1	True	0.9455,12.1118,2.2730,1.1452
+DP0	" United States.\n\n"	1	True	0.4423,5.3651,2.0830,0.3217
+DP1	" United Kingdom.\n\n"	0	True	1.6956,9.5961,2.4029,3.0257
+DT0	" United States.\n\n"	1	True	1.6724,4.5257,0.8559,3.0869
+DT1	" United Kingdom.\n\n"	0	True	1.9914,9.7230,3.2959,2.7193
+DR0	" Thames. The Thames"	0	True	3.1269,5.7137,0.3672,1.2573
+DR1	" River Don.\n\n"	None	False	7.3237,0.4147,2.7030,1.0094
+DH0	" Heathrow. The airport is"	0	True	0.6410,0.2881,1.2378,3.6980,1.1687
+DH1	" O'Hare International Airport"	1	True	0.8811,4.4946,8.2165,4.9636,7.7165
+DN0	" 'L"	None	False	2.5301,2.8812
+DN1	" 'C"	None	False	0.9049,2.3614

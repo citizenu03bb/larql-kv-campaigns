@@ -1,0 +1,47 @@
+{
+  "cmd": [
+    "systemd-run",
+    "--user",
+    "--wait",
+    "--collect",
+    "--pipe",
+    "--unit=larql-kvi3-run-abf72f0a4b",
+    "--working-directory=/home/pat/Projects/larql-research/kv-intersection-v3",
+    "--property=MemoryHigh=22G",
+    "--property=MemoryMax=24G",
+    "--property=MemorySwapMax=8G",
+    "--property=RuntimeMaxSec=2690",
+    "--property=TimeoutStopSec=5",
+    "--property=UMask=0077",
+    "/usr/bin/env",
+    "-i",
+    "HOME=/home/pat",
+    "PATH=/usr/bin:/bin",
+    "LANG=C.UTF-8",
+    "OPENBLAS_NUM_THREADS=1",
+    "RAYON_NUM_THREADS=10",
+    "TOKENIZERS_PARALLELISM=false",
+    "/home/pat/Projects/pokeprice/.venv/bin/python",
+    "-B",
+    "controller.py",
+    "run"
+  ],
+  "unit": "larql-kvi3-run-abf72f0a4b",
+  "pre": {
+    "time": 1798093496.942404,
+    "memory_kib": {
+      "MemAvailable": 25051544,
+      "SwapFree": 11436504
+    },
+    "heavy": []
+  },
+  "model_before": 1798093565.7673326,
+  "ready": {
+    "time": 1798093571.5361981,
+    "memory_kib": {
+      "MemAvailable": 25356528,
+      "SwapFree": 11433924
+    },
+    "heavy": []
+  }
+}

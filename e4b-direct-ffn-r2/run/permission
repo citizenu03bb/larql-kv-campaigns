@@ -1,0 +1,47 @@
+{
+  "cmd": [
+    "systemd-run",
+    "--user",
+    "--wait",
+    "--collect",
+    "--pipe",
+    "--unit=larql-ffnr2-run-a063ce5e07",
+    "--working-directory=/home/pat/Projects/larql-research/e4b-direct-ffn-r2",
+    "--property=MemoryHigh=22G",
+    "--property=MemoryMax=24G",
+    "--property=MemorySwapMax=8G",
+    "--property=RuntimeMaxSec=1790",
+    "--property=TimeoutStopSec=5",
+    "--property=UMask=0077",
+    "/usr/bin/env",
+    "-i",
+    "HOME=/home/pat",
+    "PATH=/usr/bin:/bin",
+    "LANG=C.UTF-8",
+    "OPENBLAS_NUM_THREADS=1",
+    "RAYON_NUM_THREADS=10",
+    "TOKENIZERS_PARALLELISM=false",
+    "/home/pat/Projects/pokeprice/.venv/bin/python",
+    "-B",
+    "controller.py",
+    "run"
+  ],
+  "unit": "larql-ffnr2-run-a063ce5e07",
+  "pre": {
+    "time": 1798455650.776843,
+    "memory_kib": {
+      "MemAvailable": 27125736,
+      "SwapFree": 8098928
+    },
+    "heavy": []
+  },
+  "model_before": 1798455718.9834995,
+  "ready": {
+    "time": 1798455731.596213,
+    "memory_kib": {
+      "MemAvailable": 27099420,
+      "SwapFree": 8209208
+    },
+    "heavy": []
+  }
+}

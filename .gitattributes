@@ -1,0 +1,2 @@
+# Manifests record exact bytes: never convert line endings.
+* -text

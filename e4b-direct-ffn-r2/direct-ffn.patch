@@ -1,0 +1,282 @@
+--- a/crates/larql-compute/src/kquant_forward/cached.rs
++++ b/crates/larql-compute/src/kquant_forward/cached.rs
+@@ -235,6 +235,155 @@
+     cache: &mut CpuKvCache,
+     abs_position: usize,
+ ) -> Option<(Array2<f32>, CachedTimings)> {
++    decode_step_impl::<false>(weights, token_id, index, cache, abs_position, None)
++}
++
++/// Opt-in dense CPU decode using the prefill FFN kernels with staged attention.
++/// This preserves shared KV reads and PLE, but changes floating point results.
++/// Reject unsupported slabs before changing the cache. Use the original entry
++/// point for overlays or matched M2b runs.
++pub fn predict_kquant_decode_step_quant_ffn(
++    weights: &ModelWeights,
++    token_id: u32,
++    index: &dyn crate::KvIndex,
++    cache: &mut CpuKvCache,
++    abs_position: usize,
++) -> Option<(Array2<f32>, CachedTimings)> {
++    quant_ffn_layout(weights, index)?;
++    decode_step_impl::<true>(weights, token_id, index, cache, abs_position, None)
++}
++
++fn quant_ffn_layout(weights: &ModelWeights, index: &dyn crate::KvIndex) -> Option<usize> {
++    const BLOCK: usize = larql_models::quant::ggml::K_QUANT_BLOCK_ELEMS;
++    if !supports_cached_decode(weights)
++        || weights.hidden_size == 0
++        || !weights.hidden_size.is_multiple_of(BLOCK)
++        || std::env::var_os("M2B_LAYER").is_some()
++    {
++        return None;
++    }
++    let mut total = 0_usize;
++    for layer in 0..weights.num_layers {
++        let dim = index.num_features(layer);
++        if dim == 0 || !dim.is_multiple_of(BLOCK) || index.ffn_row_overrides(layer).is_some() {
++            return None;
++        }
++        let arch = &weights.arch;
++        let head_dim = arch.head_dim_for_layer(layer);
++        let q = arch.num_q_heads_for_layer(layer).checked_mul(head_dim)?;
++        let kv = arch.num_kv_heads_for_layer(layer).checked_mul(head_dim)?;
++        let hidden = weights.hidden_size;
++        let attn = index.attn_kquant_layer_data(layer)?;
++        for ((bytes, fmt), (rows, cols)) in
++            attn.iter()
++                .zip([(q, hidden), (kv, hidden), (kv, hidden), (hidden, q)])
++        {
++            if rows == 0
++                || cols == 0
++                || !cols.is_multiple_of(BLOCK)
++                || !matches!(*fmt, "Q4_K" | "Q6_K")
++                || crate::QuantFormat::from_registry_tag(fmt)?.packed_matrix_bytes(rows, cols)?
++                    != bytes.len()
++            {
++                return None;
++            }
++            total = total.checked_add(rows.checked_mul(cols)?.checked_mul(4)?)?;
++        }
++        let slices = index.interleaved_kquant_layer_data(layer)?;
++        for ((bytes, fmt), (rows, cols)) in slices.iter().zip([
++            (dim, weights.hidden_size),
++            (dim, weights.hidden_size),
++            (weights.hidden_size, dim),
++        ]) {
++            if !matches!(*fmt, "Q4_K" | "Q6_K")
++                || crate::QuantFormat::from_registry_tag(fmt)?.packed_matrix_bytes(rows, cols)?
++                    != bytes.len()
++            {
++                return None;
++            }
++        }
++    }
++    Some(total)
++}
++
++/// Immutable f32 attention projections tied to one dense model and index.
++/// The caller owns each sequence's KV history separately. Only the FFN
++/// uses the quantized matmul kernel. No global cache or persistent writes.
++pub struct PreparedQuantFfnDecode<'a> {
++    weights: &'a ModelWeights,
++    index: &'a dyn crate::KvIndex,
++    attention: Vec<larql_models::DequantScratch>,
++    tensor_bytes: usize,
++}
++
++impl<'a> PreparedQuantFfnDecode<'a> {
++    /// Cap covers matrix payloads, excluding allocation overhead and temporary
++    /// dequant buffers. Check the full layout and size before allocating any.
++    pub fn new(
++        weights: &'a ModelWeights,
++        index: &'a dyn crate::KvIndex,
++        max_tensor_bytes: usize,
++    ) -> Option<Self> {
++        let tensor_bytes = quant_ffn_layout(weights, index)?;
++        if tensor_bytes > max_tensor_bytes {
++            return None;
++        }
++        let mut attention = Vec::with_capacity(weights.num_layers);
++        for layer in 0..weights.num_layers {
++            let mut slot = larql_models::DequantScratch::new();
++            insert_q4k_attn_tensors(&mut slot, weights, index, layer).ok()?;
++            attention.push(slot);
++        }
++        let actual: usize = attention
++            .iter()
++            .flat_map(|m| m.values())
++            .map(|x| x.len() * 4)
++            .sum();
++        if actual != tensor_bytes {
++            return None;
++        }
++        Some(Self {
++            weights,
++            index,
++            attention,
++            tensor_bytes,
++        })
++    }
++
++    /// Retained f32 matrix payload, in bytes.
++    pub fn tensor_bytes(&self) -> usize {
++        self.tensor_bytes
++    }
++
++    /// Decode one token. Preparation is outside the returned step timings.
++    pub fn step(
++        &self,
++        token_id: u32,
++        cache: &mut CpuKvCache,
++        abs_position: usize,
++    ) -> Option<(Array2<f32>, CachedTimings)> {
++        if std::env::var_os("M2B_LAYER").is_some() {
++            return None;
++        }
++        decode_step_impl::<true>(
++            self.weights,
++            token_id,
++            self.index,
++            cache,
++            abs_position,
++            Some(&self.attention),
++        )
++    }
++}
++
++fn decode_step_impl<const DIRECT_FFN: bool>(
++    weights: &ModelWeights,
++    token_id: u32,
++    index: &dyn crate::KvIndex,
++    cache: &mut CpuKvCache,
++    abs_position: usize,
++    attention: Option<&[larql_models::DequantScratch]>,
++) -> Option<(Array2<f32>, CachedTimings)> {
+     let num_layers = weights.num_layers;
+     if cache.len() != num_layers {
+         return None;
+@@ -247,12 +396,20 @@
+     let ple_inputs = precompute_per_layer_inputs(weights, &h, &[token_id]);
+ 
+     for layer in 0..num_layers {
+-        let t0 = std::time::Instant::now();
+-        let inserted = insert_q4k_layer_tensors(&mut scratch, weights, index, layer)
++        let (inserted, active) = if let Some(prepared) = attention {
++            (Vec::new(), &prepared[layer])
++        } else {
++            let t0 = std::time::Instant::now();
++            let inserted = if DIRECT_FFN {
++                insert_q4k_attn_tensors(&mut scratch, weights, index, layer)
++            } else {
++                insert_q4k_layer_tensors(&mut scratch, weights, index, layer)
++            }
+             .unwrap_or_else(|err| panic!("{err}"));
+-        timings.dequant_ms += t0.elapsed().as_secs_f64() * 1000.0;
+-
+-        let view = larql_models::WeightsView::with_scratch(weights, &scratch);
++            timings.dequant_ms += t0.elapsed().as_secs_f64() * 1000.0;
++            (inserted, &scratch)
++        };
++        let view = larql_models::WeightsView::with_scratch(weights, active);
+         let h_post_attn = if let Some(source) = weights.arch.kv_shared_source_layer(layer) {
+             let shared_kv = cache.get(source).and_then(Option::as_ref)?;
+             run_attention_block_decode_step_shared_backend(
+@@ -281,7 +438,7 @@
+         if matched {
+             eprintln!("M2B_KERNEL {layer} {}", index.ffn_row_overrides(layer).is_some());
+         }
+-        let h_post_ffn = if matched || index.ffn_row_overrides(layer).is_some() {
++        let h_post_ffn = if DIRECT_FFN || matched || index.ffn_row_overrides(layer).is_some() {
+             let ffn = crate::ffn::Q4kMatmulFfn { weights, index };
+             run_ffn(weights, &h_post_attn, layer, &ffn, false).0
+         } else {
+--- a/crates/larql-compute/src/kquant_forward/cached/tests.rs
++++ b/crates/larql-compute/src/kquant_forward/cached/tests.rs
+@@ -535,3 +535,71 @@
+ fn vec_to_2d_row_handles_the_empty_vector() {
+     assert_eq!(vec_to_2d_row(Vec::new()).shape(), &[1, 0]);
+ }
++
++#[test]
++fn quant_ffn_decode_tracks_prefill_and_rejects_bad_slabs_before_writes() {
++    let weights = make_test_q4k_weights_rope_scaled();
++    let idx = make_q4k_fixture_index(&weights);
++    let split = AGREEMENT_TOKENS.len() - 1;
++    let token = AGREEMENT_TOKENS[split];
++    let (full, _, _) = predict_kquant_prefill(&weights, &AGREEMENT_TOKENS, &idx);
++    let (_, mut cache, _) = predict_kquant_prefill(&weights, &AGREEMENT_TOKENS[..split], &idx);
++    let before = cache.clone();
++    for dim in [
++        weights.intermediate_size - 1,
++        weights.intermediate_size + 256,
++    ] {
++        let bad = RestatedIntermediate {
++            inner: &idx,
++            intermediate: dim,
++        };
++        assert!(
++            predict_kquant_decode_step_quant_ffn(&weights, token, &bad, &mut cache, split)
++                .is_none()
++        );
++        assert_eq!(cache, before);
++    }
++    let (decoded, _) =
++        predict_kquant_decode_step_quant_ffn(&weights, token, &idx, &mut cache, split)
++            .expect("quant FFN accepted");
++    let err = rel_l2(&decoded, &last_row(&full));
++    assert!(err < STAGED_DECODE_AGREEMENT_BAR, "relative error {err}");
++    for (old, new) in before.iter().zip(&cache) {
++        let (k, v) = new.as_ref().unwrap();
++        let (ok, ov) = old.as_ref().unwrap();
++        assert_eq!(k.nrows(), split + 1);
++        assert_eq!(v.nrows(), split + 1);
++        assert_eq!(k.slice(ndarray::s![..split, ..]), ok.view());
++        assert_eq!(v.slice(ndarray::s![..split, ..]), ov.view());
++    }
++}
++
++#[test]
++fn prepared_quant_ffn_is_exact_across_two_independent_sequences() {
++    let weights = make_test_q4k_weights_rope_scaled();
++    let idx = make_q4k_fixture_index(&weights);
++    let decoder = PreparedQuantFfnDecode::new(&weights, &idx, usize::MAX).unwrap();
++    let size = decoder.tensor_bytes();
++    assert!(size > 0);
++    assert!(PreparedQuantFfnDecode::new(&weights, &idx, size - 1).is_none());
++    for begin in [0, 2] {
++        let (_, mut streamed, _) =
++            predict_kquant_prefill(&weights, &AGREEMENT_TOKENS[begin..6], &idx);
++        let mut prepared = streamed.clone();
++        for (off, &token) in AGREEMENT_TOKENS[6..].iter().enumerate() {
++            let pos = 6 - begin + off;
++            let (a, _) =
++                predict_kquant_decode_step_quant_ffn(&weights, token, &idx, &mut streamed, pos)
++                    .unwrap();
++            let (b, timing) = decoder.step(token, &mut prepared, pos).unwrap();
++            assert_eq!(timing.dequant_ms, 0.);
++            assert_eq!(a.mapv(f32::to_bits), b.mapv(f32::to_bits));
++            for (prev, new) in streamed.iter().zip(&prepared) {
++                let (k, v) = prev.as_ref().unwrap();
++                let (x, y) = new.as_ref().unwrap();
++                assert_eq!(k.mapv(f32::to_bits), x.mapv(f32::to_bits));
++                assert_eq!(v.mapv(f32::to_bits), y.mapv(f32::to_bits));
++            }
++        }
++    }
++}
+--- a/crates/larql-compute/src/kquant_forward/mod.rs
++++ b/crates/larql-compute/src/kquant_forward/mod.rs
+@@ -24,9 +24,9 @@
+     attention_decode_step_native, ffn_decode_step_native, fused_decode_step,
+     fused_decode_step_with_state, fused_decode_step_with_state_masked, fused_prefill,
+     predict_kquant_decode_step, predict_kquant_decode_step_direct,
+-    predict_kquant_decode_step_direct_with_state, predict_kquant_prefill,
+-    predict_kquant_prefill_with_state, supports_cached_decode, supports_direct_matvec_decode,
+-    CachedTimings, CpuKvCache,
++    predict_kquant_decode_step_direct_with_state, predict_kquant_decode_step_quant_ffn,
++    predict_kquant_prefill, predict_kquant_prefill_with_state, supports_cached_decode,
++    supports_direct_matvec_decode, CachedTimings, CpuKvCache, PreparedQuantFfnDecode,
+ };
+ pub use tensors::{insert_q4k_layer_tensors, remove_layer_tensors};
+ pub use walk_ffn::{kquant_ffn_forward_layer, kquant_ffn_forward_layer_q8k};

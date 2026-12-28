@@ -1,0 +1,27 @@
+--- a/crates/larql-compute/src/kquant_forward/cached.rs
++++ b/crates/larql-compute/src/kquant_forward/cached.rs
+@@ -164,13 +164,13 @@
+         let (h_post_attn, fresh_kv) = if let Some(source) = shared_source {
+             let Some(shared_kv) = cache.get(source).and_then(Option::as_ref) else {
+                 remove_layer_tensors(&mut scratch, inserted);
+-                return (h, cache, timings);
++                panic!("incomplete cached prefill at {layer}");
+             };
+             match run_attention_block_shared(view, &h, layer, false, Some(shared_kv)) {
+                 Some((h_pa, _, _)) => (h_pa, None),
+                 None => {
+                     remove_layer_tensors(&mut scratch, inserted);
+-                    return (h, cache, timings);
++                    panic!("incomplete cached prefill at {layer}");
+                 }
+             }
+         } else {
+@@ -178,7 +178,7 @@
+                 Some((h_pa, k_rope, v_final)) => (h_pa, Some((k_rope, v_final))),
+                 None => {
+                     remove_layer_tensors(&mut scratch, inserted);
+-                    return (h, cache, timings);
++                    panic!("incomplete cached prefill at {layer}");
+                 }
+             }
+         };

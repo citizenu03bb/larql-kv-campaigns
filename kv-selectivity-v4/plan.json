@@ -1,0 +1,48 @@
+{
+  "costs": {
+    "P": 6,
+    "T": 7,
+    "R": 13,
+    "H": 12,
+    "N": 9
+  },
+  "cap": 521,
+  "questions": {
+    "P": [
+      " is in the",
+      3
+    ],
+    "T": [
+      " is located in the",
+      3
+    ],
+    "R": [
+      ". The river that flows through this city is the",
+      3
+    ],
+    "H": [
+      ". The city's busiest airport is",
+      4
+    ],
+    "N": [
+      ". The first letter of its name is",
+      1
+    ]
+  },
+  "cities": [
+    " Manchester",
+    " Edinburgh",
+    " Boston",
+    " Seattle"
+  ],
+  "country": [
+    [
+      3640,
+      15305
+    ],
+    [
+      3640,
+      4184
+    ]
+  ]
+}

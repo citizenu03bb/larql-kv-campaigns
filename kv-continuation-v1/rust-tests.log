@@ -1,0 +1,12 @@
+    Blocking waiting for file lock on artifact directory
+   Compiling larql-lql v0.2.0 (/home/pat/Projects/larql-research/kv-continuation-v1/src/crates/larql-lql)
+    Finished `release` profile [optimized + debuginfo] target(s) in 2m 16s
+     Running unittests examples/kv_continuation.rs (../build/release/examples/kv_continuation-c11c44bbddaa45b5)
+
+running 3 tests
+test tests::reject_shared_slot_write - should panic ... ok
+test tests::reject_shifted_start - should panic ... ok
+test tests::exact_factorial_and_reverse ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+

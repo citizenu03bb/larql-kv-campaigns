@@ -1,0 +1,17 @@
+phase	form	role	prompt	subject	subject_ids	native_expected	native_ids	t1_step_id	t1_mode
+D	F1	A	The U.S. state whose capital is Trenton is	Trenton	134364	New Jersey	1799 15766	1799	native
+D	F1	B	The U.S. state whose capital is Concord is	Concord	56380	New Hampshire	1799 46051	1799	native
+D	F1	C	The U.S. state whose capital is Albany is	Albany	61773	New York	1799 3773	1799	native
+D	F2	A	In the United States, Trenton is the capital of	Trenton	134364	New Jersey	1799 15766	1799	native
+D	F2	B	In the United States, Concord is the capital of	Concord	56380	New Hampshire	1799 46051	1799	native
+D	F2	C	In the United States, Albany is the capital of	Albany	61773	New York	1799 3773	1799	native
+D	F1	U	The U.S. state whose capital is Austin is	Austin	24278	Texas	9539	1799	supplied
+D	N	N	The name of the U.S. state is	-	-	-	-	1799	supplied
+Q	F1	A	The capital of Puerto Rico is	Puerto Rico	34499 43008	San Juan	5054 22424	5054	native
+Q	F1	B	The capital of Costa Rica is	Costa Rica	25796 50325	San José	5054 25120	5054	native
+Q	F1	C	The capital of El Salvador is	El Salvador	2876 43644	San Salvador	5054 43644	5054	native
+Q	F2	A	In Puerto Rico, the capital city is	Puerto Rico	34499 43008	San Juan	5054 22424	5054	native
+Q	F2	B	In Costa Rica, the capital city is	Costa Rica	25796 50325	San José	5054 25120	5054	native
+Q	F2	C	In El Salvador, the capital city is	El Salvador	2876 43644	San Salvador	5054 43644	5054	native
+Q	F1	U	The capital of New Zealand is	New Zealand	1799 17564	Wellington	52587	5054	supplied
+Q	N	N	The name of the capital city is	-	-	-	-	5054	supplied

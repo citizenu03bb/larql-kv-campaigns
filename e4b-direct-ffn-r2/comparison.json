@@ -1,0 +1,93 @@
+{
+  "main": {
+    "n": 170,
+    "l2_rel": {
+      "n": 170,
+      "median": 3.456866695126118e-07,
+      "p95": 7.043065514012686e-07,
+      "maximum": 1.3841541928845742e-06
+    },
+    "abs_max": 4.57763671875e-05,
+    "worst": "Q1_CC",
+    "identical_logits": 0,
+    "identical_cache_out": 0,
+    "changed_inputs": [],
+    "changed_winners": []
+  },
+  "tails": {
+    "n": 64,
+    "l2_rel": {
+      "n": 64,
+      "median": 1.1551472556484653e-06,
+      "p95": 2.116397691019931e-06,
+      "maximum": 2.5460396281631534e-06
+    },
+    "abs_max": 4.1961669921875e-05,
+    "worst": "Q2_BB_t4",
+    "identical_logits": 0,
+    "identical_cache_out": 0,
+    "changed_inputs": [],
+    "changed_winners": []
+  },
+  "calls": 234,
+  "elapsed_s": 431.3654482560087,
+  "peaks_bytes": [
+    23622582272,
+    3694395392
+  ],
+  "skips": [],
+  "prepare_ms": 1409.693519,
+  "tensor_bytes": 2569011200,
+  "exact_vs_r1": true,
+  "amortized_ms": 1611.3471095427353,
+  "after_first_ms": {
+    "n": 233,
+    "median": 1320.3011510000001,
+    "p95": 1411.3973515999996,
+    "maximum": 1578.805828
+  },
+  "first_ms": 66557.18169,
+  "r1_trace_ms": {
+    "n": 231,
+    "median": 2115.820685,
+    "p95": 2364.887229,
+    "maximum": 8598.569745
+  },
+  "direct_ms": {
+    "n": 234,
+    "median": 1320.3881795000002,
+    "p95": 1420.3473149,
+    "maximum": 66557.18169
+  },
+  "dequant_ms": {
+    "n": 234,
+    "median": 0.0,
+    "p95": 0.0,
+    "maximum": 0.0
+  },
+  "residual_ms": {
+    "n": 234,
+    "median": 1320.3881795000002,
+    "p95": 1420.3473149,
+    "maximum": 66557.18169
+  },
+  "dq_share": 0.0,
+  "new_trace_ms": {
+    "n": 231,
+    "median": 1391.340273,
+    "p95": 1484.9786285,
+    "maximum": 1654.779421
+  },
+  "old_trace_ms": {
+    "n": 231,
+    "median": 11699.268583,
+    "p95": 12944.13408,
+    "maximum": 81998.877227
+  },
+  "verdict_differences": [],
+  "aggregates_match": true,
+  "speed_target": true,
+  "decisions_match": true,
+  "functional_match": true,
+  "exact": false
+}

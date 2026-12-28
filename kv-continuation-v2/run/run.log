@@ -1,0 +1,7 @@
+Running as unit: larql-kvc2-run-8eb2192a0f.service
+Counter({'step': 234, 'prefill': 20, 'import': 6})
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 50min 2.150s
+             CPU time consumed: 1h 8min 19.491s
+                   Memory peak: 22G (swap: 8G)

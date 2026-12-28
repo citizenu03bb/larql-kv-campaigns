@@ -1,0 +1,520 @@
+{"event": "start", "cmd": {"op": "import", "form": "D1", "name": "D1_A", "role": "A"}, "time_ns": 1798455731736947411}
+{"event": "done", "name": "D1_A", "top": 1799, "time_ns": 1798455767897022619}
+{"event": "start", "cmd": {"op": "import", "form": "D1", "name": "D1_B", "role": "B"}, "time_ns": 1798455767902162531}
+{"event": "done", "name": "D1_B", "top": 1799, "time_ns": 1798455767939099229}
+{"event": "start", "cmd": {"op": "import", "form": "D1", "name": "D1_C", "role": "C"}, "time_ns": 1798455767940639198}
+{"event": "done", "name": "D1_C", "top": 1799, "time_ns": 1798455767983096017}
+{"event": "start", "cmd": {"op": "import", "form": "D1", "name": "D1_U", "role": "U"}, "time_ns": 1798455767984746032}
+{"event": "done", "name": "D1_U", "top": 9539, "time_ns": 1798455768026597800}
+{"event": "start", "cmd": {"op": "step", "name": "D1_AA", "form": "D1", "base": "D1_A", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455768031965384}
+{"event": "done", "name": "D1_AA", "top": 15766, "time_ns": 1798455834703776826}
+{"event": "start", "cmd": {"op": "step", "name": "D1_BB", "form": "D1", "base": "D1_B", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455834705581385}
+{"event": "done", "name": "D1_BB", "top": 46051, "time_ns": 1798455836012433364}
+{"event": "start", "cmd": {"op": "step", "name": "D1_CC", "form": "D1", "base": "D1_C", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455836014117446}
+{"event": "done", "name": "D1_CC", "top": 3773, "time_ns": 1798455837380659321}
+{"event": "start", "cmd": {"op": "step", "name": "D1_UU", "form": "D1", "base": "D1_U", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455837382231636}
+{"event": "done", "name": "D1_UU", "top": 13251, "time_ns": 1798455838712015158}
+{"event": "start", "cmd": {"op": "step", "name": "D1_sham", "form": "D1", "base": "D1_A", "s": "D1_A", "p": "D1_A", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455838716414875}
+{"event": "done", "name": "D1_sham", "top": 15766, "time_ns": 1798455840086221161}
+{"event": "start", "cmd": {"op": "step", "name": "D1_full", "form": "D1", "base": "D1_A", "s": "D1_B", "p": "D1_B", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455840087741447}
+{"event": "done", "name": "D1_full", "top": 46051, "time_ns": 1798455841422039146}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XBA", "form": "D1", "base": "D1_A", "s": "D1_B", "p": "D1_A", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455841423501498}
+{"event": "done", "name": "D1_XBA", "top": 46051, "time_ns": 1798455842778020580}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XAB", "form": "D1", "base": "D1_A", "s": "D1_A", "p": "D1_B", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455842779459685}
+{"event": "done", "name": "D1_XAB", "top": 15766, "time_ns": 1798455844173365242}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XCA", "form": "D1", "base": "D1_A", "s": "D1_C", "p": "D1_A", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455844174749948}
+{"event": "done", "name": "D1_XCA", "top": 3773, "time_ns": 1798455845507447574}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XAC", "form": "D1", "base": "D1_A", "s": "D1_A", "p": "D1_C", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455845508914230}
+{"event": "done", "name": "D1_XAC", "top": 15766, "time_ns": 1798455846972994242}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XCB", "form": "D1", "base": "D1_B", "s": "D1_C", "p": "D1_B", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455846974499721}
+{"event": "done", "name": "D1_XCB", "top": 3773, "time_ns": 1798455848305733752}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XBC", "form": "D1", "base": "D1_B", "s": "D1_B", "p": "D1_C", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455848307284790}
+{"event": "done", "name": "D1_XBC", "top": 46051, "time_ns": 1798455849667401613}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XUA", "form": "D1", "base": "D1_A", "s": "D1_U", "p": "D1_A", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455849669199312}
+{"event": "done", "name": "D1_XUA", "top": 13251, "time_ns": 1798455851014906427}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XAU", "form": "D1", "base": "D1_A", "s": "D1_A", "p": "D1_U", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455851016375063}
+{"event": "done", "name": "D1_XAU", "top": 15766, "time_ns": 1798455852390280930}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XUB", "form": "D1", "base": "D1_B", "s": "D1_U", "p": "D1_B", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455852391791769}
+{"event": "done", "name": "D1_XUB", "top": 13251, "time_ns": 1798455853724189777}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XBU", "form": "D1", "base": "D1_B", "s": "D1_B", "p": "D1_U", "cut": null, "split": null, "pos": 12, "token": 1799}, "time_ns": 1798455853730727808}
+{"event": "done", "name": "D1_XBU", "top": 46051, "time_ns": 1798455855213468116}
+{"event": "start", "cmd": {"op": "step", "name": "D1_LBA", "form": "D1", "base": "D1_A", "s": "D1_B", "p": "D1_A", "cut": 12, "split": 12, "pos": 12, "token": 1799}, "time_ns": 1798455855215079325}
+{"event": "done", "name": "D1_LBA", "top": 15766, "time_ns": 1798455856556156744}
+{"event": "start", "cmd": {"op": "step", "name": "D1_LAB", "form": "D1", "base": "D1_A", "s": "D1_A", "p": "D1_B", "cut": 12, "split": 12, "pos": 12, "token": 1799}, "time_ns": 1798455856557676951}
+{"event": "done", "name": "D1_LAB", "top": 46051, "time_ns": 1798455857884245723}
+{"event": "start", "cmd": {"op": "step", "name": "D1_LCA", "form": "D1", "base": "D1_A", "s": "D1_C", "p": "D1_A", "cut": 12, "split": 12, "pos": 12, "token": 1799}, "time_ns": 1798455857885789120}
+{"event": "done", "name": "D1_LCA", "top": 15766, "time_ns": 1798455859236810625}
+{"event": "start", "cmd": {"op": "step", "name": "D1_LAC", "form": "D1", "base": "D1_A", "s": "D1_A", "p": "D1_C", "cut": 12, "split": 12, "pos": 12, "token": 1799}, "time_ns": 1798455859238309347}
+{"event": "done", "name": "D1_LAC", "top": 3773, "time_ns": 1798455860752957667}
+{"event": "start", "cmd": {"op": "step", "name": "D1_LCB", "form": "D1", "base": "D1_B", "s": "D1_C", "p": "D1_B", "cut": 12, "split": 12, "pos": 12, "token": 1799}, "time_ns": 1798455860754569873}
+{"event": "done", "name": "D1_LCB", "top": 46051, "time_ns": 1798455862131029511}
+{"event": "start", "cmd": {"op": "step", "name": "D1_LBC", "form": "D1", "base": "D1_B", "s": "D1_B", "p": "D1_C", "cut": 12, "split": 12, "pos": 12, "token": 1799}, "time_ns": 1798455862132618787}
+{"event": "done", "name": "D1_LBC", "top": 3773, "time_ns": 1798455863488069108}
+{"event": "start", "cmd": {"op": "step", "name": "D1_AA_t3", "form": "D1", "base": "D1_AA", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 15766}, "time_ns": 1798455863489731965}
+{"event": "done", "name": "D1_AA_t3", "top": 236761, "time_ns": 1798455865144511386}
+{"event": "start", "cmd": {"op": "step", "name": "D1_AA_t4", "form": "D1", "base": "D1_AA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 14, "token": 236761}, "time_ns": 1798455865146040240}
+{"event": "done", "name": "D1_AA_t4", "top": 106, "time_ns": 1798455866494490972}
+{"event": "start", "cmd": {"op": "step", "name": "D1_BB_t3", "form": "D1", "base": "D1_BB", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 46051}, "time_ns": 1798455866496045117}
+{"event": "done", "name": "D1_BB_t3", "top": 236761, "time_ns": 1798455867850309006}
+{"event": "start", "cmd": {"op": "step", "name": "D1_BB_t4", "form": "D1", "base": "D1_BB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 14, "token": 236761}, "time_ns": 1798455867851801286}
+{"event": "done", "name": "D1_BB_t4", "top": 106, "time_ns": 1798455869201319726}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XBA_t3", "form": "D1", "base": "D1_XBA", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 46051}, "time_ns": 1798455869202913508}
+{"event": "done", "name": "D1_XBA_t3", "top": 236761, "time_ns": 1798455870610696769}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XBA_t4", "form": "D1", "base": "D1_XBA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 14, "token": 236761}, "time_ns": 1798455870612359178}
+{"event": "done", "name": "D1_XBA_t4", "top": 106, "time_ns": 1798455871955413479}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XAB_t3", "form": "D1", "base": "D1_XAB", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 15766}, "time_ns": 1798455871957088529}
+{"event": "done", "name": "D1_XAB_t3", "top": 236761, "time_ns": 1798455873360370981}
+{"event": "start", "cmd": {"op": "step", "name": "D1_XAB_t4", "form": "D1", "base": "D1_XAB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 14, "token": 236761}, "time_ns": 1798455873362255389}
+{"event": "done", "name": "D1_XAB_t4", "top": 106, "time_ns": 1798455874750174725}
+{"event": "start", "cmd": {"op": "import", "form": "D2", "name": "D2_A", "role": "A"}, "time_ns": 1798455874751738372}
+{"event": "done", "name": "D2_A", "top": 1799, "time_ns": 1798455874775805233}
+{"event": "start", "cmd": {"op": "import", "form": "D2", "name": "D2_B", "role": "B"}, "time_ns": 1798455874777456720}
+{"event": "done", "name": "D2_B", "top": 506, "time_ns": 1798455874805546755}
+{"event": "start", "cmd": {"op": "import", "form": "D2", "name": "D2_C", "role": "C"}, "time_ns": 1798455874807096074}
+{"event": "done", "name": "D2_C", "top": 1799, "time_ns": 1798455874830509930}
+{"event": "start", "cmd": {"op": "step", "name": "D2_AA", "form": "D2", "base": "D2_A", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455874831997239}
+{"event": "done", "name": "D2_AA", "top": 15766, "time_ns": 1798455876202097399}
+{"event": "start", "cmd": {"op": "step", "name": "D2_BB", "form": "D2", "base": "D2_B", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455876203606386}
+{"event": "done", "name": "D2_BB", "top": 46051, "time_ns": 1798455877638437194}
+{"event": "start", "cmd": {"op": "step", "name": "D2_CC", "form": "D2", "base": "D2_C", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455877640013703}
+{"event": "done", "name": "D2_CC", "top": 3773, "time_ns": 1798455878967484789}
+{"event": "start", "cmd": {"op": "step", "name": "D2_sham", "form": "D2", "base": "D2_A", "s": "D2_A", "p": "D2_A", "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455878969004891}
+{"event": "done", "name": "D2_sham", "top": 15766, "time_ns": 1798455880404488225}
+{"event": "start", "cmd": {"op": "step", "name": "D2_full", "form": "D2", "base": "D2_A", "s": "D2_B", "p": "D2_B", "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455880406167365}
+{"event": "done", "name": "D2_full", "top": 46051, "time_ns": 1798455881940928521}
+{"event": "start", "cmd": {"op": "step", "name": "D2_XBA", "form": "D2", "base": "D2_A", "s": "D2_B", "p": "D2_A", "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455881942305028}
+{"event": "done", "name": "D2_XBA", "top": 46051, "time_ns": 1798455883310501949}
+{"event": "start", "cmd": {"op": "step", "name": "D2_XAB", "form": "D2", "base": "D2_A", "s": "D2_A", "p": "D2_B", "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455883312045373}
+{"event": "done", "name": "D2_XAB", "top": 15766, "time_ns": 1798455884682732752}
+{"event": "start", "cmd": {"op": "step", "name": "D2_XCA", "form": "D2", "base": "D2_A", "s": "D2_C", "p": "D2_A", "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455884684258813}
+{"event": "done", "name": "D2_XCA", "top": 3773, "time_ns": 1798455886020577376}
+{"event": "start", "cmd": {"op": "step", "name": "D2_XAC", "form": "D2", "base": "D2_A", "s": "D2_A", "p": "D2_C", "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455886022415215}
+{"event": "done", "name": "D2_XAC", "top": 15766, "time_ns": 1798455887397682447}
+{"event": "start", "cmd": {"op": "step", "name": "D2_XCB", "form": "D2", "base": "D2_B", "s": "D2_C", "p": "D2_B", "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455887399101958}
+{"event": "done", "name": "D2_XCB", "top": 3773, "time_ns": 1798455888786006360}
+{"event": "start", "cmd": {"op": "step", "name": "D2_XBC", "form": "D2", "base": "D2_B", "s": "D2_B", "p": "D2_C", "cut": null, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455888787511446}
+{"event": "done", "name": "D2_XBC", "top": 46051, "time_ns": 1798455890214177794}
+{"event": "start", "cmd": {"op": "step", "name": "D2_LBA", "form": "D2", "base": "D2_A", "s": "D2_B", "p": "D2_A", "cut": 11, "split": 12, "pos": 11, "token": 1799}, "time_ns": 1798455890215684701}
+{"event": "done", "name": "D2_LBA", "top": 15766, "time_ns": 1798455891610866359}
+{"event": "start", "cmd": {"op": "step", "name": "D2_LAB", "form": "D2", "base": "D2_A", "s": "D2_A", "p": "D2_B", "cut": 11, "split": 12, "pos": 11, "token": 1799}, "time_ns": 1798455891612370498}
+{"event": "done", "name": "D2_LAB", "top": 46051, "time_ns": 1798455893032127775}
+{"event": "start", "cmd": {"op": "step", "name": "D2_LCA", "form": "D2", "base": "D2_A", "s": "D2_C", "p": "D2_A", "cut": 11, "split": 12, "pos": 11, "token": 1799}, "time_ns": 1798455893033862978}
+{"event": "done", "name": "D2_LCA", "top": 15766, "time_ns": 1798455894414824911}
+{"event": "start", "cmd": {"op": "step", "name": "D2_LAC", "form": "D2", "base": "D2_A", "s": "D2_A", "p": "D2_C", "cut": 11, "split": 12, "pos": 11, "token": 1799}, "time_ns": 1798455894416363515}
+{"event": "done", "name": "D2_LAC", "top": 3773, "time_ns": 1798455895815946026}
+{"event": "start", "cmd": {"op": "step", "name": "D2_LCB", "form": "D2", "base": "D2_B", "s": "D2_C", "p": "D2_B", "cut": 11, "split": 12, "pos": 11, "token": 1799}, "time_ns": 1798455895826053441}
+{"event": "done", "name": "D2_LCB", "top": 46051, "time_ns": 1798455897216717613}
+{"event": "start", "cmd": {"op": "step", "name": "D2_LBC", "form": "D2", "base": "D2_B", "s": "D2_B", "p": "D2_C", "cut": 11, "split": 12, "pos": 11, "token": 1799}, "time_ns": 1798455897218251456}
+{"event": "done", "name": "D2_LBC", "top": 3773, "time_ns": 1798455898620296027}
+{"event": "start", "cmd": {"op": "step", "name": "D2_TBA", "form": "D2", "base": "D2_A", "s": "D2_B", "p": "D2_A", "cut": 10, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455898621997526}
+{"event": "done", "name": "D2_TBA", "top": 46051, "time_ns": 1798455900025062350}
+{"event": "start", "cmd": {"op": "step", "name": "D2_TAB", "form": "D2", "base": "D2_A", "s": "D2_A", "p": "D2_B", "cut": 10, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455900026607447}
+{"event": "done", "name": "D2_TAB", "top": 15766, "time_ns": 1798455901445625601}
+{"event": "start", "cmd": {"op": "step", "name": "D2_TCA", "form": "D2", "base": "D2_A", "s": "D2_C", "p": "D2_A", "cut": 10, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455901447230427}
+{"event": "done", "name": "D2_TCA", "top": 3773, "time_ns": 1798455902819699332}
+{"event": "start", "cmd": {"op": "step", "name": "D2_TAC", "form": "D2", "base": "D2_A", "s": "D2_A", "p": "D2_C", "cut": 10, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455902821285820}
+{"event": "done", "name": "D2_TAC", "top": 15766, "time_ns": 1798455904214657461}
+{"event": "start", "cmd": {"op": "step", "name": "D2_TCB", "form": "D2", "base": "D2_B", "s": "D2_C", "p": "D2_B", "cut": 10, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455904216249516}
+{"event": "done", "name": "D2_TCB", "top": 3773, "time_ns": 1798455905624974602}
+{"event": "start", "cmd": {"op": "step", "name": "D2_TBC", "form": "D2", "base": "D2_B", "s": "D2_B", "p": "D2_C", "cut": 10, "split": null, "pos": 11, "token": 1799}, "time_ns": 1798455905626471781}
+{"event": "done", "name": "D2_TBC", "top": 46051, "time_ns": 1798455907015825722}
+{"event": "start", "cmd": {"op": "step", "name": "D2_AA_t3", "form": "D2", "base": "D2_AA", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 15766}, "time_ns": 1798455907017501765}
+{"event": "done", "name": "D2_AA_t3", "top": 236761, "time_ns": 1798455908422402312}
+{"event": "start", "cmd": {"op": "step", "name": "D2_AA_t4", "form": "D2", "base": "D2_AA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 236761}, "time_ns": 1798455908423890760}
+{"event": "done", "name": "D2_AA_t4", "top": 108, "time_ns": 1798455909790256119}
+{"event": "start", "cmd": {"op": "step", "name": "D2_BB_t3", "form": "D2", "base": "D2_BB", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 46051}, "time_ns": 1798455909791908879}
+{"event": "done", "name": "D2_BB_t3", "top": 236761, "time_ns": 1798455911246530924}
+{"event": "start", "cmd": {"op": "step", "name": "D2_BB_t4", "form": "D2", "base": "D2_BB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 236761}, "time_ns": 1798455911249268341}
+{"event": "done", "name": "D2_BB_t4", "top": 108, "time_ns": 1798455912672403526}
+{"event": "start", "cmd": {"op": "step", "name": "D2_XBA_t3", "form": "D2", "base": "D2_XBA", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 46051}, "time_ns": 1798455912677226476}
+{"event": "done", "name": "D2_XBA_t3", "top": 236761, "time_ns": 1798455914128741178}
+{"event": "start", "cmd": {"op": "step", "name": "D2_XBA_t4", "form": "D2", "base": "D2_XBA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 236761}, "time_ns": 1798455914130339393}
+{"event": "done", "name": "D2_XBA_t4", "top": 108, "time_ns": 1798455915532988793}
+{"event": "start", "cmd": {"op": "step", "name": "D2_XAB_t3", "form": "D2", "base": "D2_XAB", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 15766}, "time_ns": 1798455915534441770}
+{"event": "done", "name": "D2_XAB_t3", "top": 236761, "time_ns": 1798455916964384671}
+{"event": "start", "cmd": {"op": "step", "name": "D2_XAB_t4", "form": "D2", "base": "D2_XAB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 236761}, "time_ns": 1798455916966018661}
+{"event": "done", "name": "D2_XAB_t4", "top": 108, "time_ns": 1798455918331793564}
+{"event": "start", "cmd": {"op": "import", "form": "Q1", "name": "Q1_A", "role": "A"}, "time_ns": 1798455918333224145}
+{"event": "done", "name": "Q1_A", "top": 5054, "time_ns": 1798455918353196336}
+{"event": "start", "cmd": {"op": "import", "form": "Q1", "name": "Q1_B", "role": "B"}, "time_ns": 1798455918358050764}
+{"event": "done", "name": "Q1_B", "top": 5054, "time_ns": 1798455918378137290}
+{"event": "start", "cmd": {"op": "import", "form": "Q1", "name": "Q1_C", "role": "C"}, "time_ns": 1798455918379636761}
+{"event": "done", "name": "Q1_C", "top": 5054, "time_ns": 1798455918401259256}
+{"event": "start", "cmd": {"op": "import", "form": "Q1", "name": "Q1_U", "role": "U"}, "time_ns": 1798455918402838522}
+{"event": "done", "name": "Q1_U", "top": 52587, "time_ns": 1798455918423172939}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_AA", "form": "Q1", "base": "Q1_A", "s": null, "p": null, "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455918424717196}
+{"event": "done", "name": "Q1_AA", "top": 22424, "time_ns": 1798455919801759444}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_BB", "form": "Q1", "base": "Q1_B", "s": null, "p": null, "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455919803302636}
+{"event": "done", "name": "Q1_BB", "top": 25120, "time_ns": 1798455921152682430}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_CC", "form": "Q1", "base": "Q1_C", "s": null, "p": null, "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455921154302423}
+{"event": "done", "name": "Q1_CC", "top": 43644, "time_ns": 1798455922561771946}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_UU", "form": "Q1", "base": "Q1_U", "s": null, "p": null, "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455922573470015}
+{"event": "done", "name": "Q1_UU", "top": 14322, "time_ns": 1798455923965392752}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_sham", "form": "Q1", "base": "Q1_A", "s": "Q1_A", "p": "Q1_A", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455923969646397}
+{"event": "done", "name": "Q1_sham", "top": 22424, "time_ns": 1798455925351267808}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_full", "form": "Q1", "base": "Q1_A", "s": "Q1_B", "p": "Q1_B", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455925354781186}
+{"event": "done", "name": "Q1_full", "top": 25120, "time_ns": 1798455926760526019}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XBA", "form": "Q1", "base": "Q1_A", "s": "Q1_B", "p": "Q1_A", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455926761887754}
+{"event": "done", "name": "Q1_XBA", "top": 25120, "time_ns": 1798455928148589427}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XAB", "form": "Q1", "base": "Q1_A", "s": "Q1_A", "p": "Q1_B", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455928150178962}
+{"event": "done", "name": "Q1_XAB", "top": 22424, "time_ns": 1798455929564654200}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XCA", "form": "Q1", "base": "Q1_A", "s": "Q1_C", "p": "Q1_A", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455929566134185}
+{"event": "done", "name": "Q1_XCA", "top": 43644, "time_ns": 1798455930867975993}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XAC", "form": "Q1", "base": "Q1_A", "s": "Q1_A", "p": "Q1_C", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455930869495610}
+{"event": "done", "name": "Q1_XAC", "top": 22424, "time_ns": 1798455932216519506}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XCB", "form": "Q1", "base": "Q1_B", "s": "Q1_C", "p": "Q1_B", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455932217983375}
+{"event": "done", "name": "Q1_XCB", "top": 43644, "time_ns": 1798455933517020776}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XBC", "form": "Q1", "base": "Q1_B", "s": "Q1_B", "p": "Q1_C", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455933518578493}
+{"event": "done", "name": "Q1_XBC", "top": 25120, "time_ns": 1798455934858201079}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XUA", "form": "Q1", "base": "Q1_A", "s": "Q1_U", "p": "Q1_A", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455934859731346}
+{"event": "done", "name": "Q1_XUA", "top": 14322, "time_ns": 1798455936211765737}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XAU", "form": "Q1", "base": "Q1_A", "s": "Q1_A", "p": "Q1_U", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455936213225409}
+{"event": "done", "name": "Q1_XAU", "top": 22424, "time_ns": 1798455937652194865}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XUB", "form": "Q1", "base": "Q1_B", "s": "Q1_U", "p": "Q1_B", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455937655391192}
+{"event": "done", "name": "Q1_XUB", "top": 14322, "time_ns": 1798455939286006040}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XBU", "form": "Q1", "base": "Q1_B", "s": "Q1_B", "p": "Q1_U", "cut": null, "split": null, "pos": 7, "token": 5054}, "time_ns": 1798455939287393483}
+{"event": "done", "name": "Q1_XBU", "top": 25120, "time_ns": 1798455940822525753}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_LBA", "form": "Q1", "base": "Q1_A", "s": "Q1_B", "p": "Q1_A", "cut": 7, "split": 12, "pos": 7, "token": 5054}, "time_ns": 1798455940823931407}
+{"event": "done", "name": "Q1_LBA", "top": 22424, "time_ns": 1798455942215271680}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_LAB", "form": "Q1", "base": "Q1_A", "s": "Q1_A", "p": "Q1_B", "cut": 7, "split": 12, "pos": 7, "token": 5054}, "time_ns": 1798455942216682363}
+{"event": "done", "name": "Q1_LAB", "top": 25120, "time_ns": 1798455943638717188}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_LCA", "form": "Q1", "base": "Q1_A", "s": "Q1_C", "p": "Q1_A", "cut": 7, "split": 12, "pos": 7, "token": 5054}, "time_ns": 1798455943640329033}
+{"event": "done", "name": "Q1_LCA", "top": 22424, "time_ns": 1798455944992767779}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_LAC", "form": "Q1", "base": "Q1_A", "s": "Q1_A", "p": "Q1_C", "cut": 7, "split": 12, "pos": 7, "token": 5054}, "time_ns": 1798455944994250201}
+{"event": "done", "name": "Q1_LAC", "top": 43644, "time_ns": 1798455946354434498}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_LCB", "form": "Q1", "base": "Q1_B", "s": "Q1_C", "p": "Q1_B", "cut": 7, "split": 12, "pos": 7, "token": 5054}, "time_ns": 1798455946355918326}
+{"event": "done", "name": "Q1_LCB", "top": 25120, "time_ns": 1798455947715590645}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_LBC", "form": "Q1", "base": "Q1_B", "s": "Q1_B", "p": "Q1_C", "cut": 7, "split": 12, "pos": 7, "token": 5054}, "time_ns": 1798455947717066096}
+{"event": "done", "name": "Q1_LBC", "top": 43644, "time_ns": 1798455949041431439}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_AA_t3", "form": "Q1", "base": "Q1_AA", "s": null, "p": null, "cut": null, "split": null, "pos": 8, "token": 22424}, "time_ns": 1798455949042949634}
+{"event": "done", "name": "Q1_AA_t3", "top": 236761, "time_ns": 1798455950403645149}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_AA_t4", "form": "Q1", "base": "Q1_AA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 236761}, "time_ns": 1798455950405254205}
+{"event": "done", "name": "Q1_AA_t4", "top": 108, "time_ns": 1798455951766274447}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_BB_t3", "form": "Q1", "base": "Q1_BB", "s": null, "p": null, "cut": null, "split": null, "pos": 8, "token": 25120}, "time_ns": 1798455951768620860}
+{"event": "done", "name": "Q1_BB_t3", "top": 236761, "time_ns": 1798455953211390267}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_BB_t4", "form": "Q1", "base": "Q1_BB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 236761}, "time_ns": 1798455953212890950}
+{"event": "done", "name": "Q1_BB_t4", "top": 108, "time_ns": 1798455954611652000}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XBA_t3", "form": "Q1", "base": "Q1_XBA", "s": null, "p": null, "cut": null, "split": null, "pos": 8, "token": 25120}, "time_ns": 1798455954616066186}
+{"event": "done", "name": "Q1_XBA_t3", "top": 236761, "time_ns": 1798455956019129646}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XBA_t4", "form": "Q1", "base": "Q1_XBA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 236761}, "time_ns": 1798455956020743192}
+{"event": "done", "name": "Q1_XBA_t4", "top": 108, "time_ns": 1798455957428298119}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XAB_t3", "form": "Q1", "base": "Q1_XAB", "s": null, "p": null, "cut": null, "split": null, "pos": 8, "token": 22424}, "time_ns": 1798455957429817448}
+{"event": "done", "name": "Q1_XAB_t3", "top": 236761, "time_ns": 1798455958862597835}
+{"event": "start", "cmd": {"op": "step", "name": "Q1_XAB_t4", "form": "Q1", "base": "Q1_XAB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 236761}, "time_ns": 1798455958864231316}
+{"event": "done", "name": "Q1_XAB_t4", "top": 108, "time_ns": 1798455960289137093}
+{"event": "start", "cmd": {"op": "import", "form": "Q2", "name": "Q2_A", "role": "A"}, "time_ns": 1798455960290578185}
+{"event": "done", "name": "Q2_A", "top": 5054, "time_ns": 1798455960314516652}
+{"event": "start", "cmd": {"op": "import", "form": "Q2", "name": "Q2_B", "role": "B"}, "time_ns": 1798455960316075077}
+{"event": "done", "name": "Q2_B", "top": 5054, "time_ns": 1798455960343379201}
+{"event": "start", "cmd": {"op": "import", "form": "Q2", "name": "Q2_C", "role": "C"}, "time_ns": 1798455960344915390}
+{"event": "done", "name": "Q2_C", "top": 5054, "time_ns": 1798455960369360453}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_AA", "form": "Q2", "base": "Q2_A", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455960370871548}
+{"event": "done", "name": "Q2_AA", "top": 22424, "time_ns": 1798455961820177365}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_BB", "form": "Q2", "base": "Q2_B", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455961821836682}
+{"event": "done", "name": "Q2_BB", "top": 25120, "time_ns": 1798455963273298110}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_CC", "form": "Q2", "base": "Q2_C", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455963274886620}
+{"event": "done", "name": "Q2_CC", "top": 43644, "time_ns": 1798455964657941038}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_sham", "form": "Q2", "base": "Q2_A", "s": "Q2_A", "p": "Q2_A", "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455964659346897}
+{"event": "done", "name": "Q2_sham", "top": 22424, "time_ns": 1798455966053754283}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_full", "form": "Q2", "base": "Q2_A", "s": "Q2_B", "p": "Q2_B", "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455966055303020}
+{"event": "done", "name": "Q2_full", "top": 25120, "time_ns": 1798455967444800771}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_XBA", "form": "Q2", "base": "Q2_A", "s": "Q2_B", "p": "Q2_A", "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455967446311191}
+{"event": "done", "name": "Q2_XBA", "top": 25120, "time_ns": 1798455968870514893}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_XAB", "form": "Q2", "base": "Q2_A", "s": "Q2_A", "p": "Q2_B", "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455968872088575}
+{"event": "done", "name": "Q2_XAB", "top": 22424, "time_ns": 1798455970236447174}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_XCA", "form": "Q2", "base": "Q2_A", "s": "Q2_C", "p": "Q2_A", "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455970238288323}
+{"event": "done", "name": "Q2_XCA", "top": 43644, "time_ns": 1798455971619133969}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_XAC", "form": "Q2", "base": "Q2_A", "s": "Q2_A", "p": "Q2_C", "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455971620847324}
+{"event": "done", "name": "Q2_XAC", "top": 22424, "time_ns": 1798455973067694328}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_XCB", "form": "Q2", "base": "Q2_B", "s": "Q2_C", "p": "Q2_B", "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455973070767835}
+{"event": "done", "name": "Q2_XCB", "top": 43644, "time_ns": 1798455974562757268}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_XBC", "form": "Q2", "base": "Q2_B", "s": "Q2_B", "p": "Q2_C", "cut": null, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455974564294483}
+{"event": "done", "name": "Q2_XBC", "top": 25120, "time_ns": 1798455975921404089}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_LBA", "form": "Q2", "base": "Q2_A", "s": "Q2_B", "p": "Q2_A", "cut": 9, "split": 12, "pos": 9, "token": 5054}, "time_ns": 1798455975922891410}
+{"event": "done", "name": "Q2_LBA", "top": 22424, "time_ns": 1798455977330850085}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_LAB", "form": "Q2", "base": "Q2_A", "s": "Q2_A", "p": "Q2_B", "cut": 9, "split": 12, "pos": 9, "token": 5054}, "time_ns": 1798455977332375288}
+{"event": "done", "name": "Q2_LAB", "top": 25120, "time_ns": 1798455978680911149}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_LCA", "form": "Q2", "base": "Q2_A", "s": "Q2_C", "p": "Q2_A", "cut": 9, "split": 12, "pos": 9, "token": 5054}, "time_ns": 1798455978682419498}
+{"event": "done", "name": "Q2_LCA", "top": 22424, "time_ns": 1798455980057761898}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_LAC", "form": "Q2", "base": "Q2_A", "s": "Q2_A", "p": "Q2_C", "cut": 9, "split": 12, "pos": 9, "token": 5054}, "time_ns": 1798455980059262275}
+{"event": "done", "name": "Q2_LAC", "top": 43644, "time_ns": 1798455981521962980}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_LCB", "form": "Q2", "base": "Q2_B", "s": "Q2_C", "p": "Q2_B", "cut": 9, "split": 12, "pos": 9, "token": 5054}, "time_ns": 1798455981523444225}
+{"event": "done", "name": "Q2_LCB", "top": 25120, "time_ns": 1798455983016802188}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_LBC", "form": "Q2", "base": "Q2_B", "s": "Q2_B", "p": "Q2_C", "cut": 9, "split": 12, "pos": 9, "token": 5054}, "time_ns": 1798455983018354245}
+{"event": "done", "name": "Q2_LBC", "top": 43644, "time_ns": 1798455984457957878}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_TBA", "form": "Q2", "base": "Q2_A", "s": "Q2_B", "p": "Q2_A", "cut": 8, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455984459481825}
+{"event": "done", "name": "Q2_TBA", "top": 25120, "time_ns": 1798455985870046698}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_TAB", "form": "Q2", "base": "Q2_A", "s": "Q2_A", "p": "Q2_B", "cut": 8, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455985871696718}
+{"event": "done", "name": "Q2_TAB", "top": 22424, "time_ns": 1798455987275524497}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_TCA", "form": "Q2", "base": "Q2_A", "s": "Q2_C", "p": "Q2_A", "cut": 8, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455987277074784}
+{"event": "done", "name": "Q2_TCA", "top": 43644, "time_ns": 1798455988724986094}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_TAC", "form": "Q2", "base": "Q2_A", "s": "Q2_A", "p": "Q2_C", "cut": 8, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455988726574699}
+{"event": "done", "name": "Q2_TAC", "top": 22424, "time_ns": 1798455990146680684}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_TCB", "form": "Q2", "base": "Q2_B", "s": "Q2_C", "p": "Q2_B", "cut": 8, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455990148228166}
+{"event": "done", "name": "Q2_TCB", "top": 43644, "time_ns": 1798455991535881358}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_TBC", "form": "Q2", "base": "Q2_B", "s": "Q2_B", "p": "Q2_C", "cut": 8, "split": null, "pos": 9, "token": 5054}, "time_ns": 1798455991547862151}
+{"event": "done", "name": "Q2_TBC", "top": 25120, "time_ns": 1798455992965773295}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_AA_t3", "form": "Q2", "base": "Q2_AA", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 22424}, "time_ns": 1798455992967338564}
+{"event": "done", "name": "Q2_AA_t3", "top": 236761, "time_ns": 1798455994378470990}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_AA_t4", "form": "Q2", "base": "Q2_AA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 236761}, "time_ns": 1798455994380029407}
+{"event": "done", "name": "Q2_AA_t4", "top": 108, "time_ns": 1798455995817554046}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_BB_t3", "form": "Q2", "base": "Q2_BB", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 25120}, "time_ns": 1798455995819156541}
+{"event": "done", "name": "Q2_BB_t3", "top": 236761, "time_ns": 1798455997198516883}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_BB_t4", "form": "Q2", "base": "Q2_BB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 236761}, "time_ns": 1798455997200183243}
+{"event": "done", "name": "Q2_BB_t4", "top": 108, "time_ns": 1798455998687400192}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_XBA_t3", "form": "Q2", "base": "Q2_XBA", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 25120}, "time_ns": 1798455998688957593}
+{"event": "done", "name": "Q2_XBA_t3", "top": 236761, "time_ns": 1798456000153194893}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_XBA_t4", "form": "Q2", "base": "Q2_XBA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 236761}, "time_ns": 1798456000154727768}
+{"event": "done", "name": "Q2_XBA_t4", "top": 108, "time_ns": 1798456001632206170}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_XAB_t3", "form": "Q2", "base": "Q2_XAB", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 22424}, "time_ns": 1798456001633727893}
+{"event": "done", "name": "Q2_XAB_t3", "top": 236761, "time_ns": 1798456003049560515}
+{"event": "start", "cmd": {"op": "step", "name": "Q2_XAB_t4", "form": "Q2", "base": "Q2_XAB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 236761}, "time_ns": 1798456003051236493}
+{"event": "done", "name": "Q2_XAB_t4", "top": 108, "time_ns": 1798456004515609330}
+{"event": "start", "cmd": {"op": "import", "form": "R1", "name": "R1_A", "role": "A"}, "time_ns": 1798456004517018786}
+{"event": "done", "name": "R1_A", "top": 4695, "time_ns": 1798456004542143120}
+{"event": "start", "cmd": {"op": "import", "form": "R1", "name": "R1_B", "role": "B"}, "time_ns": 1798456004543609925}
+{"event": "done", "name": "R1_B", "top": 4695, "time_ns": 1798456004568942364}
+{"event": "start", "cmd": {"op": "import", "form": "R1", "name": "R1_C", "role": "C"}, "time_ns": 1798456004570347024}
+{"event": "done", "name": "R1_C", "top": 9539, "time_ns": 1798456004606857399}
+{"event": "start", "cmd": {"op": "step", "name": "R1_AA", "form": "R1", "base": "R1_A", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456004608341790}
+{"event": "done", "name": "R1_AA", "top": 14277, "time_ns": 1798456005960116840}
+{"event": "start", "cmd": {"op": "step", "name": "R1_BB", "form": "R1", "base": "R1_B", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456005963173711}
+{"event": "done", "name": "R1_BB", "top": 39253, "time_ns": 1798456007355862806}
+{"event": "start", "cmd": {"op": "step", "name": "R1_CC", "form": "R1", "base": "R1_C", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456007357299048}
+{"event": "done", "name": "R1_CC", "top": 39253, "time_ns": 1798456008770970972}
+{"event": "start", "cmd": {"op": "step", "name": "R1_sham", "form": "R1", "base": "R1_A", "s": "R1_A", "p": "R1_A", "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456008775886192}
+{"event": "done", "name": "R1_sham", "top": 14277, "time_ns": 1798456010230502822}
+{"event": "start", "cmd": {"op": "step", "name": "R1_full", "form": "R1", "base": "R1_A", "s": "R1_B", "p": "R1_B", "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456010232027345}
+{"event": "done", "name": "R1_full", "top": 39253, "time_ns": 1798456011706855308}
+{"event": "start", "cmd": {"op": "step", "name": "R1_XBA", "form": "R1", "base": "R1_A", "s": "R1_B", "p": "R1_A", "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456011708325556}
+{"event": "done", "name": "R1_XBA", "top": 39253, "time_ns": 1798456013149419628}
+{"event": "start", "cmd": {"op": "step", "name": "R1_XAB", "form": "R1", "base": "R1_A", "s": "R1_A", "p": "R1_B", "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456013151043682}
+{"event": "done", "name": "R1_XAB", "top": 14277, "time_ns": 1798456014496882094}
+{"event": "start", "cmd": {"op": "step", "name": "R1_XCA", "form": "R1", "base": "R1_A", "s": "R1_C", "p": "R1_A", "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456014498365747}
+{"event": "done", "name": "R1_XCA", "top": 39253, "time_ns": 1798456015873066102}
+{"event": "start", "cmd": {"op": "step", "name": "R1_XAC", "form": "R1", "base": "R1_A", "s": "R1_A", "p": "R1_C", "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456015874653563}
+{"event": "done", "name": "R1_XAC", "top": 14277, "time_ns": 1798456017307477911}
+{"event": "start", "cmd": {"op": "step", "name": "R1_XCB", "form": "R1", "base": "R1_B", "s": "R1_C", "p": "R1_B", "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456017309070660}
+{"event": "done", "name": "R1_XCB", "top": 39253, "time_ns": 1798456018761534402}
+{"event": "start", "cmd": {"op": "step", "name": "R1_XBC", "form": "R1", "base": "R1_B", "s": "R1_B", "p": "R1_C", "cut": null, "split": null, "pos": 12, "token": 4695}, "time_ns": 1798456018762997940}
+{"event": "done", "name": "R1_XBC", "top": 39253, "time_ns": 1798456020162673295}
+{"event": "start", "cmd": {"op": "step", "name": "R1_LBA", "form": "R1", "base": "R1_A", "s": "R1_B", "p": "R1_A", "cut": 12, "split": 12, "pos": 12, "token": 4695}, "time_ns": 1798456020164523895}
+{"event": "done", "name": "R1_LBA", "top": 14277, "time_ns": 1798456021590881702}
+{"event": "start", "cmd": {"op": "step", "name": "R1_LAB", "form": "R1", "base": "R1_A", "s": "R1_A", "p": "R1_B", "cut": 12, "split": 12, "pos": 12, "token": 4695}, "time_ns": 1798456021592356320}
+{"event": "done", "name": "R1_LAB", "top": 39253, "time_ns": 1798456022983390241}
+{"event": "start", "cmd": {"op": "step", "name": "R1_LCA", "form": "R1", "base": "R1_A", "s": "R1_C", "p": "R1_A", "cut": 12, "split": 12, "pos": 12, "token": 4695}, "time_ns": 1798456022984890677}
+{"event": "done", "name": "R1_LCA", "top": 14277, "time_ns": 1798456024400913873}
+{"event": "start", "cmd": {"op": "step", "name": "R1_LAC", "form": "R1", "base": "R1_A", "s": "R1_A", "p": "R1_C", "cut": 12, "split": 12, "pos": 12, "token": 4695}, "time_ns": 1798456024402384497}
+{"event": "done", "name": "R1_LAC", "top": 39253, "time_ns": 1798456025869066903}
+{"event": "start", "cmd": {"op": "step", "name": "R1_LCB", "form": "R1", "base": "R1_B", "s": "R1_C", "p": "R1_B", "cut": 12, "split": 12, "pos": 12, "token": 4695}, "time_ns": 1798456025870579550}
+{"event": "done", "name": "R1_LCB", "top": 39253, "time_ns": 1798456027385500142}
+{"event": "start", "cmd": {"op": "step", "name": "R1_LBC", "form": "R1", "base": "R1_B", "s": "R1_B", "p": "R1_C", "cut": 12, "split": 12, "pos": 12, "token": 4695}, "time_ns": 1798456027387094972}
+{"event": "done", "name": "R1_LBC", "top": 39253, "time_ns": 1798456028942847553}
+{"event": "start", "cmd": {"op": "step", "name": "R1_AA_t3", "form": "R1", "base": "R1_AA", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 14277}, "time_ns": 1798456028944265391}
+{"event": "done", "name": "R1_AA_t3", "top": 236761, "time_ns": 1798456030458840014}
+{"event": "start", "cmd": {"op": "step", "name": "R1_AA_t4", "form": "R1", "base": "R1_AA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 14, "token": 236761}, "time_ns": 1798456030462162960}
+{"event": "done", "name": "R1_AA_t4", "top": 106, "time_ns": 1798456031870223733}
+{"event": "start", "cmd": {"op": "step", "name": "R1_BB_t3", "form": "R1", "base": "R1_BB", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 39253}, "time_ns": 1798456031871798949}
+{"event": "done", "name": "R1_BB_t3", "top": 236761, "time_ns": 1798456033275838179}
+{"event": "start", "cmd": {"op": "step", "name": "R1_BB_t4", "form": "R1", "base": "R1_BB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 14, "token": 236761}, "time_ns": 1798456033277322984}
+{"event": "done", "name": "R1_BB_t4", "top": 108, "time_ns": 1798456034643849157}
+{"event": "start", "cmd": {"op": "step", "name": "R1_XBA_t3", "form": "R1", "base": "R1_XBA", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 39253}, "time_ns": 1798456034645372780}
+{"event": "done", "name": "R1_XBA_t3", "top": 236761, "time_ns": 1798456036091055916}
+{"event": "start", "cmd": {"op": "step", "name": "R1_XBA_t4", "form": "R1", "base": "R1_XBA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 14, "token": 236761}, "time_ns": 1798456036092582785}
+{"event": "done", "name": "R1_XBA_t4", "top": 108, "time_ns": 1798456037531231692}
+{"event": "start", "cmd": {"op": "step", "name": "R1_XAB_t3", "form": "R1", "base": "R1_XAB", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 14277}, "time_ns": 1798456037533056621}
+{"event": "done", "name": "R1_XAB_t3", "top": 236761, "time_ns": 1798456039002070828}
+{"event": "start", "cmd": {"op": "step", "name": "R1_XAB_t4", "form": "R1", "base": "R1_XAB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 14, "token": 236761}, "time_ns": 1798456039003733597}
+{"event": "done", "name": "R1_XAB_t4", "top": 108, "time_ns": 1798456040432191607}
+{"event": "start", "cmd": {"op": "import", "form": "R2", "name": "R2_A", "role": "A"}, "time_ns": 1798456040433849288}
+{"event": "done", "name": "R2_A", "top": 4695, "time_ns": 1798456040462084340}
+{"event": "start", "cmd": {"op": "import", "form": "R2", "name": "R2_B", "role": "B"}, "time_ns": 1798456040463562579}
+{"event": "done", "name": "R2_B", "top": 506, "time_ns": 1798456040495290634}
+{"event": "start", "cmd": {"op": "import", "form": "R2", "name": "R2_C", "role": "C"}, "time_ns": 1798456040496849999}
+{"event": "done", "name": "R2_C", "top": 9539, "time_ns": 1798456040522975454}
+{"event": "start", "cmd": {"op": "step", "name": "R2_AA", "form": "R2", "base": "R2_A", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456040524867228}
+{"event": "done", "name": "R2_AA", "top": 14277, "time_ns": 1798456041984654357}
+{"event": "start", "cmd": {"op": "step", "name": "R2_BB", "form": "R2", "base": "R2_B", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456041986027149}
+{"event": "done", "name": "R2_BB", "top": 14277, "time_ns": 1798456043361674273}
+{"event": "start", "cmd": {"op": "step", "name": "R2_CC", "form": "R2", "base": "R2_C", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456043363261905}
+{"event": "done", "name": "R2_CC", "top": 14277, "time_ns": 1798456044791960022}
+{"event": "start", "cmd": {"op": "step", "name": "R2_sham", "form": "R2", "base": "R2_A", "s": "R2_A", "p": "R2_A", "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456044793466895}
+{"event": "done", "name": "R2_sham", "top": 14277, "time_ns": 1798456046189207140}
+{"event": "start", "cmd": {"op": "step", "name": "R2_full", "form": "R2", "base": "R2_A", "s": "R2_B", "p": "R2_B", "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456046191237830}
+{"event": "done", "name": "R2_full", "top": 14277, "time_ns": 1798456047635366000}
+{"event": "start", "cmd": {"op": "step", "name": "R2_XBA", "form": "R2", "base": "R2_A", "s": "R2_B", "p": "R2_A", "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456047636816722}
+{"event": "done", "name": "R2_XBA", "top": 39253, "time_ns": 1798456049031232535}
+{"event": "start", "cmd": {"op": "step", "name": "R2_XAB", "form": "R2", "base": "R2_A", "s": "R2_A", "p": "R2_B", "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456049032687269}
+{"event": "done", "name": "R2_XAB", "top": 14277, "time_ns": 1798456050501192087}
+{"event": "start", "cmd": {"op": "step", "name": "R2_XCA", "form": "R2", "base": "R2_A", "s": "R2_C", "p": "R2_A", "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456050502757034}
+{"event": "done", "name": "R2_XCA", "top": 14277, "time_ns": 1798456051949017505}
+{"event": "start", "cmd": {"op": "step", "name": "R2_XAC", "form": "R2", "base": "R2_A", "s": "R2_A", "p": "R2_C", "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456051950579856}
+{"event": "done", "name": "R2_XAC", "top": 14277, "time_ns": 1798456053389610995}
+{"event": "start", "cmd": {"op": "step", "name": "R2_XCB", "form": "R2", "base": "R2_B", "s": "R2_C", "p": "R2_B", "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456053391031066}
+{"event": "done", "name": "R2_XCB", "top": 9539, "time_ns": 1798456054728734449}
+{"event": "start", "cmd": {"op": "step", "name": "R2_XBC", "form": "R2", "base": "R2_B", "s": "R2_B", "p": "R2_C", "cut": null, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456054730144310}
+{"event": "done", "name": "R2_XBC", "top": 14277, "time_ns": 1798456056092732349}
+{"event": "start", "cmd": {"op": "step", "name": "R2_LBA", "form": "R2", "base": "R2_A", "s": "R2_B", "p": "R2_A", "cut": 11, "split": 12, "pos": 11, "token": 4695}, "time_ns": 1798456056094220258}
+{"event": "done", "name": "R2_LBA", "top": 14277, "time_ns": 1798456057456084309}
+{"event": "start", "cmd": {"op": "step", "name": "R2_LAB", "form": "R2", "base": "R2_A", "s": "R2_A", "p": "R2_B", "cut": 11, "split": 12, "pos": 11, "token": 4695}, "time_ns": 1798456057457446841}
+{"event": "done", "name": "R2_LAB", "top": 14277, "time_ns": 1798456058803553556}
+{"event": "start", "cmd": {"op": "step", "name": "R2_LCA", "form": "R2", "base": "R2_A", "s": "R2_C", "p": "R2_A", "cut": 11, "split": 12, "pos": 11, "token": 4695}, "time_ns": 1798456058805230190}
+{"event": "done", "name": "R2_LCA", "top": 14277, "time_ns": 1798456060183579450}
+{"event": "start", "cmd": {"op": "step", "name": "R2_LAC", "form": "R2", "base": "R2_A", "s": "R2_A", "p": "R2_C", "cut": 11, "split": 12, "pos": 11, "token": 4695}, "time_ns": 1798456060185254195}
+{"event": "done", "name": "R2_LAC", "top": 14277, "time_ns": 1798456061633423423}
+{"event": "start", "cmd": {"op": "step", "name": "R2_LCB", "form": "R2", "base": "R2_B", "s": "R2_C", "p": "R2_B", "cut": 11, "split": 12, "pos": 11, "token": 4695}, "time_ns": 1798456061635062311}
+{"event": "done", "name": "R2_LCB", "top": 14277, "time_ns": 1798456063077550213}
+{"event": "start", "cmd": {"op": "step", "name": "R2_LBC", "form": "R2", "base": "R2_B", "s": "R2_B", "p": "R2_C", "cut": 11, "split": 12, "pos": 11, "token": 4695}, "time_ns": 1798456063079191510}
+{"event": "done", "name": "R2_LBC", "top": 14277, "time_ns": 1798456064476164608}
+{"event": "start", "cmd": {"op": "step", "name": "R2_TBA", "form": "R2", "base": "R2_A", "s": "R2_B", "p": "R2_A", "cut": 10, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456064477694198}
+{"event": "done", "name": "R2_TBA", "top": 14277, "time_ns": 1798456065909398432}
+{"event": "start", "cmd": {"op": "step", "name": "R2_TAB", "form": "R2", "base": "R2_A", "s": "R2_A", "p": "R2_B", "cut": 10, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456065910950845}
+{"event": "done", "name": "R2_TAB", "top": 14277, "time_ns": 1798456067296222531}
+{"event": "start", "cmd": {"op": "step", "name": "R2_TCA", "form": "R2", "base": "R2_A", "s": "R2_C", "p": "R2_A", "cut": 10, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456067297783633}
+{"event": "done", "name": "R2_TCA", "top": 14277, "time_ns": 1798456068754446631}
+{"event": "start", "cmd": {"op": "step", "name": "R2_TAC", "form": "R2", "base": "R2_A", "s": "R2_A", "p": "R2_C", "cut": 10, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456068755961789}
+{"event": "done", "name": "R2_TAC", "top": 14277, "time_ns": 1798456070163116164}
+{"event": "start", "cmd": {"op": "step", "name": "R2_TCB", "form": "R2", "base": "R2_B", "s": "R2_C", "p": "R2_B", "cut": 10, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456070164603803}
+{"event": "done", "name": "R2_TCB", "top": 14277, "time_ns": 1798456071607226649}
+{"event": "start", "cmd": {"op": "step", "name": "R2_TBC", "form": "R2", "base": "R2_B", "s": "R2_B", "p": "R2_C", "cut": 10, "split": null, "pos": 11, "token": 4695}, "time_ns": 1798456071608726398}
+{"event": "done", "name": "R2_TBC", "top": 14277, "time_ns": 1798456073012005212}
+{"event": "start", "cmd": {"op": "step", "name": "R2_AA_t3", "form": "R2", "base": "R2_AA", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 14277}, "time_ns": 1798456073013529888}
+{"event": "done", "name": "R2_AA_t3", "top": 236761, "time_ns": 1798456074591988628}
+{"event": "start", "cmd": {"op": "step", "name": "R2_AA_t4", "form": "R2", "base": "R2_AA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 236761}, "time_ns": 1798456074593436306}
+{"event": "done", "name": "R2_AA_t4", "top": 108, "time_ns": 1798456076037141268}
+{"event": "start", "cmd": {"op": "step", "name": "R2_BB_t3", "form": "R2", "base": "R2_BB", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 14277}, "time_ns": 1798456076038891693}
+{"event": "done", "name": "R2_BB_t3", "top": 236761, "time_ns": 1798456077488798400}
+{"event": "start", "cmd": {"op": "step", "name": "R2_BB_t4", "form": "R2", "base": "R2_BB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 236761}, "time_ns": 1798456077490268954}
+{"event": "done", "name": "R2_BB_t4", "top": 108, "time_ns": 1798456078919909146}
+{"event": "start", "cmd": {"op": "step", "name": "R2_XBA_t3", "form": "R2", "base": "R2_XBA", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 39253}, "time_ns": 1798456078921361498}
+{"event": "done", "name": "R2_XBA_t3", "top": 236761, "time_ns": 1798456080314593687}
+{"event": "start", "cmd": {"op": "step", "name": "R2_XBA_t4", "form": "R2", "base": "R2_XBA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 236761}, "time_ns": 1798456080315948374}
+{"event": "done", "name": "R2_XBA_t4", "top": 108, "time_ns": 1798456081757964230}
+{"event": "start", "cmd": {"op": "step", "name": "R2_XAB_t3", "form": "R2", "base": "R2_XAB", "s": null, "p": null, "cut": null, "split": null, "pos": 12, "token": 14277}, "time_ns": 1798456081759442496}
+{"event": "done", "name": "R2_XAB_t3", "top": 236761, "time_ns": 1798456083197701050}
+{"event": "start", "cmd": {"op": "step", "name": "R2_XAB_t4", "form": "R2", "base": "R2_XAB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 13, "token": 236761}, "time_ns": 1798456083199323014}
+{"event": "done", "name": "R2_XAB_t4", "top": 108, "time_ns": 1798456084569132515}
+{"event": "start", "cmd": {"op": "import", "form": "S1", "name": "S1_A", "role": "A"}, "time_ns": 1798456084570676102}
+{"event": "done", "name": "S1_A", "top": 4257, "time_ns": 1798456084592664393}
+{"event": "start", "cmd": {"op": "import", "form": "S1", "name": "S1_B", "role": "B"}, "time_ns": 1798456084594277307}
+{"event": "done", "name": "S1_B", "top": 4257, "time_ns": 1798456084617058939}
+{"event": "start", "cmd": {"op": "import", "form": "S1", "name": "S1_C", "role": "C"}, "time_ns": 1798456084618576518}
+{"event": "done", "name": "S1_C", "top": 40496, "time_ns": 1798456084640209134}
+{"event": "start", "cmd": {"op": "step", "name": "S1_AA", "form": "S1", "base": "S1_A", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456084641706176}
+{"event": "done", "name": "S1_AA", "top": 7959, "time_ns": 1798456085968956855}
+{"event": "start", "cmd": {"op": "step", "name": "S1_BB", "form": "S1", "base": "S1_B", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456085970446035}
+{"event": "done", "name": "S1_BB", "top": 15400, "time_ns": 1798456087403503232}
+{"event": "start", "cmd": {"op": "step", "name": "S1_CC", "form": "S1", "base": "S1_C", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456087405630088}
+{"event": "done", "name": "S1_CC", "top": 5711, "time_ns": 1798456088725316283}
+{"event": "start", "cmd": {"op": "step", "name": "S1_sham", "form": "S1", "base": "S1_A", "s": "S1_A", "p": "S1_A", "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456088726764002}
+{"event": "done", "name": "S1_sham", "top": 7959, "time_ns": 1798456090168191693}
+{"event": "start", "cmd": {"op": "step", "name": "S1_full", "form": "S1", "base": "S1_A", "s": "S1_B", "p": "S1_B", "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456090169712752}
+{"event": "done", "name": "S1_full", "top": 15400, "time_ns": 1798456091568028311}
+{"event": "start", "cmd": {"op": "step", "name": "S1_XBA", "form": "S1", "base": "S1_A", "s": "S1_B", "p": "S1_A", "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456091569605940}
+{"event": "done", "name": "S1_XBA", "top": 15400, "time_ns": 1798456093017022461}
+{"event": "start", "cmd": {"op": "step", "name": "S1_XAB", "form": "S1", "base": "S1_A", "s": "S1_A", "p": "S1_B", "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456093018513143}
+{"event": "done", "name": "S1_XAB", "top": 7959, "time_ns": 1798456094341351456}
+{"event": "start", "cmd": {"op": "step", "name": "S1_XCA", "form": "S1", "base": "S1_A", "s": "S1_C", "p": "S1_A", "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456094343095051}
+{"event": "done", "name": "S1_XCA", "top": 15400, "time_ns": 1798456095718367778}
+{"event": "start", "cmd": {"op": "step", "name": "S1_XAC", "form": "S1", "base": "S1_A", "s": "S1_A", "p": "S1_C", "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456095719897862}
+{"event": "done", "name": "S1_XAC", "top": 7959, "time_ns": 1798456097021080781}
+{"event": "start", "cmd": {"op": "step", "name": "S1_XCB", "form": "S1", "base": "S1_B", "s": "S1_C", "p": "S1_B", "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456097022686644}
+{"event": "done", "name": "S1_XCB", "top": 15400, "time_ns": 1798456098394447788}
+{"event": "start", "cmd": {"op": "step", "name": "S1_XBC", "form": "S1", "base": "S1_B", "s": "S1_B", "p": "S1_C", "cut": null, "split": null, "pos": 9, "token": 4257}, "time_ns": 1798456098395982659}
+{"event": "done", "name": "S1_XBC", "top": 15400, "time_ns": 1798456099708572022}
+{"event": "start", "cmd": {"op": "step", "name": "S1_LBA", "form": "S1", "base": "S1_A", "s": "S1_B", "p": "S1_A", "cut": 9, "split": 12, "pos": 9, "token": 4257}, "time_ns": 1798456099710096691}
+{"event": "done", "name": "S1_LBA", "top": 7959, "time_ns": 1798456101068442867}
+{"event": "start", "cmd": {"op": "step", "name": "S1_LAB", "form": "S1", "base": "S1_A", "s": "S1_A", "p": "S1_B", "cut": 9, "split": 12, "pos": 9, "token": 4257}, "time_ns": 1798456101071256983}
+{"event": "done", "name": "S1_LAB", "top": 15400, "time_ns": 1798456102412809205}
+{"event": "start", "cmd": {"op": "step", "name": "S1_LCA", "form": "S1", "base": "S1_A", "s": "S1_C", "p": "S1_A", "cut": 9, "split": 12, "pos": 9, "token": 4257}, "time_ns": 1798456102414325341}
+{"event": "done", "name": "S1_LCA", "top": 7959, "time_ns": 1798456103744783658}
+{"event": "start", "cmd": {"op": "step", "name": "S1_LAC", "form": "S1", "base": "S1_A", "s": "S1_A", "p": "S1_C", "cut": 9, "split": 12, "pos": 9, "token": 4257}, "time_ns": 1798456103746315991}
+{"event": "done", "name": "S1_LAC", "top": 5711, "time_ns": 1798456105123374792}
+{"event": "start", "cmd": {"op": "step", "name": "S1_LCB", "form": "S1", "base": "S1_B", "s": "S1_C", "p": "S1_B", "cut": 9, "split": 12, "pos": 9, "token": 4257}, "time_ns": 1798456105124909249}
+{"event": "done", "name": "S1_LCB", "top": 15400, "time_ns": 1798456106437498488}
+{"event": "start", "cmd": {"op": "step", "name": "S1_LBC", "form": "S1", "base": "S1_B", "s": "S1_B", "p": "S1_C", "cut": 9, "split": 12, "pos": 9, "token": 4257}, "time_ns": 1798456106438975538}
+{"event": "done", "name": "S1_LBC", "top": 5711, "time_ns": 1798456107818222580}
+{"event": "start", "cmd": {"op": "step", "name": "S1_AA_t3", "form": "S1", "base": "S1_AA", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 7959}, "time_ns": 1798456107819740549}
+{"event": "done", "name": "S1_AA_t3", "top": 236761, "time_ns": 1798456109225828540}
+{"event": "start", "cmd": {"op": "step", "name": "S1_AA_t4", "form": "S1", "base": "S1_AA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 236761}, "time_ns": 1798456109227382529}
+{"event": "done", "name": "S1_AA_t4", "top": 106, "time_ns": 1798456110632588421}
+{"event": "start", "cmd": {"op": "step", "name": "S1_BB_t3", "form": "S1", "base": "S1_BB", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 15400}, "time_ns": 1798456110634103241}
+{"event": "done", "name": "S1_BB_t3", "top": 236761, "time_ns": 1798456112065804523}
+{"event": "start", "cmd": {"op": "step", "name": "S1_BB_t4", "form": "S1", "base": "S1_BB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 236761}, "time_ns": 1798456112068205047}
+{"event": "done", "name": "S1_BB_t4", "top": 106, "time_ns": 1798456113529840041}
+{"event": "start", "cmd": {"op": "step", "name": "S1_XBA_t3", "form": "S1", "base": "S1_XBA", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 15400}, "time_ns": 1798456113531333861}
+{"event": "done", "name": "S1_XBA_t3", "top": 236761, "time_ns": 1798456114881535013}
+{"event": "start", "cmd": {"op": "step", "name": "S1_XBA_t4", "form": "S1", "base": "S1_XBA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 236761}, "time_ns": 1798456114883183019}
+{"event": "done", "name": "S1_XBA_t4", "top": 106, "time_ns": 1798456116265926350}
+{"event": "start", "cmd": {"op": "step", "name": "S1_XAB_t3", "form": "S1", "base": "S1_XAB", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 7959}, "time_ns": 1798456116267755713}
+{"event": "done", "name": "S1_XAB_t3", "top": 236761, "time_ns": 1798456117596768130}
+{"event": "start", "cmd": {"op": "step", "name": "S1_XAB_t4", "form": "S1", "base": "S1_XAB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 11, "token": 236761}, "time_ns": 1798456117598295403}
+{"event": "done", "name": "S1_XAB_t4", "top": 106, "time_ns": 1798456118927660926}
+{"event": "start", "cmd": {"op": "import", "form": "S2", "name": "S2_A", "role": "A"}, "time_ns": 1798456118929258703}
+{"event": "done", "name": "S2_A", "top": 4257, "time_ns": 1798456118951373445}
+{"event": "start", "cmd": {"op": "import", "form": "S2", "name": "S2_B", "role": "B"}, "time_ns": 1798456118952886347}
+{"event": "done", "name": "S2_B", "top": 4257, "time_ns": 1798456118975568628}
+{"event": "start", "cmd": {"op": "import", "form": "S2", "name": "S2_C", "role": "C"}, "time_ns": 1798456118977220061}
+{"event": "done", "name": "S2_C", "top": 40496, "time_ns": 1798456118997883742}
+{"event": "start", "cmd": {"op": "step", "name": "S2_AA", "form": "S2", "base": "S2_A", "s": null, "p": null, "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456118999276804}
+{"event": "done", "name": "S2_AA", "top": 7959, "time_ns": 1798456120349347227}
+{"event": "start", "cmd": {"op": "step", "name": "S2_BB", "form": "S2", "base": "S2_B", "s": null, "p": null, "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456120350849796}
+{"event": "done", "name": "S2_BB", "top": 15400, "time_ns": 1798456121625372758}
+{"event": "start", "cmd": {"op": "step", "name": "S2_CC", "form": "S2", "base": "S2_C", "s": null, "p": null, "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456121627144122}
+{"event": "done", "name": "S2_CC", "top": 5711, "time_ns": 1798456122966136607}
+{"event": "start", "cmd": {"op": "step", "name": "S2_sham", "form": "S2", "base": "S2_A", "s": "S2_A", "p": "S2_A", "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456122967732437}
+{"event": "done", "name": "S2_sham", "top": 7959, "time_ns": 1798456124282348525}
+{"event": "start", "cmd": {"op": "step", "name": "S2_full", "form": "S2", "base": "S2_A", "s": "S2_B", "p": "S2_B", "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456124283882598}
+{"event": "done", "name": "S2_full", "top": 15400, "time_ns": 1798456125670576051}
+{"event": "start", "cmd": {"op": "step", "name": "S2_XBA", "form": "S2", "base": "S2_A", "s": "S2_B", "p": "S2_A", "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456125672753584}
+{"event": "done", "name": "S2_XBA", "top": 15400, "time_ns": 1798456126998768564}
+{"event": "start", "cmd": {"op": "step", "name": "S2_XAB", "form": "S2", "base": "S2_A", "s": "S2_A", "p": "S2_B", "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456127000322012}
+{"event": "done", "name": "S2_XAB", "top": 7959, "time_ns": 1798456128360001843}
+{"event": "start", "cmd": {"op": "step", "name": "S2_XCA", "form": "S2", "base": "S2_A", "s": "S2_C", "p": "S2_A", "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456128363598692}
+{"event": "done", "name": "S2_XCA", "top": 5711, "time_ns": 1798456129698523839}
+{"event": "start", "cmd": {"op": "step", "name": "S2_XAC", "form": "S2", "base": "S2_A", "s": "S2_A", "p": "S2_C", "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456129700048082}
+{"event": "done", "name": "S2_XAC", "top": 7959, "time_ns": 1798456131059860935}
+{"event": "start", "cmd": {"op": "step", "name": "S2_XCB", "form": "S2", "base": "S2_B", "s": "S2_C", "p": "S2_B", "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456131061398365}
+{"event": "done", "name": "S2_XCB", "top": 5711, "time_ns": 1798456132402631314}
+{"event": "start", "cmd": {"op": "step", "name": "S2_XBC", "form": "S2", "base": "S2_B", "s": "S2_B", "p": "S2_C", "cut": null, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456132404249435}
+{"event": "done", "name": "S2_XBC", "top": 15400, "time_ns": 1798456133720770789}
+{"event": "start", "cmd": {"op": "step", "name": "S2_LBA", "form": "S2", "base": "S2_A", "s": "S2_B", "p": "S2_A", "cut": 8, "split": 12, "pos": 8, "token": 4257}, "time_ns": 1798456133722296612}
+{"event": "done", "name": "S2_LBA", "top": 7959, "time_ns": 1798456135108144378}
+{"event": "start", "cmd": {"op": "step", "name": "S2_LAB", "form": "S2", "base": "S2_A", "s": "S2_A", "p": "S2_B", "cut": 8, "split": 12, "pos": 8, "token": 4257}, "time_ns": 1798456135114131327}
+{"event": "done", "name": "S2_LAB", "top": 15400, "time_ns": 1798456136449550732}
+{"event": "start", "cmd": {"op": "step", "name": "S2_LCA", "form": "S2", "base": "S2_A", "s": "S2_C", "p": "S2_A", "cut": 8, "split": 12, "pos": 8, "token": 4257}, "time_ns": 1798456136451075099}
+{"event": "done", "name": "S2_LCA", "top": 7959, "time_ns": 1798456137814188726}
+{"event": "start", "cmd": {"op": "step", "name": "S2_LAC", "form": "S2", "base": "S2_A", "s": "S2_A", "p": "S2_C", "cut": 8, "split": 12, "pos": 8, "token": 4257}, "time_ns": 1798456137815753867}
+{"event": "done", "name": "S2_LAC", "top": 5711, "time_ns": 1798456139155896629}
+{"event": "start", "cmd": {"op": "step", "name": "S2_LCB", "form": "S2", "base": "S2_B", "s": "S2_C", "p": "S2_B", "cut": 8, "split": 12, "pos": 8, "token": 4257}, "time_ns": 1798456139157793067}
+{"event": "done", "name": "S2_LCB", "top": 15400, "time_ns": 1798456140523235389}
+{"event": "start", "cmd": {"op": "step", "name": "S2_LBC", "form": "S2", "base": "S2_B", "s": "S2_B", "p": "S2_C", "cut": 8, "split": 12, "pos": 8, "token": 4257}, "time_ns": 1798456140524730884}
+{"event": "done", "name": "S2_LBC", "top": 5711, "time_ns": 1798456141884743177}
+{"event": "start", "cmd": {"op": "step", "name": "S2_TBA", "form": "S2", "base": "S2_A", "s": "S2_B", "p": "S2_A", "cut": 7, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456141886163188}
+{"event": "done", "name": "S2_TBA", "top": 15400, "time_ns": 1798456143260253051}
+{"event": "start", "cmd": {"op": "step", "name": "S2_TAB", "form": "S2", "base": "S2_A", "s": "S2_A", "p": "S2_B", "cut": 7, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456143261833963}
+{"event": "done", "name": "S2_TAB", "top": 7959, "time_ns": 1798456144629387955}
+{"event": "start", "cmd": {"op": "step", "name": "S2_TCA", "form": "S2", "base": "S2_A", "s": "S2_C", "p": "S2_A", "cut": 7, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456144630808420}
+{"event": "done", "name": "S2_TCA", "top": 5711, "time_ns": 1798456145993014463}
+{"event": "start", "cmd": {"op": "step", "name": "S2_TAC", "form": "S2", "base": "S2_A", "s": "S2_A", "p": "S2_C", "cut": 7, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456145994445529}
+{"event": "done", "name": "S2_TAC", "top": 7959, "time_ns": 1798456147352358296}
+{"event": "start", "cmd": {"op": "step", "name": "S2_TCB", "form": "S2", "base": "S2_B", "s": "S2_C", "p": "S2_B", "cut": 7, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456147353805970}
+{"event": "done", "name": "S2_TCB", "top": 5711, "time_ns": 1798456148671927453}
+{"event": "start", "cmd": {"op": "step", "name": "S2_TBC", "form": "S2", "base": "S2_B", "s": "S2_B", "p": "S2_C", "cut": 7, "split": null, "pos": 8, "token": 4257}, "time_ns": 1798456148673997025}
+{"event": "done", "name": "S2_TBC", "top": 15400, "time_ns": 1798456150080795546}
+{"event": "start", "cmd": {"op": "step", "name": "S2_AA_t3", "form": "S2", "base": "S2_AA", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 7959}, "time_ns": 1798456150082660602}
+{"event": "done", "name": "S2_AA_t3", "top": 236761, "time_ns": 1798456151410787202}
+{"event": "start", "cmd": {"op": "step", "name": "S2_AA_t4", "form": "S2", "base": "S2_AA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 236761}, "time_ns": 1798456151414582163}
+{"event": "done", "name": "S2_AA_t4", "top": 1030, "time_ns": 1798456152786641415}
+{"event": "start", "cmd": {"op": "step", "name": "S2_BB_t3", "form": "S2", "base": "S2_BB", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 15400}, "time_ns": 1798456152788355009}
+{"event": "done", "name": "S2_BB_t3", "top": 236761, "time_ns": 1798456154117274086}
+{"event": "start", "cmd": {"op": "step", "name": "S2_BB_t4", "form": "S2", "base": "S2_BB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 236761}, "time_ns": 1798456154118824901}
+{"event": "done", "name": "S2_BB_t4", "top": 1030, "time_ns": 1798456155518394023}
+{"event": "start", "cmd": {"op": "step", "name": "S2_XBA_t3", "form": "S2", "base": "S2_XBA", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 15400}, "time_ns": 1798456155520430894}
+{"event": "done", "name": "S2_XBA_t3", "top": 236761, "time_ns": 1798456156957992136}
+{"event": "start", "cmd": {"op": "step", "name": "S2_XBA_t4", "form": "S2", "base": "S2_XBA_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 236761}, "time_ns": 1798456156959388783}
+{"event": "done", "name": "S2_XBA_t4", "top": 1030, "time_ns": 1798456158343431580}
+{"event": "start", "cmd": {"op": "step", "name": "S2_XAB_t3", "form": "S2", "base": "S2_XAB", "s": null, "p": null, "cut": null, "split": null, "pos": 9, "token": 7959}, "time_ns": 1798456158348355545}
+{"event": "done", "name": "S2_XAB_t3", "top": 236761, "time_ns": 1798456159690022754}
+{"event": "start", "cmd": {"op": "step", "name": "S2_XAB_t4", "form": "S2", "base": "S2_XAB_t3", "s": null, "p": null, "cut": null, "split": null, "pos": 10, "token": 236761}, "time_ns": 1798456159691543479}
+{"event": "done", "name": "S2_XAB_t4", "top": 1030, "time_ns": 1798456161047847947}

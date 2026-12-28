@@ -1,0 +1,14 @@
+   Compiling num-traits v0.2.19
+   Compiling num-complex v0.4.6
+   Compiling num-integer v0.1.46
+   Compiling rmp v0.8.15
+   Compiling rand_distr v0.4.3
+   Compiling rmp-serde v1.3.1
+   Compiling ndarray v0.16.1
+   Compiling larql-core v0.2.0 (/home/pat/Projects/larql-research/kv-selectivity-v4/src/crates/larql-core)
+   Compiling larql-models v0.2.0 (/home/pat/Projects/larql-research/kv-selectivity-v4/src/crates/larql-models)
+   Compiling larql-compute v0.2.0 (/home/pat/Projects/larql-research/kv-selectivity-v4/src/crates/larql-compute)
+   Compiling larql-vindex v0.2.0 (/home/pat/Projects/larql-research/kv-selectivity-v4/src/crates/larql-vindex)
+   Compiling larql-inference v0.2.0 (/home/pat/Projects/larql-research/kv-selectivity-v4/src/crates/larql-inference)
+   Compiling larql-lql v0.2.0 (/home/pat/Projects/larql-research/kv-selectivity-v4/src/crates/larql-lql)
+    Finished `release` profile [optimized + debuginfo] target(s) in 1m 09s

@@ -1,0 +1,12 @@
+{"event": "start", "cmd": {"name": "01_F1_A", "form": "F1", "op": "prefill", "role": "A"}, "time_ns": 1798045771483006333}
+{"event": "done", "name": "01_F1_A", "top": 1799, "time_ns": 1798045877347741404}
+{"event": "start", "cmd": {"name": "01_F1_B", "form": "F1", "op": "prefill", "role": "B"}, "time_ns": 1798045877352862920}
+{"event": "done", "name": "01_F1_B", "top": 1799, "time_ns": 1798045879813102997}
+{"event": "start", "cmd": {"name": "01_F1_C", "form": "F1", "op": "prefill", "role": "C"}, "time_ns": 1798045879819221248}
+{"event": "done", "name": "01_F1_C", "top": 1799, "time_ns": 1798045882251298781}
+{"event": "start", "cmd": {"name": "01_F2_A", "form": "F2", "op": "prefill", "role": "A"}, "time_ns": 1798045882253123381}
+{"event": "done", "name": "01_F2_A", "top": 1799, "time_ns": 1798045884702136761}
+{"event": "start", "cmd": {"name": "01_F2_B", "form": "F2", "op": "prefill", "role": "B"}, "time_ns": 1798045884703790354}
+{"event": "done", "name": "01_F2_B", "top": 506, "time_ns": 1798045887196369720}
+{"event": "start", "cmd": {"name": "01_F2_C", "form": "F2", "op": "prefill", "role": "C"}, "time_ns": 1798045887198159965}
+{"event": "done", "name": "01_F2_C", "top": 1799, "time_ns": 1798045889646208501}

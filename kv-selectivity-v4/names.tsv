@@ -1,0 +1,20 @@
+job	word	argmax	rank_london	rank_chicago	london_minus_chicago
+BP0	" United Kingdom."	" It"	2	2958	15.7447
+BP1	" United States."	" It"	130	2	-9.8093
+BT0	" United Kingdom."	" It"	2	4771	17.0055
+BT1	" United States."	" It"	129	3	-9.6593
+IP0	" United States."	" It"	80	2	-8.5941
+IP1	" United Kingdom."	" London"	1	2980	15.2576
+IT0	" United States."	"\n\n"	88	2	-8.4909
+IT1	" United Kingdom."	" London"	1	4609	16.5571
+KP0	" United Kingdom."	"\n\n"	3	4890	15.6307
+KP1	" United States."	" It"	90	2	-9.1645
+VP0	" United States."	"\n\n"	87	2	-6.6072
+VP1	" United Kingdom."	"\n\n"	4	2314	11.5695
+VT1	" United Kingdom."	"\n\n"	3	6477	12.8733
+WP0	" United Kingdom."	" It"	4	15949	18.3512
+WP1	" United States."	" It"	1450	3	-12.9857
+DP0	" United States."	"\n\n"	4	366	9.9542
+DP1	" United Kingdom."	"\n\n"	69	6	-4.6905
+DT0	" United States."	"\n\n"	7	703	8.4532
+DT1	" United Kingdom."	"\n\n"	141	15	-4.765

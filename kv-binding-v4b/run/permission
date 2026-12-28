@@ -1,0 +1,47 @@
+{
+  "cmd": [
+    "systemd-run",
+    "--user",
+    "--wait",
+    "--collect",
+    "--pipe",
+    "--unit=larql-kvb4-run-56ebf36e21",
+    "--working-directory=/home/pat/Projects/larql-research/kv-binding-v4b",
+    "--property=MemoryHigh=22G",
+    "--property=MemoryMax=24G",
+    "--property=MemorySwapMax=8G",
+    "--property=RuntimeMaxSec=1790",
+    "--property=TimeoutStopSec=5",
+    "--property=UMask=0077",
+    "/usr/bin/env",
+    "-i",
+    "HOME=/home/pat",
+    "PATH=/usr/bin:/bin",
+    "LANG=C.UTF-8",
+    "OPENBLAS_NUM_THREADS=1",
+    "RAYON_NUM_THREADS=10",
+    "TOKENIZERS_PARALLELISM=false",
+    "/home/pat/Projects/pokeprice/.venv/bin/python",
+    "-B",
+    "controller.py",
+    "run"
+  ],
+  "unit": "larql-kvb4-run-56ebf36e21",
+  "pre": {
+    "time": 1798458037.2940755,
+    "memory_kib": {
+      "MemAvailable": 25775864,
+      "SwapFree": 8470132
+    },
+    "heavy": []
+  },
+  "model_before": 1798458107.721111,
+  "ready": {
+    "time": 1798458117.3476143,
+    "memory_kib": {
+      "MemAvailable": 26154204,
+      "SwapFree": 8474604
+    },
+    "heavy": []
+  }
+}

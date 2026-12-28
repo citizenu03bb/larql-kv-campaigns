@@ -1,0 +1,39 @@
+diff --git a/crates/larql-compute/src/ffn/weight.rs b/crates/larql-compute/src/ffn/weight.rs
+index 9f9d76d45..e261e9551 100644
+--- a/crates/larql-compute/src/ffn/weight.rs
++++ b/crates/larql-compute/src/ffn/weight.rs
+@@ -183,8 +183,15 @@ pub(crate) fn apply_down_overrides(
+                     row_override.feature
+                 );
+             }
++            let mut norm = 0.0f64;
+             for (output, replacement) in out_row.iter_mut().zip(down) {
+-                *output += alpha * replacement;
++                let contribution = alpha * replacement;
++                *output += contribution;
++                norm += f64::from(contribution).powi(2);
++            }
++            if std::env::var_os("M2B_LAYER").is_some() {
++                assert!(norm.is_finite() && alpha.is_finite());
++                eprintln!("M2B_ROW {layer} {} {sequence} {alpha} {}", row_override.feature, norm.sqrt());
+             }
+         }
+     }
+diff --git a/crates/larql-compute/src/kquant_forward/cached.rs b/crates/larql-compute/src/kquant_forward/cached.rs
+index eaa0dd7d8..6fd325c96 100644
+--- a/crates/larql-compute/src/kquant_forward/cached.rs
++++ b/crates/larql-compute/src/kquant_forward/cached.rs
+@@ -276,7 +276,12 @@ pub fn predict_kquant_decode_step(
+             h_pa
+         };
+ 
+-        let h_post_ffn = if index.ffn_row_overrides(layer).is_some() {
++        // M2b: keep the patched layer's numerical path identical for the native counterfactual.
++        let matched = std::env::var("M2B_LAYER").ok().and_then(|v| v.parse::<usize>().ok()) == Some(layer);
++        if matched {
++            eprintln!("M2B_KERNEL {layer} {}", index.ffn_row_overrides(layer).is_some());
++        }
++        let h_post_ffn = if matched || index.ffn_row_overrides(layer).is_some() {
+             let ffn = crate::ffn::Q4kMatmulFfn { weights, index };
+             run_ffn(weights, &h_post_attn, layer, &ffn, false).0
+         } else {

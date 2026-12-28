@@ -1,0 +1,8 @@
+larql_compute=/home/pat/Projects/larql-research/kv-selectivity-v4/src/../build/release/deps/liblarql_compute-20a24d8f589bf17f.rlib
+larql_inference=/home/pat/Projects/larql-research/kv-selectivity-v4/src/../build/release/deps/liblarql_inference-dd38f7104cf3563e.rlib
+larql_models=/home/pat/Projects/larql-research/kv-selectivity-v4/src/../build/release/deps/liblarql_models-2a72e86a67ffd81a.rlib
+larql_vindex=/home/pat/Projects/larql-research/kv-selectivity-v4/src/../build/release/deps/liblarql_vindex-1c30f663a95ad56e.rlib
+ndarray=/home/pat/Projects/larql-research/kv-selectivity-v4/src/../build/release/deps/libndarray-f784c359a9f891a3.rlib
+sha2=/home/pat/Projects/larql-research/kv-selectivity-v4/src/../build/release/deps/libsha2-4543a2f08bbeba92.rlib
+serde=/home/pat/Projects/larql-research/kv-selectivity-v4/src/../build/release/deps/libserde-b0cafbad963f55dd.rlib
+serde_json=/home/pat/Projects/larql-research/kv-selectivity-v4/src/../build/release/deps/libserde_json-41b06630c2729786.rlib

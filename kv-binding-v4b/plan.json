@@ -1,0 +1,40 @@
+{
+  "prefix": "In this fictional world, the chemical symbol for",
+  "stem": "The chemical element",
+  "names": [
+    " gold",
+    " silver",
+    " copper"
+  ],
+  "symbols": [
+    " Au",
+    " Ag",
+    " Cu"
+  ],
+  "qs": {
+    "P": [
+      " has the chemical symbol",
+      2
+    ],
+    "T": [
+      " is represented by the symbol",
+      2
+    ],
+    "N": [
+      " has atomic number",
+      4
+    ],
+    "M": [
+      " has an atomic mass of approximately",
+      5
+    ]
+  },
+  "costs": {
+    "P": 6,
+    "T": 7,
+    "N": 7,
+    "M": 11
+  },
+  "setup": 71,
+  "cap": 491
+}

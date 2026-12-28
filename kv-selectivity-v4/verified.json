@@ -1,0 +1,59 @@
+{
+  "steps": 439,
+  "jobs": 59,
+  "seconds": 825.1391313320055,
+  "admissible": {
+    "P": true,
+    "T": true,
+    "R": true,
+    "H": true,
+    "N": false
+  },
+  "W_veto": false,
+  "methods": {
+    "I": {
+      "switched": [
+        "P",
+        "T",
+        "R",
+        "H"
+      ],
+      "kept": [],
+      "full": true,
+      "strict_before_tail_review": false,
+      "donor_profile": false
+    },
+    "K": {
+      "switched": [],
+      "kept": [
+        "P"
+      ],
+      "full": false,
+      "strict_before_tail_review": false,
+      "donor_profile": false
+    },
+    "V": {
+      "switched": [
+        "P",
+        "R",
+        "H"
+      ],
+      "kept": [],
+      "full": true,
+      "strict_before_tail_review": false,
+      "donor_profile": false
+    },
+    "D": {
+      "switched": [
+        "P",
+        "T"
+      ],
+      "kept": [
+        "H"
+      ],
+      "full": true,
+      "strict_before_tail_review": false,
+      "donor_profile": false
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "cmd": [
+    "systemd-run",
+    "--user",
+    "--wait",
+    "--collect",
+    "--pipe",
+    "--unit=larql-kvs4-run-5fac8e9846",
+    "--working-directory=/home/pat/Projects/larql-research/kv-selectivity-v4",
+    "--property=MemoryHigh=22G",
+    "--property=MemoryMax=24G",
+    "--property=MemorySwapMax=8G",
+    "--property=RuntimeMaxSec=1790",
+    "--property=TimeoutStopSec=5",
+    "--property=UMask=0077",
+    "/usr/bin/env",
+    "-i",
+    "HOME=/home/pat",
+    "PATH=/usr/bin:/bin",
+    "LANG=C.UTF-8",
+    "OPENBLAS_NUM_THREADS=1",
+    "RAYON_NUM_THREADS=10",
+    "TOKENIZERS_PARALLELISM=false",
+    "/home/pat/Projects/pokeprice/.venv/bin/python",
+    "-B",
+    "controller.py",
+    "run"
+  ],
+  "unit": "larql-kvs4-run-5fac8e9846",
+  "pre": {
+    "time": 1798457014.8173444,
+    "memory_kib": {
+      "MemAvailable": 25578328,
+      "SwapFree": 8544552
+    },
+    "heavy": []
+  },
+  "model_before": 1798457082.702337,
+  "ready": {
+    "time": 1798457092.6434553,
+    "memory_kib": {
+      "MemAvailable": 25978488,
+      "SwapFree": 8512332
+    },
+    "heavy": []
+  }
+}

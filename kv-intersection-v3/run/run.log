@@ -1,0 +1,7 @@
+Running as unit: larql-kvi3-run-abf72f0a4b.service; invocation ID: a6ffed60f2aa47adacdcc63e8b8a096a
+Counter({'step': 112, 'import': 26, 'prefill': 6})
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 22min 37.996s
+             CPU time consumed: 30min 40.845s
+                   Memory peak: 22G (swap: 5G)

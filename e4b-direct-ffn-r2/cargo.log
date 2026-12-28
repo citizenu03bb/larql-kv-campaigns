@@ -1,0 +1,72 @@
+   Compiling larql-compute v0.2.0 (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/src/crates/larql-compute)
+   Compiling larql-vindex v0.2.0 (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/src/crates/larql-vindex)
+   Compiling larql-inference v0.2.0 (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/src/crates/larql-inference)
+   Compiling larql-lql v0.2.0 (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/src/crates/larql-lql)
+    Finished `release` profile [optimized + debuginfo] target(s) in 1m 06s
+   Compiling larql-compute v0.2.0 (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/src/crates/larql-compute)
+    Finished `release` profile [optimized + debuginfo] target(s) in 23.94s
+     Running unittests src/lib.rs (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/build/release/deps/larql_compute-a440232a8eb6c0d0)
+
+running 1019 tests
+....................................................................................... 87/1019
+....................................................................................... 174/1019
+......................................i................................................ 261/1019
+....................................................................................... 348/1019
+....................................................................................... 435/1019
+......................................................i................................ 522/1019
+....................................................................................... 609/1019
+....................................................................................... 696/1019
+....................................................................................... 783/1019
+....................................................................................... 870/1019
+....................................................................................... 957/1019
+..............................................................
+test result: ok. 1017 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 34.51s
+
+     Running tests/test_backend_matmul_quant.rs (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/build/release/deps/test_backend_matmul_quant-1d3531ba457ec7cb)
+
+running 18 tests
+..................
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_correctness.rs (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/build/release/deps/test_correctness-5aebd61cea883293)
+
+running 9 tests
+.........
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/test_moe_reference_parity.rs (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/build/release/deps/test_moe_reference_parity-218917c97e12a4ac)
+
+running 2 tests
+..
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_moe_route_trace_off.rs (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/build/release/deps/test_moe_route_trace_off-ad2a16a72a53894a)
+
+running 1 test
+.
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_moe_route_trace_on.rs (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/build/release/deps/test_moe_route_trace_on-01fda8cef889a936)
+
+running 1 test
+.
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_q4_x86_correctness.rs (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/build/release/deps/test_q4_x86_correctness-b1b7c2d855971ded)
+
+running 3 tests
+...
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_q4k_parity.rs (/home/pat/Projects/larql-research/e4b-direct-ffn-r2/build/release/deps/test_q4k_parity-ffadd31cff6bfcf2)
+
+running 4 tests
+....
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests larql_compute
+
+running 4 tests
+iii.
+test result: ok. 1 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
