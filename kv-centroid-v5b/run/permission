@@ -1,0 +1,47 @@
+{
+  "cmd": [
+    "systemd-run",
+    "--user",
+    "--wait",
+    "--collect",
+    "--pipe",
+    "--unit=larql-kve5b-run-85a285d74a",
+    "--working-directory=/home/pat/Projects/larql-research/kv-centroid-v5b",
+    "--property=MemoryHigh=22G",
+    "--property=MemoryMax=24G",
+    "--property=MemorySwapMax=8G",
+    "--property=RuntimeMaxSec=1790",
+    "--property=TimeoutStopSec=5",
+    "--property=UMask=0077",
+    "/usr/bin/env",
+    "-i",
+    "HOME=/home/pat",
+    "PATH=/usr/bin:/bin",
+    "LANG=C.UTF-8",
+    "OPENBLAS_NUM_THREADS=1",
+    "RAYON_NUM_THREADS=10",
+    "TOKENIZERS_PARALLELISM=false",
+    "/home/pat/Projects/pokeprice/.venv/bin/python",
+    "-B",
+    "controller.py",
+    "run"
+  ],
+  "unit": "larql-kve5b-run-85a285d74a",
+  "pre": {
+    "time": 1798463252.576718,
+    "memory_kib": {
+      "MemAvailable": 25659264,
+      "SwapFree": 8141172
+    },
+    "heavy": []
+  },
+  "model_before": 1798463319.732126,
+  "ready": {
+    "time": 1798463332.3142822,
+    "memory_kib": {
+      "MemAvailable": 25716148,
+      "SwapFree": 8377760
+    },
+    "heavy": []
+  }
+}

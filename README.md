@@ -1,6 +1,6 @@
 # KV-cache interventions on factual recall in Gemma 4 E4B
 
-Five small, preregistered experiments on one question: when a language model completes a
+Seven small, preregistered experiments on one question: when a language model completes a
 fact about a subject, what happens if a few entries in its key/value cache, such as the
 subject's, are replaced or shifted?
 
@@ -11,12 +11,16 @@ subject's, are replaced or shifted?
 - That replacement carries the whole subject, not one fact. The edited "London" also gets the
   Chicago River and O'Hare.
 - The effect comes from the values. Replacing only the keys changes almost nothing.
-- Adding an averaged "US minus UK" direction is more selective. It changes the country and
-  keeps both airports and London's river, but not Chicago's river.
+- On London and Chicago, adding an averaged "US minus UK" direction is more selective. It changes
+  the country and keeps both airports and London's river, but not Chicago's river.
+- That partial selectivity does not carry over to four other cities. Adding only the values of
+  the direction still moves the country answers (a valid test on one of the two pairs), but all
+  four rivers and three of the four airport codes are lost. Averaging sixteen example cities
+  instead of four does not help.
 - When the prompt itself states the fact ("the chemical symbol for gold is Au"), replacing the
   cached values of the symbol alone changes the symbol and keeps the atomic number. Rewriting
   the sentence does the same.
-- No intervention passes the full criterion of V4 or V4b. None of this is a
+- No intervention passes the full criterion of V4, V4b, V5 or V5b. None of this is a
   persistent or general fact edit: weights and model files are never changed.
 
 ## Setup
@@ -129,16 +133,84 @@ modified before any question is read.
 - The two settings differ in context and in the position modified, so they should not be compared
   with each other as a controlled test.
 
+### V5: the averaged direction on two new cities
+
+V4's direction is applied to two cities that were not used before: added for Glasgow, subtracted
+for Philadelphia. Only the city's own position changes, in layers 12–23, before any question is
+read. No country is named in the prompt and no first token is supplied. The primary test, V, adds
+only the values of the direction. The other rows are secondary tests or controls.
+
+| Change, layers 12–23 | Country, two wordings | River kept | Airport code kept | First letter kept |
+|---|---:|---:|---:|---:|
+| None | 0/4 changed | 2/2 | 2/2 | 2/2 |
+| **V: add the values (primary)** | 3/4 changed | 0/2 | 1/2 | 2/2 |
+| D: add keys and values, as in V4 | 3/4 changed | 0/2 | 1/2 | 1/2 |
+| F: V, then restore the original norm of each head | 4/4 changed | 0/2 | 1/2 | 2/2 |
+| K: add the keys only | 0/4 changed | not run | not run | not run |
+| W: V with the opposite sign (control) | 0/4 changed | not run | not run | not run |
+| Z: a direction that mixes the two countries, same norm (control) | 0/4 changed | not run | not run | not run |
+
+An answer counts as changed or kept only if each of its tokens, up to the point where it is
+identified, leads every other token by at least 0.25 logits.
+
+- V fails the full criterion, which requires all five probes in both directions. All ten
+  unmodified answers are valid, so no probe is excluded and the failure comes from the
+  intervention.
+- The fourth country answer is below the threshold: Philadelphia in the second wording gives "The
+  United Kingdom of Great", with a lead of 0.13 on its first token.
+- Under V, Glasgow gets "Chicago River" and the airport code SEA. Philadelphia gets "River Dee" and
+  keeps PHL. SEA is the code of Seattle, one of the four example cities, but one case is not
+  enough to identify the cause.
+- Kept answers are weakened. Under V, the lead drops from 1.01 to 0.33 for Glasgow's first letter,
+  from 0.89 to 0.48 for Philadelphia's, and from 5.39 to 3.08 for PHL.
+- D and F do not validate V. Both lose the same two properties for Glasgow and the river for
+  Philadelphia. D also brings Glasgow's first letter down to 0.23, below the threshold.
+- W and Z never give the opposite country. They were run on the country questions only, so they do
+  not show whether any change of this size would also lose the river or the airport code. A single
+  mixed direction does not represent all possible perturbations.
+
+### V5b: sixteen example cities instead of four
+
+This follow-up was designed after seeing the losses of V5. The hypothesis is that averaging more
+cities dilutes what is specific to each one. The new direction, E, uses eight cities per country,
+including the four of V4. It is applied to another new pair: added for Liverpool, subtracted for
+Minneapolis. All changes concern the values only.
+
+| Change, layers 12–23 | Country, any lead (excluded) | Country, lead ≥ 0.25 (excluded) | River kept | Airport code kept | First letter kept |
+|---|---:|---:|---:|---:|---:|
+| None | 0/4 changed | 0/4 changed | 2/2 | 2/2 | 2/2 |
+| V: the direction of V5 | 4/4 changed | 4/4 changed | 0/2 | 0/2 | 2/2 |
+| **E: sixteen-city average (primary)** | 4/4 changed | 2/4 changed | 0/2 | 0/2 | 2/2 |
+| A: E, scaled to the norm of V | 3/4 changed | 2/4 changed | 0/2 | 0/2 | 2/2 |
+| W: E with the opposite sign (control) | 0/4 changed | 0/4 changed | not run | not run | not run |
+| Z: a direction that mixes the two countries, norm of V (control) | 0/4 changed | 0/4 changed | not run | not run | not run |
+
+- Both country questions are excluded, so the country columns are descriptive only and the full
+  criterion could not be met. Unmodified, Minneapolis gives "USA" with a lead of only 0.05 in the
+  first wording, and starts with "Minnesota" in the second.
+- The river, airport and first-letter questions are valid for both cities. No direction keeps any
+  river or airport code, so E does not improve on V.
+- Liverpool gets "Coney Island Creek" and SEA under V, and the Mississippi and ATL under E and A.
+  Minneapolis gets three different British rivers and MAN each time. SEA, ATL and MAN are the codes
+  of example cities, without proof of where each answer comes from.
+- E is a smaller change than V (norm 32.7 against 42.9). A removes that difference and loses the
+  same answers.
+- Under V, the lead of Liverpool's first letter drops from 1.24 to 0.40.
+- The limits of the controls W and Z are the same as in V5.
+
 ## What these results do not show
 
-- **Generality.** The selectivity results rest on one pair of cities, already used in V3, and
-  one pair of chemical elements, each with a single prompt prefix per
-  setting. Both directions of a pair are related measurements, not independent ones.
+- **Generality.** The selectivity results rest on three pairs of cities, one of them already used
+  in V3, and one pair of chemical elements, each with a single prompt prefix per setting. All the
+  cities share the prefix "The city of". Both directions of a pair are related measurements, not
+  independent ones. The partial selectivity of V4 was not found again on the two new pairs. V5b was
+  designed after seeing V5, so the two should not be pooled as independent trials of one method.
 - **Where a fact is stored.** The interventions show that these cache rows are sufficient to
   change an answer here. They do not show that the rows are necessary or minimal, or that the
   fact is located there.
-- **A pure "country" direction.** Another difference between the four example cities could
-  explain the effect. The direction needs those examples, and its sign is chosen by hand.
+- **A pure "country" direction.** Another difference between the example cities could explain the
+  effect, and the answers lost in V5 and V5b show that the direction carries more than the country.
+  The direction needs those examples, and its sign is chosen by hand.
 - **An advantage over editing the text.** In V4b, the prompt already names the relation, and the
   replacement symbol is supplied when the cache is built. Rewriting the sentence passes the same
   valid controls.
@@ -155,10 +227,12 @@ modified before any question is read.
 | V3 | 6 | 112 | 23 min |
 | V4 | 0 | 439 | 14 min |
 | V4b | 0 | 491 | 22 min |
+| V5 | 0 | 469 | 14 min |
+| V5b | 0 | 451 | 13 min |
 
-V4 and V4b use a faster decoding step. In V4 its median is 1.3 s per token on a six-core laptop
-CPU. On V2's 234 archived steps it reproduces every chosen token and every verdict, with small
-numerical differences in the logits.
+V4 and the later experiments use a faster decoding step. In V4 its median is 1.3 s per token on a
+six-core laptop CPU. On V2's 234 archived steps it reproduces every chosen token and every
+verdict, with small numerical differences in the logits.
 
 ## Repository layout
 
@@ -169,6 +243,8 @@ numerical differences in the logits.
 | `kv-intersection-v3` | V3 |
 | `kv-selectivity-v4` | V4, including the averaged direction (`direction.f32`) |
 | `kv-binding-v4b` | V4b |
+| `kv-direction-v5` | V5, including the values of the averaged direction (`D-values.f32`) |
+| `kv-centroid-v5b` | V5b, including its five directions (`run/*.direction`) |
 | `e4b-direct-ffn-r2` | The faster decoding step, as a patch for LARQL, and its comparison with V2 |
 | `larql-base` | A small prerequisite for that patch |
 

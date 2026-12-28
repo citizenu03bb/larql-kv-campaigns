@@ -1,0 +1,43 @@
+{
+  "steps": 469,
+  "jobs": 55,
+  "seconds": 835.336868162005,
+  "ref": {
+    "P": true,
+    "T": true,
+    "R": true,
+    "H": true,
+    "N": true
+  },
+  "control_veto": [],
+  "results": {
+    "V": {
+      "valid": [
+        "PTN",
+        "PHN"
+      ],
+      "strict_before_tail_review": false
+    },
+    "D": {
+      "valid": [
+        "PT",
+        "PHN"
+      ],
+      "strict_before_tail_review": false
+    },
+    "K": {
+      "valid": [
+        "",
+        ""
+      ],
+      "strict_before_tail_review": false
+    },
+    "F": {
+      "valid": [
+        "PTN",
+        "PTHN"
+      ],
+      "strict_before_tail_review": false
+    }
+  }
+}

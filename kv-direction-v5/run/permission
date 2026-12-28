@@ -1,0 +1,47 @@
+{
+  "cmd": [
+    "systemd-run",
+    "--user",
+    "--wait",
+    "--collect",
+    "--pipe",
+    "--unit=larql-kvd5-run-f8d930938e",
+    "--working-directory=/home/pat/Projects/larql-research/kv-direction-v5",
+    "--property=MemoryHigh=22G",
+    "--property=MemoryMax=24G",
+    "--property=MemorySwapMax=8G",
+    "--property=RuntimeMaxSec=1790",
+    "--property=TimeoutStopSec=5",
+    "--property=UMask=0077",
+    "/usr/bin/env",
+    "-i",
+    "HOME=/home/pat",
+    "PATH=/usr/bin:/bin",
+    "LANG=C.UTF-8",
+    "OPENBLAS_NUM_THREADS=1",
+    "RAYON_NUM_THREADS=10",
+    "TOKENIZERS_PARALLELISM=false",
+    "/home/pat/Projects/pokeprice/.venv/bin/python",
+    "-B",
+    "controller.py",
+    "run"
+  ],
+  "unit": "larql-kvd5-run-f8d930938e",
+  "pre": {
+    "time": 1798462217.125987,
+    "memory_kib": {
+      "MemAvailable": 23393036,
+      "SwapFree": 9565996
+    },
+    "heavy": []
+  },
+  "model_before": 1798462282.3774056,
+  "ready": {
+    "time": 1798462294.754206,
+    "memory_kib": {
+      "MemAvailable": 24238004,
+      "SwapFree": 9263852
+    },
+    "heavy": []
+  }
+}

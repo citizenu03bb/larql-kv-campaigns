@@ -4,3 +4,5 @@ __pycache__/
 *.logits
 *.f32
 !/kv-selectivity-v4/direction.f32
+!/kv-direction-v5/D-values.f32
+!/kv-centroid-v5b/D-values.f32

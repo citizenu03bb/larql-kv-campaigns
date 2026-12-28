@@ -1,0 +1,36 @@
+{
+  "steps": 451,
+  "jobs": 63,
+  "seconds": 807.4518981080037,
+  "ref": {
+    "P": false,
+    "T": false,
+    "R": true,
+    "H": true,
+    "N": true
+  },
+  "control_veto": [],
+  "results": {
+    "V": {
+      "valid": [
+        "N",
+        "N"
+      ],
+      "strict_before_tail_review": false
+    },
+    "E": {
+      "valid": [
+        "N",
+        "N"
+      ],
+      "strict_before_tail_review": false
+    },
+    "A": {
+      "valid": [
+        "N",
+        "N"
+      ],
+      "strict_before_tail_review": false
+    }
+  }
+}
