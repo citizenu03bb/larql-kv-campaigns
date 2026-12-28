@@ -1,0 +1,37 @@
+{
+  "cities": [
+    "Newcastle",
+    "Cincinnati"
+  ],
+  "prefix": "The city of",
+  "qs": {
+    "P": [
+      ". Country:",
+      4
+    ],
+    "T": [
+      ". Sovereign state:",
+      4
+    ],
+    "R": [
+      ". The river that flows through this city is the",
+      4
+    ],
+    "H": [
+      ". IATA airport code:",
+      3
+    ],
+    "N": [
+      ". Its name starts with the letter",
+      2
+    ]
+  },
+  "costs": {
+    "P": 7,
+    "T": 8,
+    "R": 14,
+    "H": 9,
+    "N": 9
+  },
+  "cap": 439
+}

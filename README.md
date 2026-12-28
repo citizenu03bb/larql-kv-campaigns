@@ -1,6 +1,6 @@
 # KV-cache interventions on factual recall in Gemma 4 E4B
 
-Seven small, preregistered experiments on one question: when a language model completes a
+Eight small, preregistered experiments on one question: when a language model completes a
 fact about a subject, what happens if a few entries in its key/value cache, such as the
 subject's, are replaced or shifted?
 
@@ -17,11 +17,14 @@ subject's, are replaced or shifted?
   the direction still moves the country answers (a valid test on one of the two pairs), but all
   four rivers and three of the four airport codes are lost. Averaging sixteen example cities
   instead of four does not help.
+- Changing only the coordinate that separates the two countries in those sixteen cities does not
+  solve it either. On two more cities, no change of country keeps the river, the airport code and
+  the first letter together.
 - When the prompt itself states the fact ("the chemical symbol for gold is Au"), replacing the
   cached values of the symbol alone changes the symbol and keeps the atomic number. Rewriting
   the sentence does the same.
-- No intervention passes the full criterion of V4, V4b, V5 or V5b. None of this is a
-  persistent or general fact edit: weights and model files are never changed.
+- No intervention passes the full criterion of V4, V4b, V5, V5b or V5c. None of
+  this is a persistent or general fact edit: weights and model files are never changed.
 
 ## Setup
 
@@ -198,19 +201,54 @@ Minneapolis. All changes concern the values only.
 - Under V, the lead of Liverpool's first letter drops from 1.24 to 0.40.
 - The limits of the controls W and Z are the same as in V5.
 
+### V5c: changing one learned coordinate
+
+This second follow-up was designed after V5b. The sixteen example cities define one axis: the
+average difference between the two countries, minus the 14 directions in which cities of the same
+country differ. A city's place on that axis gives the direction of the change, so the sign is no
+longer supplied by hand. Newcastle falls clearly on the British side (−0.44). Cincinnati is barely
+on the American side (+0.06). All changes concern the values only.
+
+| Change, layers 12–23 | Country, wording 1 | River kept | Airport code kept | First letter kept |
+|---|---:|---:|---:|---:|
+| None | 0/2 changed | 2/2 | 2/2 | 2/2 |
+| **M: reverse the coordinate (primary)** | 1/2 changed | 1/2 | 1/2 | 2/2 |
+| C: move it to the other country's average | 2/2 changed | 1/2 | 0/2 | 2/2 |
+| E: add the whole average difference, as in V5b | 2/2 changed | 0/2 | 0/2 | 2/2 |
+| W: M with the opposite sign (control) | 0/2 changed | not run | not run | not run |
+| Z: a direction that mixes the two countries, norm of M (control) | 0/2 changed | not run | not run | not run |
+
+- The second country wording is excluded, so the full criterion could not be met. Unmodified,
+  Cincinnati starts its answer with "Ohio". Newcastle changes to "United States of America" in that
+  wording under M, C and E. Cincinnati still starts with "Ohio" under M and C, and gives "England"
+  under E.
+- M also fails on the valid probes. The river and airport code it keeps are Cincinnati's, whose
+  country does not change: the answer stays "USA", with its lead reduced from 0.35 to 0.15.
+  Newcastle changes country, but gets the Willamette and the airport code ONT, the latter with a
+  lead of only 0.03.
+- C comes closest on one city. Cincinnati changes to "United Kingdom" and keeps the Ohio River,
+  whose lead drops from 8.54 to 0.85, but its airport code becomes CIN instead of CVG.
+- M and C leave the 14 within-country directions unchanged, up to rounding, and still lose
+  answers. Preserving these directions is not enough to preserve what the model says about a city.
+- W and Z never give the opposite country, on the country questions only. Their size follows M,
+  which is seven times smaller for Cincinnati than for Newcastle (norm 4.0 against 27.6), so they
+  are weak controls for Cincinnati and do not match the size of C or E.
+
 ## What these results do not show
 
-- **Generality.** The selectivity results rest on three pairs of cities, one of them already used
+- **Generality.** The selectivity results rest on four pairs of cities, one of them already used
   in V3, and one pair of chemical elements, each with a single prompt prefix per setting. All the
   cities share the prefix "The city of". Both directions of a pair are related measurements, not
-  independent ones. The partial selectivity of V4 was not found again on the two new pairs. V5b was
-  designed after seeing V5, so the two should not be pooled as independent trials of one method.
+  independent ones. The partial selectivity of V4 was not found again on the pairs of V5 and V5b.
+  V5b and V5c were each designed after seeing the previous results, so the three should not be
+  pooled as independent trials of one method.
 - **Where a fact is stored.** The interventions show that these cache rows are sufficient to
   change an answer here. They do not show that the rows are necessary or minimal, or that the
   fact is located there.
 - **A pure "country" direction.** Another difference between the example cities could explain the
-  effect, and the answers lost in V5 and V5b show that the direction carries more than the country.
-  The direction needs those examples, and its sign is chosen by hand.
+  effect, and the answers lost in V5, V5b and V5c show that changing it affects more than the
+  country. The direction needs those examples. Its sign is chosen by hand, except in V5c, where it
+  is computed from the city.
 - **An advantage over editing the text.** In V4b, the prompt already names the relation, and the
   replacement symbol is supplied when the cache is built. Rewriting the sentence passes the same
   valid controls.
@@ -229,6 +267,7 @@ Minneapolis. All changes concern the values only.
 | V4b | 0 | 491 | 22 min |
 | V5 | 0 | 469 | 14 min |
 | V5b | 0 | 451 | 13 min |
+| V5c | 0 | 439 | 13 min |
 
 V4 and the later experiments use a faster decoding step. In V4 its median is 1.3 s per token on a
 six-core laptop CPU. On V2's 234 archived steps it reproduces every chosen token and every
@@ -245,6 +284,8 @@ verdict, with small numerical differences in the logits.
 | `kv-binding-v4b` | V4b |
 | `kv-direction-v5` | V5, including the values of the averaged direction (`D-values.f32`) |
 | `kv-centroid-v5b` | V5b, including its five directions (`run/*.direction`) |
+| `kv-reflection-v5c` | V5c, including the learned axis (`axis.f64`) |
+| `KV-V5-synthese.md` | Summary of V5, V5b and V5c, in French |
 | `e4b-direct-ffn-r2` | The faster decoding step, as a patch for LARQL, and its comparison with V2 |
 | `larql-base` | A small prerequisite for that patch |
 

@@ -1,0 +1,47 @@
+{
+  "cmd": [
+    "systemd-run",
+    "--user",
+    "--wait",
+    "--collect",
+    "--pipe",
+    "--unit=larql-kvr5c-run-e097fbe93c",
+    "--working-directory=/home/pat/Projects/larql-research/kv-reflection-v5c",
+    "--property=MemoryHigh=22G",
+    "--property=MemoryMax=24G",
+    "--property=MemorySwapMax=8G",
+    "--property=RuntimeMaxSec=1790",
+    "--property=TimeoutStopSec=5",
+    "--property=UMask=0077",
+    "/usr/bin/env",
+    "-i",
+    "HOME=/home/pat",
+    "PATH=/usr/bin:/bin",
+    "LANG=C.UTF-8",
+    "OPENBLAS_NUM_THREADS=1",
+    "RAYON_NUM_THREADS=10",
+    "TOKENIZERS_PARALLELISM=false",
+    "/home/pat/Projects/pokeprice/.venv/bin/python",
+    "-B",
+    "controller.py",
+    "run"
+  ],
+  "unit": "larql-kvr5c-run-e097fbe93c",
+  "pre": {
+    "time": 1798464260.5684736,
+    "memory_kib": {
+      "MemAvailable": 26667308,
+      "SwapFree": 7532316
+    },
+    "heavy": []
+  },
+  "model_before": 1798464327.7296832,
+  "ready": {
+    "time": 1798464339.3844335,
+    "memory_kib": {
+      "MemAvailable": 26668480,
+      "SwapFree": 7558460
+    },
+    "heavy": []
+  }
+}
