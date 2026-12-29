@@ -1,0 +1,13 @@
+68ed382b636f91d515f618e7539ee3603254dd4361b77222dcfde1cde4a378d2  ../kv-selectivity-v4/kv
+4b0704c043c02809c1708cf23272483e08e00cb00707e0bf94160b7fd885020f  ../kv-selectivity-v4/direction.f32
+7f04d2f263882ce974e2dd2934a2d2f22779f86052fa2102e34a44ae547950b4  ../kv-direction-v5/run/BP0.input
+153bb4877b3069205d300fad51758884437b969979e1b8f2545ddff5546424f9  ../kv-direction-v5/run/BP1.input
+f60e8c550703769361c223b100852670d10699c02b84f93d36b090cff09403cc  ../kv-direction-v5/answers.tsv
+93048260cc36f708f994d64a860d635477179cb7c5ec87fff00ae7cf6ca1c0b4  ../kv-centroid-v5b/run/BP0.input
+3c6cf5a7409ab743d7fa4a6fd7e566e5a34349b03aa7aa1bcfe28f82965f4cdf  ../kv-centroid-v5b/run/BP1.input
+12c1193c9da632ddd8620d7dcd2f988862945eca26700366112d6fa1ddf0e0d1  ../kv-centroid-v5b/answers.tsv
+16828b54470e1e70b0f93c8a58fbf756731c3e0963c57efdb1f73ea58e5aae95  ../kv-reflection-v5c/run/BP0.input
+d52f584a0078dfdf3c7f28c474e7b605bcfb430e15814be2bab911eef5766628  ../kv-reflection-v5c/run/BP1.input
+27a774694a8504ef73072149adb14064b69344205a6481e7018438cf216d4aaa  ../kv-reflection-v5c/answers.tsv
+fac17621f10ad26e36dd03ea727c5d9d3d6e95f330c8a8d9e7dd47af2a9d9fde  ../kv-direction-v5/run/BP0_0.kv
+ad9ce2f7d2ee19276cce1171b292621d45b9f9100086d4ee307b29d2a9915884  ../kv-direction-v5/run/BP0_0.f32

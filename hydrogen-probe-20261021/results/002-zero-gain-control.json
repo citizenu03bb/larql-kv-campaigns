@@ -1,0 +1,72 @@
+{
+  "job": "002-zero-gain-control",
+  "generated_ids": [
+    902,
+    20133,
+    236764,
+    874,
+    1005,
+    236782,
+    236814
+  ],
+  "text": "In chemistry, $\\text{H",
+  "new_forwards": 1,
+  "steps": [
+    {
+      "type": "complete",
+      "ordinal": 2,
+      "job": "002-zero-gain-control",
+      "step": 6,
+      "artifact": "002.npz",
+      "top1": 236814,
+      "text": "H",
+      "top5": [
+        {
+          "id": 236814,
+          "text": "H",
+          "logit": 25.46436309814453
+        },
+        {
+          "id": 640,
+          "text": " H",
+          "logit": 10.295064926147461
+        },
+        {
+          "id": 3292,
+          "text": "$\\",
+          "logit": 9.476396560668945
+        },
+        {
+          "id": 236770,
+          "text": "1",
+          "logit": 9.145845413208008
+        },
+        {
+          "id": 823,
+          "text": "}$",
+          "logit": 8.931675910949707
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    }
+  ],
+  "budget_exhausted": false
+}

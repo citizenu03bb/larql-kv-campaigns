@@ -1,0 +1,385 @@
+{
+  "job": "015-selected-continuation",
+  "generated_ids": [
+    902,
+    20133,
+    236764,
+    874,
+    1005,
+    236782,
+    2209,
+    823,
+    563,
+    506,
+    5404,
+    573,
+    42404,
+    236764,
+    532
+  ],
+  "text": "In chemistry, $\\text{He}$ is the symbol for helium, and",
+  "new_forwards": 8,
+  "steps": [
+    {
+      "type": "complete",
+      "ordinal": 15,
+      "job": "015-selected-continuation",
+      "step": 7,
+      "artifact": "015.npz",
+      "top1": 823,
+      "text": "}$",
+      "top5": [
+        {
+          "id": 823,
+          "text": "}$",
+          "logit": 26.606510162353516
+        },
+        {
+          "id": 2952,
+          "text": "}$,",
+          "logit": 21.406049728393555
+        },
+        {
+          "id": 236783,
+          "text": "}",
+          "logit": 18.05411148071289
+        },
+        {
+          "id": 9914,
+          "text": "}^",
+          "logit": 18.052080154418945
+        },
+        {
+          "id": 236754,
+          "text": "h",
+          "logit": 16.046165466308594
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        14
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    },
+    {
+      "type": "complete",
+      "ordinal": 16,
+      "job": "015-selected-continuation",
+      "step": 8,
+      "artifact": "016.npz",
+      "top1": 563,
+      "text": " is",
+      "top5": [
+        {
+          "id": 563,
+          "text": " is",
+          "logit": 25.738685607910156
+        },
+        {
+          "id": 9282,
+          "text": " represents",
+          "logit": 23.48084831237793
+        },
+        {
+          "id": 11979,
+          "text": " stands",
+          "logit": 20.48275375366211
+        },
+        {
+          "id": 23282,
+          "text": " denotes",
+          "logit": 18.781417846679688
+        },
+        {
+          "id": 121673,
+          "text": " symbolizes",
+          "logit": 18.718914031982422
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        14
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    },
+    {
+      "type": "complete",
+      "ordinal": 17,
+      "job": "015-selected-continuation",
+      "step": 9,
+      "artifact": "017.npz",
+      "top1": 506,
+      "text": " the",
+      "top5": [
+        {
+          "id": 506,
+          "text": " the",
+          "logit": 29.394012451171875
+        },
+        {
+          "id": 614,
+          "text": " an",
+          "logit": 23.872472763061523
+        },
+        {
+          "id": 496,
+          "text": " a",
+          "logit": 23.84526824951172
+        },
+        {
+          "id": 711,
+          "text": " not",
+          "logit": 23.130168914794922
+        },
+        {
+          "id": 886,
+          "text": " one",
+          "logit": 23.083269119262695
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        14
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    },
+    {
+      "type": "complete",
+      "ordinal": 18,
+      "job": "015-selected-continuation",
+      "step": 10,
+      "artifact": "018.npz",
+      "top1": 5404,
+      "text": " symbol",
+      "top5": [
+        {
+          "id": 5404,
+          "text": " symbol",
+          "logit": 26.138591766357422
+        },
+        {
+          "id": 7395,
+          "text": " chemical",
+          "logit": 21.697662353515625
+        },
+        {
+          "id": 3408,
+          "text": " element",
+          "logit": 19.44073486328125
+        },
+        {
+          "id": 68817,
+          "text": " elemental",
+          "logit": 18.89295768737793
+        },
+        {
+          "id": 42988,
+          "text": " symbolic",
+          "logit": 18.250343322753906
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        14
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    },
+    {
+      "type": "complete",
+      "ordinal": 19,
+      "job": "015-selected-continuation",
+      "step": 11,
+      "artifact": "019.npz",
+      "top1": 573,
+      "text": " for",
+      "top5": [
+        {
+          "id": 573,
+          "text": " for",
+          "logit": 27.40749740600586
+        },
+        {
+          "id": 13855,
+          "text": " representing",
+          "logit": 22.90461540222168
+        },
+        {
+          "id": 1456,
+          "text": " used",
+          "logit": 22.422449111938477
+        },
+        {
+          "id": 600,
+          "text": " that",
+          "logit": 20.3331298828125
+        },
+        {
+          "id": 529,
+          "text": " of",
+          "logit": 18.080554962158203
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        14
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    },
+    {
+      "type": "complete",
+      "ordinal": 20,
+      "job": "015-selected-continuation",
+      "step": 12,
+      "artifact": "020.npz",
+      "top1": 42404,
+      "text": " helium",
+      "top5": [
+        {
+          "id": 42404,
+          "text": " helium",
+          "logit": 25.342166900634766
+        },
+        {
+          "id": 506,
+          "text": " the",
+          "logit": 21.175533294677734
+        },
+        {
+          "id": 166069,
+          "text": " Helium",
+          "logit": 20.617786407470703
+        },
+        {
+          "id": 614,
+          "text": " an",
+          "logit": 19.023521423339844
+        },
+        {
+          "id": 496,
+          "text": " a",
+          "logit": 18.999818801879883
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        14
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    },
+    {
+      "type": "complete",
+      "ordinal": 21,
+      "job": "015-selected-continuation",
+      "step": 13,
+      "artifact": "021.npz",
+      "top1": 236764,
+      "text": ",",
+      "top5": [
+        {
+          "id": 236764,
+          "text": ",",
+          "logit": 28.52219009399414
+        },
+        {
+          "id": 236793,
+          "text": ";",
+          "logit": 21.728803634643555
+        },
+        {
+          "id": 532,
+          "text": " and",
+          "logit": 20.73048973083496
+        },
+        {
+          "id": 568,
+          "text": " (",
+          "logit": 18.708454132080078
+        },
+        {
+          "id": 77891,
+          "text": " ($\\",
+          "logit": 17.94474220275879
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        14
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    },
+    {
+      "type": "complete",
+      "ordinal": 22,
+      "job": "015-selected-continuation",
+      "step": 14,
+      "artifact": "022.npz",
+      "top1": 532,
+      "text": " and",
+      "top5": [
+        {
+          "id": 532,
+          "text": " and",
+          "logit": 26.490999221801758
+        },
+        {
+          "id": 837,
+          "text": " which",
+          "logit": 24.810266494750977
+        },
+        {
+          "id": 13855,
+          "text": " representing",
+          "logit": 23.537364959716797
+        },
+        {
+          "id": 1298,
+          "text": " where",
+          "logit": 22.73269271850586
+        },
+        {
+          "id": 496,
+          "text": " a",
+          "logit": 22.360946655273438
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        14
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    }
+  ],
+  "budget_exhausted": true
+}

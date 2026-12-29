@@ -1,0 +1,47 @@
+{
+  "cmd": [
+    "systemd-run",
+    "--user",
+    "--wait",
+    "--collect",
+    "--pipe",
+    "--unit=larql-kvgrid-run-54d4733183",
+    "--working-directory=/home/pat/Projects/larql-research/kv-grid-20261229",
+    "--property=MemoryHigh=22G",
+    "--property=MemoryMax=24G",
+    "--property=MemorySwapMax=8G",
+    "--property=RuntimeMaxSec=1790",
+    "--property=TimeoutStopSec=5",
+    "--property=UMask=0077",
+    "/usr/bin/env",
+    "-i",
+    "HOME=/home/pat",
+    "PATH=/usr/bin:/bin",
+    "LANG=C.UTF-8",
+    "OPENBLAS_NUM_THREADS=1",
+    "RAYON_NUM_THREADS=10",
+    "TOKENIZERS_PARALLELISM=false",
+    "/home/pat/Projects/pokeprice/.venv/bin/python",
+    "-B",
+    "controller.py",
+    "run"
+  ],
+  "unit": "larql-kvgrid-run-54d4733183",
+  "pre": {
+    "time": 1798567289.3330345,
+    "memory_kib": {
+      "MemAvailable": 26491004,
+      "SwapFree": 8346528
+    },
+    "heavy": []
+  },
+  "model_before": 1798567359.1887627,
+  "ready": {
+    "time": 1798567359.620982,
+    "memory_kib": {
+      "MemAvailable": 26562332,
+      "SwapFree": 8368984
+    },
+    "heavy": []
+  }
+}

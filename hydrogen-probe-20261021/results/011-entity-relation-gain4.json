@@ -1,0 +1,72 @@
+{
+  "job": "011-entity-relation-gain4",
+  "generated_ids": [
+    902,
+    20133,
+    236764,
+    874,
+    1005,
+    236782,
+    2209
+  ],
+  "text": "In chemistry, $\\text{He",
+  "new_forwards": 1,
+  "steps": [
+    {
+      "type": "complete",
+      "ordinal": 11,
+      "job": "011-entity-relation-gain4",
+      "step": 6,
+      "artifact": "011.npz",
+      "top1": 2209,
+      "text": "He",
+      "top5": [
+        {
+          "id": 2209,
+          "text": "He",
+          "logit": 23.45633888244629
+        },
+        {
+          "id": 6855,
+          "text": "Ne",
+          "logit": 16.901756286621094
+        },
+        {
+          "id": 1293,
+          "text": " He",
+          "logit": 9.836941719055176
+        },
+        {
+          "id": 1437,
+          "text": "the",
+          "logit": 9.034305572509766
+        },
+        {
+          "id": 130968,
+          "text": "Rn",
+          "logit": 8.635623931884766
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    }
+  ],
+  "budget_exhausted": false
+}

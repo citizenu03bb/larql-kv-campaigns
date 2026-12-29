@@ -1,0 +1,11 @@
+{
+  "start": 1792585200.9315636,
+  "source_commit": "eab503f4674b8a103af8f58244622d8213c3fef2",
+  "binary": "/home/pat/Projects/larql-research/exploratory-natural-fact-edit/binaries/explore_prefix_fact_patch-d5138ff5f3e889ee",
+  "binary_sha256": "d5138ff5f3e889eeb7c00356370468fc6747d192ba044d3ff1bfc14c7646b61c",
+  "max_forwards": 23,
+  "initial_forwards": 15,
+  "conditional_continuation_forwards": 8,
+  "max_runtime_seconds": 1800,
+  "scope": "same natural question, native entity contrast, supplied six-token preamble; temporary activations only"
+}

@@ -2,7 +2,9 @@
 
 Eight small, preregistered experiments on one question: when a language model completes a
 fact about a subject, what happens if a few entries in its key/value cache, such as the
-subject's, are replaced or shifted?
+subject's, are replaced or shifted? A ninth study fills in the missing city and method
+combinations, and an earlier exploratory trial, on the model's activations, is included for
+context.
 
 **In short**
 
@@ -234,6 +236,43 @@ on the American side (+0.06). All changes concern the values only.
   which is seven times smaller for Cincinnati than for Newcastle (norm 4.0 against 27.6), so they
   are weak controls for Cincinnati and do not match the size of C or E.
 
+### Filling the grid: the swap and V4's direction on all eight cities
+
+V4, V5, V5b and V5c did not run the same changes on every city. This study fills the missing cells
+for two of them: V4's swap, with keys and values from the paired city, and V4's direction, applied
+to keys and values. It is a description, with no success criterion. Answers from this study are in
+bold; the others come from V4, V5, V5b and V5c.
+
+| City | Unmodified | Swap with the paired city | V4's direction |
+|---|---|---|---|
+| London | United Kingdom, Thames, Heathrow | United States, Chicago River, O'Hare | United States, Thames, Heathrow |
+| Chicago | United States, Chicago River, O'Hare | United Kingdom, Thames, Heathrow | United Kingdom, River Don, O'Hare |
+| Glasgow | United Kingdom, River Clyde, GLA | **United States, Schuylkill River, PHL** | United States, Chrysalis River, SEA |
+| Philadelphia | United States, Delaware River, PHL | **United Kingdom, River Clyde, GLA** | United Kingdom, River Dee, PHL |
+| Liverpool | United Kingdom, River Mersey, LPL | **USA, Mississippi, MSP** | **USA, Charles River, SEA** |
+| Minneapolis | USA, Mississippi River, MSP | **United Kingdom, River Mersey, LPL** | **United Kingdom, River of Ayr, MAN** |
+| Newcastle | United Kingdom, Tyne, NCL | **USA, Ohio River, CVG** | **USA, Charles River, BOS** |
+| Cincinnati | USA, Ohio River, CVG | **United Kingdom, Tyne, NCL** | **United Kingdom, River Mersey, MAN** |
+
+- The country changes in all sixteen cells. The river and the airport both stay in only one of
+  them: London under V4's direction.
+- All 18 new swap answers fit the paired city.
+- On the four new cities, V4's direction changes the country and loses both the river and the
+  airport code.
+- London and Chicago were asked for the airport by name, the other cities for its IATA code. All
+  eight cities had already been used, some answers lead by little, and the table is not a success
+  rate.
+
+### An earlier trial: the symbol of hydrogen
+
+This exploratory trial came before the preregistered experiments and uses another technique. It
+changes the model's activations after layer 21, not the cache. The question asks for hydrogen's
+symbol, and the start of the answer, `In chemistry, $\text{`, is supplied. Adding the difference
+between "helium" and "hydrogen" at that word moves the next token from "H" (17.28 logits ahead of
+"He") to "He" (11.50 ahead of "H"). The sentence then continues "is the symbol for helium". The
+answer changed because the subject changed, so this is not an edit of hydrogen's symbol. It is one
+prompt, and only this candidate's continuation was generated.
+
 ## What these results do not show
 
 - **Generality.** The selectivity results rest on four pairs of cities, one of them already used
@@ -268,6 +307,7 @@ on the American side (+0.06). All changes concern the values only.
 | V5 | 0 | 469 | 14 min |
 | V5b | 0 | 451 | 13 min |
 | V5c | 0 | 439 | 13 min |
+| Grid | 0 | 301 | 9 min |
 
 V4 and the later experiments use a faster decoding step. In V4 its median is 1.3 s per token on a
 six-core laptop CPU. On V2's 234 archived steps it reproduces every chosen token and every
@@ -285,12 +325,16 @@ verdict, with small numerical differences in the logits.
 | `kv-direction-v5` | V5, including the values of the averaged direction (`D-values.f32`) |
 | `kv-centroid-v5b` | V5b, including its five directions (`run/*.direction`) |
 | `kv-reflection-v5c` | V5c, including the learned axis (`axis.f64`) |
+| `kv-grid-20261229` | The grid of eight cities and two methods |
+| `hydrogen-probe-20261021` | The earlier hydrogen trial: design, results, checks and report |
 | `KV-V5-synthese.md` | Summary of V5, V5b and V5c, in French |
 | `e4b-direct-ffn-r2` | The faster decoding step, as a patch for LARQL, and its comparison with V2 |
 | `larql-base` | A small prerequisite for that patch |
 
-Each experiment folder has its frozen protocol (`protocol.md`), its inputs or plan, the
-decision code and the full report (`README.md`, in French). Raw caches and logits are not
+Each preregistered experiment folder has its frozen protocol (`protocol.md`), its inputs or plan,
+the decision code and the full report (`README.md`, in French; in English for the grid). The
+hydrogen trial had no frozen protocol: its folder has the design file and the report, in French,
+without the job files, which hold raw activations, or the system logs. Raw caches and logits are not
 included, so the checksum manifests and offline audits cannot be run from this repository alone.
 The frozen files are published unchanged: they contain absolute paths from the original machine,
 and a few links point to files that are not part of this repository.

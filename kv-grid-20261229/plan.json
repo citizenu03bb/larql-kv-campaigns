@@ -1,0 +1,72 @@
+{
+  "cities": [
+    "Glasgow",
+    "Philadelphia",
+    "Liverpool",
+    "Minneapolis",
+    "Newcastle",
+    "Cincinnati"
+  ],
+  "qs": {
+    "P": [
+      ". Country:",
+      4
+    ],
+    "R": [
+      ". The river that flows through this city is the",
+      4
+    ],
+    "H": [
+      ". IATA airport code:",
+      3
+    ]
+  },
+  "cost": {
+    "P": 7,
+    "R": 14,
+    "H": 9
+  },
+  "design": [
+    [
+      "I",
+      0
+    ],
+    [
+      "I",
+      1
+    ],
+    [
+      "I",
+      2
+    ],
+    [
+      "I",
+      3
+    ],
+    [
+      "I",
+      4
+    ],
+    [
+      "I",
+      5
+    ],
+    [
+      "D",
+      2
+    ],
+    [
+      "D",
+      3
+    ],
+    [
+      "D",
+      4
+    ],
+    [
+      "D",
+      5
+    ]
+  ],
+  "cap": 301
+}

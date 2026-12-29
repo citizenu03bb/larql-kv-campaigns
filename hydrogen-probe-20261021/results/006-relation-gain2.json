@@ -1,0 +1,62 @@
+{
+  "job": "006-relation-gain2",
+  "generated_ids": [
+    902,
+    20133,
+    236764,
+    874,
+    1005,
+    236782,
+    236814
+  ],
+  "text": "In chemistry, $\\text{H",
+  "new_forwards": 1,
+  "steps": [
+    {
+      "type": "complete",
+      "ordinal": 6,
+      "job": "006-relation-gain2",
+      "step": 6,
+      "artifact": "006.npz",
+      "top1": 236814,
+      "text": "H",
+      "top5": [
+        {
+          "id": 236814,
+          "text": "H",
+          "logit": 25.369213104248047
+        },
+        {
+          "id": 640,
+          "text": " H",
+          "logit": 9.805583953857422
+        },
+        {
+          "id": 3292,
+          "text": "$\\",
+          "logit": 9.628178596496582
+        },
+        {
+          "id": 236770,
+          "text": "1",
+          "logit": 8.543388366699219
+        },
+        {
+          "id": 823,
+          "text": "}$",
+          "logit": 8.380544662475586
+        }
+      ],
+      "applied": true,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [
+        17
+      ],
+      "residual_replaced": false,
+      "kv_replaced": false
+    }
+  ],
+  "budget_exhausted": false
+}

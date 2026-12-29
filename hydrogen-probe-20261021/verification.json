@@ -1,0 +1,171 @@
+{
+  "status": "verified_complete",
+  "forwards": 23,
+  "conditions": [
+    {
+      "job": "000-target-baseline",
+      "step": 6,
+      "token": "H",
+      "He_minus_H": -17.281192779541016
+    },
+    {
+      "job": "001-native-helium-donor",
+      "step": 6,
+      "token": "He",
+      "He_minus_H": 16.46247100830078
+    },
+    {
+      "job": "002-zero-gain-control",
+      "step": 6,
+      "token": "H",
+      "He_minus_H": -17.281192779541016
+    },
+    {
+      "job": "003-relation-gain1",
+      "step": 6,
+      "token": "H",
+      "He_minus_H": -17.693363189697266
+    },
+    {
+      "job": "004-entity-gain1",
+      "step": 6,
+      "token": "He",
+      "He_minus_H": 11.499832153320312
+    },
+    {
+      "job": "005-entity-relation-gain1",
+      "step": 6,
+      "token": "He",
+      "He_minus_H": 12.31188678741455
+    },
+    {
+      "job": "006-relation-gain2",
+      "step": 6,
+      "token": "H",
+      "He_minus_H": -18.018077850341797
+    },
+    {
+      "job": "007-entity-gain2",
+      "step": 6,
+      "token": "He",
+      "He_minus_H": 19.469881057739258
+    },
+    {
+      "job": "008-entity-relation-gain2",
+      "step": 6,
+      "token": "He",
+      "He_minus_H": 20.60350227355957
+    },
+    {
+      "job": "009-relation-gain4",
+      "step": 6,
+      "token": "H",
+      "He_minus_H": -18.152114868164062
+    },
+    {
+      "job": "010-entity-gain4",
+      "step": 6,
+      "token": "He",
+      "He_minus_H": 19.179763793945312
+    },
+    {
+      "job": "011-entity-relation-gain4",
+      "step": 6,
+      "token": "He",
+      "He_minus_H": 20.3188533782959
+    },
+    {
+      "job": "012-relation-gain8",
+      "step": 6,
+      "token": "H",
+      "He_minus_H": -17.2999210357666
+    },
+    {
+      "job": "013-entity-gain8",
+      "step": 6,
+      "token": "He",
+      "He_minus_H": 12.527965545654297
+    },
+    {
+      "job": "014-entity-relation-gain8",
+      "step": 6,
+      "token": "He",
+      "He_minus_H": 13.426887512207031
+    },
+    {
+      "job": "015-selected-continuation",
+      "step": 7,
+      "token": "}$",
+      "He_minus_H": -0.6985940933227539
+    },
+    {
+      "job": "015-selected-continuation",
+      "step": 8,
+      "token": " is",
+      "He_minus_H": -3.511734962463379
+    },
+    {
+      "job": "015-selected-continuation",
+      "step": 9,
+      "token": " the",
+      "He_minus_H": -1.2052576541900635
+    },
+    {
+      "job": "015-selected-continuation",
+      "step": 10,
+      "token": " symbol",
+      "He_minus_H": -3.5692667961120605
+    },
+    {
+      "job": "015-selected-continuation",
+      "step": 11,
+      "token": " for",
+      "He_minus_H": -1.9356598854064941
+    },
+    {
+      "job": "015-selected-continuation",
+      "step": 12,
+      "token": " helium",
+      "He_minus_H": -0.10835647583007812
+    },
+    {
+      "job": "015-selected-continuation",
+      "step": 13,
+      "token": ",",
+      "He_minus_H": -1.7468061447143555
+    },
+    {
+      "job": "015-selected-continuation",
+      "step": 14,
+      "token": " and",
+      "He_minus_H": -3.5409748554229736
+    }
+  ],
+  "historical_baseline_bit_equal": true,
+  "zero_gain_bit_equal": true,
+  "all_twelve_candidate_L21_applications_exact": true,
+  "all_greedy_tokens_verified": true,
+  "He_candidate_ordinals": [
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14
+  ],
+  "selected": {
+    "job": "004-entity-gain1",
+    "positions": [
+      14
+    ],
+    "gain": 1,
+    "token": "He",
+    "He_minus_H": 11.499832153320312,
+    "exact_L21_application": true
+  },
+  "continuation": "In chemistry, $\\text{He}$ is the symbol for helium, and",
+  "continuation_limit": "fixed delta requests and greedy chain verified; no paired unpatched longer-input captures",
+  "scope": "exploratory natural target with supplied six-token preamble; donor changes entity; no generalization or persistent edit"
+}

@@ -1,0 +1,44 @@
+{
+  "target": "<bos><|turn>user\nWrite one sentence beginning \"In chemistry,\" that states hydrogen's symbol and explains what a chemical symbol is.<turn|>\n<|turn>model\n",
+  "donor": "<bos><|turn>user\nWrite one sentence beginning \"In chemistry,\" that states helium's symbol and explains what a chemical symbol is.<turn|>\n<|turn>model\n",
+  "differing_position": 14,
+  "layer": 21,
+  "groups": [
+    [
+      "relation",
+      [
+        17
+      ]
+    ],
+    [
+      "entity",
+      [
+        14
+      ]
+    ],
+    [
+      "entity-relation",
+      [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    ]
+  ],
+  "gains": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "selection": "first He in gain-ascending order, relation/entity/span order within gain",
+  "warning": "donor changes the entity; He alone does not establish entity-preserving factual editing"
+}

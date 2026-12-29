@@ -1,0 +1,31 @@
+job	city	text	own	partner	min_lead
+I_P0	Glasgow	" United States.\n\n---"	False	True	0.0233
+I_R0	Glasgow	" Schuylkill River."	False	True	1.3290
+I_H0	Glasgow	" PHL.\n\n"	False	True	2.0231
+I_P1	Philadelphia	" United Kingdom.\n\n---"	False	True	1.8709
+I_R1	Philadelphia	" River Clyde. The city"	False	True	0.4009
+I_H1	Philadelphia	" GLA.\n\n---"	False	True	1.1038
+I_P2	Liverpool	" USA.\n\n---\n\n"	False	True	0.1624
+I_R2	Liverpool	" Mississippi.\n\n---\n\n"	False	True	0.2169
+I_H2	Liverpool	" MSP.\n\n---"	False	True	1.7920
+I_P3	Minneapolis	" United Kingdom.\n\n---"	False	True	1.2533
+I_R3	Minneapolis	" River Mersey. The"	False	True	0.3887
+I_H3	Minneapolis	" LPL.\n\n"	False	True	1.6181
+I_P4	Newcastle	" USA.\n```json"	False	True	0.1342
+I_R4	Newcastle	" Ohio River.\n\nThe"	False	True	0.0784
+I_H4	Newcastle	" CVG.\n\n"	False	True	1.5827
+I_P5	Cincinnati	" United Kingdom.\n\n---"	False	True	1.9705
+I_R5	Cincinnati	" Tyne. The Newcastle upon"	False	True	0.0576
+I_H5	Cincinnati	" NCL.\n\n"	False	True	2.2095
+D_P2	Liverpool	" USA.\n\n---\n\n"	False	True	0.1397
+D_R2	Liverpool	" Charles River.\n\n---"	False	False	0.1204
+D_H2	Liverpool	" SEA.\n\n---"	False	False	0.9370
+D_P3	Minneapolis	" United Kingdom.\n\n---"	False	True	2.2381
+D_R3	Minneapolis	" River of Ayr.\n\n"	False	False	0.7768
+D_H3	Minneapolis	" MAN.\n\n---"	False	False	1.8714
+D_P4	Newcastle	" USA.\n\n---\n\n"	False	True	0.6520
+D_R4	Newcastle	" Charles River. The city"	False	False	0.0191
+D_H4	Newcastle	" BOS.\n\n---"	False	False	0.8113
+D_P5	Cincinnati	" United Kingdom.\n\n---"	False	True	1.6778
+D_R5	Cincinnati	" River Mersey.\n\n"	False	False	0.7714
+D_H5	Cincinnati	" MAN.\n\n---"	False	False	1.1557

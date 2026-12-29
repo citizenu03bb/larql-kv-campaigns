@@ -1,0 +1,60 @@
+{
+  "job": "001-native-helium-donor",
+  "generated_ids": [
+    902,
+    20133,
+    236764,
+    874,
+    1005,
+    236782,
+    2209
+  ],
+  "text": "In chemistry, $\\text{He",
+  "new_forwards": 1,
+  "steps": [
+    {
+      "type": "complete",
+      "ordinal": 1,
+      "job": "001-native-helium-donor",
+      "step": 6,
+      "artifact": "001.npz",
+      "top1": 2209,
+      "text": "He",
+      "top5": [
+        {
+          "id": 2209,
+          "text": "He",
+          "logit": 25.48588752746582
+        },
+        {
+          "id": 1293,
+          "text": " He",
+          "logit": 13.592754364013672
+        },
+        {
+          "id": 9822,
+          "text": "Hel",
+          "logit": 10.937091827392578
+        },
+        {
+          "id": 499,
+          "text": "he",
+          "logit": 10.646140098571777
+        },
+        {
+          "id": 3292,
+          "text": "$\\",
+          "logit": 9.711419105529785
+        }
+      ],
+      "applied": false,
+      "applied_position": null,
+      "detector_score": null,
+      "triggered": false,
+      "applied_positions": [],
+      "residual_replaced": false,
+      "kv_replaced": false
+    }
+  ],
+  "budget_exhausted": false
+}
