@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr" data-l="fr">
+<head>
+<meta charset="utf-8">
+<title>Une seule réponse</title>
+<meta name="description" content="Une BD sur de vraies expériences : peut-on changer une seule réponse d'une IA ? · A comic about real experiments, in French, English and Hindi.">
+<meta property="og:type" content="website"><meta property="og:title" content="Une seule réponse · Just one answer">
+<meta property="og:description" content="Une BD sur de vraies expériences : peut-on changer une seule réponse d'une IA ? · A comic about real experiments, in French, English and Hindi.">
+<meta property="og:url" content="https://citizenu03bb.github.io/larql-kv-campaigns/"><meta property="og:image" content="https://citizenu03bb.github.io/larql-kv-campaigns/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@400;700&family=Baloo+2:wght@700&family=Mukta:wght@400;700;800&family=Overpass:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf3df,#0e2a34);--ink:light-dark(#141b24,#f8f0dc);--soft:light-dark(#4a5357,#bfd0d2);
+--cream:#fbf3df;--black:#141b24;--teal:#256b7a;--deep:#123c4a;--red:#c93a22;--sign:#f6bf3b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[data-l=fr] :is(.en,.hi),[data-l=en] :is(.fr,.hi),[data-l=hi] :is(.fr,.en){display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,Mukta,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,4.5vw,64px) max(4vw,16px)}
+.in{max-width:1240px;margin:auto}
+h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;font-weight:900;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.08;font-weight:900;margin:0 0 16px;text-wrap:balance}
+p{margin:0 0 14px;max-width:64ch}p:last-child{margin-bottom:0}
+a{color:inherit;text-underline-offset:3px;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.top{background:var(--teal);color:#fff;padding-top:16px}
+nav{display:flex;justify-content:flex-end;gap:4px;margin-bottom:14px}
+nav a{flex:none;white-space:nowrap;display:grid;place-items:center;min-height:44px;padding:4px 14px;text-decoration:none;border-radius:6px}
+[data-l=fr] nav a[lang=fr],[data-l=en] nav a[lang=en],[data-l=hi] nav a[lang=hi]{background:var(--cream);color:var(--deep);font-weight:700}
+.head{display:grid;gap:22px clamp(24px,5vw,72px);align-items:end}
+.head p{font-size:19px;line-height:1.45}
+.key{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0;padding:0;list-style:none}
+.key li{display:flex;align-items:center;gap:10px;font-size:16px;line-height:1.25}
+.key b{flex:none;display:grid;place-items:center;width:46px;height:30px;border:2px solid var(--black);border-radius:5px;background:var(--cream);color:var(--black);font-size:19px}
+.key .c{background:var(--sign)}
+@media(min-width:900px){.head{grid-template-columns:7fr 5fr}}
+
+/* The strip. Text is static above and below each drawing; from 520px of panel width it moves onto it. */
+.strip{display:grid;gap:clamp(16px,2vw,26px);margin:0;padding:0;list-style:none}
+@media(min-width:1080px){.strip{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}}
+.panel{container-type:inline-size;display:flex;flex-direction:column;background:var(--cream);color:var(--black);border:3px solid var(--black);border-radius:6px;overflow:hidden}
+.cap{flex:1;margin:0;max-width:none;padding:12px 16px 11px;font-size:17px;line-height:1.4;border-bottom:3px solid var(--black)}
+.art{position:relative;display:flex;flex-direction:column;}
+.art img{display:block;width:100%;height:auto;aspect-ratio:4/3}
+.say{display:grid;gap:8px;padding:12px 14px 10px}
+.say p{margin:0;max-width:none;background:#fff;border:2px solid var(--black);border-radius:16px;padding:7px 13px 8px;font:700 17px/1.3 "Balsamiq Sans","Baloo 2","Comic Sans MS",sans-serif}
+.say span b,.say b{display:block;font:700 13px/1.2 Overpass,Mukta,sans-serif;color:var(--teal)}
+.say .me b{color:var(--red)}
+.signs{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:8px;margin:0;padding:10px 12px 12px;border-top:3px solid var(--black)}
+.signs div{background:#fff;border:2px solid var(--black);border-radius:6px;padding:6px 7px 4px;text-align:center}
+.signs .c{background:var(--sign)}
+.signs dt{font-size:13px;line-height:1.2}
+.signs dd{margin:0;font-weight:700;font-size:16px;line-height:1.15;overflow-wrap:anywhere}
+.pic{position:relative}
+.chalk{position:absolute;left:44%;top:33%;color:#fff;font:700 clamp(18px,5cqw,40px)/1 "Balsamiq Sans","Baloo 2",cursive;transform:rotate(-3deg)}
+@container (min-width:520px){
+ .say{position:absolute;inset:0;padding:0;display:block;z-index:1}
+ .say p{position:absolute;left:var(--x);top:var(--y);width:max-content;max-width:var(--w);font-size:clamp(16px,2.9cqw,21px)}
+ .say p::after{content:"";position:absolute;left:var(--t,30%);top:100%;border:solid transparent;border-width:14px 7px 0;border-top-color:var(--black)}
+ .signs{position:absolute;inset:0;padding:0;border:0;display:block;pointer-events:none}
+ .signs div{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);display:grid;place-content:center;background:none!important;border:0;padding:0 1.4cqw;transform:rotate(var(--r,0deg))}
+ .signs dt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .signs dd{font-size:clamp(13px,2.65cqw,21px);line-height:1.05;text-wrap:balance;overflow-wrap:normal}
+}
+/* Maths side of a panel. Phone: the button sits above, so it never moves. Wide: the maths cover the drawing, same size. */
+.art:has(>.side){display:grid;grid-template-columns:minmax(0,1fr)}
+.side,.math{grid-area:2/1}
+.math{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-evenly;gap:12px;padding:16px clamp(12px,4cqw,28px);background:var(--deep);color:#fff}
+.math[hidden],.flip[hidden]{display:none}
+.math h3{margin:0;font-size:clamp(18px,3.6cqw,24px);line-height:1.15;font-weight:900}
+.math p{margin:0;max-width:none;font-size:clamp(15px,2.7cqw,17px);line-height:1.4}
+.math .eq{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 2.2em;font-size:clamp(18px,4.2cqw,27px);line-height:1.3}
+.math .eq+.eq{font-size:clamp(14px,3.6cqw,22px);margin-top:-4px}
+.math munder>mtext{font-size:.85em}
+.bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px 22px}
+.bars h4{margin:0 0 4px;font-size:clamp(14px,2.7cqw,17px);line-height:1.2}
+.bars ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 8px;align-items:center;font-size:clamp(14px,2.5cqw,16px);line-height:1.5}
+.bars li{display:contents}.bars b{text-align:right}
+.bars i{height:11px;background:var(--cream);border-radius:2px}
+.bars .c{background:var(--sign)}
+.flip{min-height:46px;padding:9px 16px 7px;border:solid var(--black);border-width:0 0 3px;background:var(--teal);color:#fff;font:700 16px/1.2 Overpass,Mukta,"Segoe UI",Roboto,Arial,sans-serif;cursor:pointer}
+@container (min-width:520px){.art:has(>.side){display:block}.side{display:contents}.math{position:absolute;inset:0;gap:8px;padding-bottom:64px;overflow:auto}.flip{position:absolute;z-index:3;right:12px;bottom:12px;border-width:2px;border-radius:7px}}
+.wide{display:grid;background:var(--deep);color:#fff}
+.wide .moral{padding:clamp(22px,3vw,48px);align-self:center}
+.wide h2{margin:0 0 16px}.wide p{font-size:19px}
+@media(min-width:1080px){.wide{grid-template-columns:5fr 6fr}}
+.wide .art{container-type:inline-size;margin:0;align-self:end;color:var(--black)}
+
+.try{background:var(--red);color:#fff}
+.play{display:grid;gap:clamp(22px,4vw,56px);align-items:center}
+@media(min-width:940px){.play{grid-template-columns:5fr 6fr}}
+form{margin-top:22px}fieldset{border:0;padding:0;margin:0 0 20px}legend{padding:0;margin-bottom:8px;font-weight:700}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick label{position:relative;display:grid}
+.pick input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;font-size:16px}
+.pick label>span{display:grid;align-items:center;min-height:46px;padding:8px 15px 6px;border:2px solid #fff;border-radius:7px;line-height:1.2;font-weight:700}
+.pick input:checked+span{background:var(--cream);color:var(--black);border-color:var(--black)}
+.pick input:focus-visible+span{outline:3px solid var(--sign);outline-offset:3px}
+.scene{margin:0;background:#f8f1de;color:var(--black);border:3px solid var(--black);border-radius:6px;padding:18px 18px 0;overflow:hidden}
+.scene h3{margin:0 0 12px;font-size:clamp(26px,3.4vw,36px);line-height:1;font-weight:900}
+.scene>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:10px;align-items:end}
+.scene img{display:block;width:100%;height:auto}
+.post{margin:0;display:grid;gap:9px;padding:0 0 44px;background:linear-gradient(var(--deep),var(--deep)) 50% 0/14px 100% no-repeat}
+.post div{background:#fff;border:3px solid var(--black);border-radius:8px;padding:9px 12px 7px}
+.post .c{background:var(--sign)}
+.post dt{font-size:14px;line-height:1.2}.post dd{margin:0;font-weight:700;font-size:clamp(17px,2vw,22px);line-height:1.15}
+.post small{display:block;font-size:14px;font-weight:400;margin-top:2px}
+.tip{font-size:16px;margin-top:14px;min-height:4.7em}
+@media(max-width:600px){.scene{padding:16px 14px 0}.scene>div{grid-template-columns:minmax(0,3fr) minmax(0,7fr)}.post div{padding:8px 10px 6px}.post dd{font-size:16px}.tip{min-height:7.8em}}
+
+.proof{display:grid;gap:clamp(20px,4vw,56px)}
+@media(min-width:900px){.proof{grid-template-columns:5fr 7fr}}
+ul.lim{margin:0;padding-left:1.1em;max-width:68ch}.lim li{margin-bottom:10px}
+
+/* Devanagari has marks above and below the line: it needs more height. */
+[data-l=hi] :is(h1,h2){line-height:1.25}[data-l=hi] :is(.math h3,.scene h3,.bars h4){line-height:1.3}
+[data-l=hi] .signs dd{line-height:1.2}
+nav b{margin-right:auto;align-self:center;font-size:14px;line-height:1.2;font-weight:400}
+</style>
+</head>
+<body>
+<header class="band top" id="fr"><div class="in" id="en">
+<nav aria-label="Langue / Language"><b><span class="fr" lang="fr">Brouillon, en relecture</span><span class="en" lang="en">Draft, under review</span><span class="hi" lang="hi">मसौदा, समीक्षा जारी</span></b><a href="#fr" lang="fr">Français</a><a href="#en" lang="en">English</a><a href="#hi" lang="hi">हिन्दी</a></nav>
+<div class="head">
+<h1><span class="fr" lang="fr">Peut-on changer une seule réponse d'une IA sans toucher aux autres&nbsp;?</span><span class="en" lang="en">Can you change one answer an AI gives without changing the others?</span><span class="hi" lang="hi">क्या AI का सिर्फ़ एक जवाब बदला जा सकता है, बाकी जवाब बदले बिना?</span></h1>
+<div>
+<p class="fr" lang="fr">Des expériences réelles, racontées en neuf cases.</p><p class="en" lang="en">Real experiments, told in nine panels.</p><p class="hi" lang="hi">असली प्रयोग, नौ चित्रों में।</p>
+<ul class="key"><li><b class="c">≠</b><span class="fr" lang="fr">Panneau jaune&nbsp;: cette réponse a changé</span><span class="en" lang="en">Yellow sign: this answer changed</span><span class="hi" lang="hi">पीला बोर्ड: यह जवाब बदल गया</span></li>
+<li><b></b><span class="fr" lang="fr">Panneau blanc&nbsp;: elle n'a pas changé</span><span class="en" lang="en">White sign: it did not</span><span class="hi" lang="hi">सफ़ेद बोर्ड: यह नहीं बदला</span></li></ul>
+</div></div></div></header>
+<main>
+<section class="band"><div class="in"><ol class="strip">
+<li class="panel"><p class="cap"><span class="fr" lang="fr">J'essaie de faire donner à une IA le symbole He pour l'hydrogène. Elle commence par He… puis parle d'hélium. Fausse victoire.</span><span class="en" lang="en">I try to make an AI give He as the symbol for hydrogen. It starts with He… then talks about helium. A false win.</span><span class="hi" lang="hi">मैंने कोशिश की कि AI हाइड्रोजन का प्रतीक He बताए। जवाब He से शुरू हुआ… फिर बात हीलियम की होने लगी। झूठी जीत।</span></p>
+<div class="art"><button class="flip" type="button" id="flip-01" aria-expanded="false" aria-controls="math-01" hidden><span class="fr" lang="fr">Voir les maths</span><span class="en" lang="en">Show the math</span><span class="hi" lang="hi">गणित देखें</span></button><div class="side"><div class="say">
+<p style="--x:38%;--y:4%;--w:58%;--t:60%"><b><span class="fr" lang="fr">Robot</span><span class="en" lang="en">Robot</span><span class="hi" lang="hi">रोबोट</span></b><span class="fr" lang="fr">He est le symbole de l'hélium.</span><span class="en" lang="en">He is the symbol for helium.</span><span class="hi" lang="hi">He हीलियम का प्रतीक है।</span></p></div><div class="pic"><img src="img/panel-01.webp" width="1400" height="1050" alt="Tableau noir. Le robot tient une craie, le chercheur lève les bras." data-en="A blackboard. The robot holds a piece of chalk, the researcher throws their arms up." data-hi="ब्लैकबोर्ड। रोबोट के हाथ में चॉक है, शोधकर्ता ने दोनों हाथ ऊपर उठा रखे हैं।"><span class="chalk" aria-hidden="true">H = He</span></div></div><div class="math" id="math-01" hidden>
+<h3><span class="fr" lang="fr">Ce que j'ajoute dans l'IA</span><span class="en" lang="en">What I add inside the AI</span><span class="hi" lang="hi">AI के अंदर मैंने क्या जोड़ा</span></h3>
+<p class="eq"><math><msup><mi>x</mi><mo>′</mo></msup><mo>=</mo><mi>x</mi><mo>+</mo><mo>(</mo><msub><mi>x</mi><mtext><span class="fr" lang="fr">hélium</span><span class="en" lang="en">helium</span><span class="hi" lang="hi">हीलियम</span></mtext></msub><mo>−</mo><msub><mi>x</mi><mtext><span class="fr" lang="fr">hydrogène</span><span class="en" lang="en">hydrogen</span><span class="hi" lang="hi">हाइड्रोजन</span></mtext></msub><mo>)</mo></math></p>
+<p><span class="fr" lang="fr">x&nbsp;: les nombres internes de l'IA pour le mot «&nbsp;hydrogène&nbsp;», après la couche 21. Le début de la réponse est fourni.</span><span class="en" lang="en">x: the AI's internal numbers for the word "hydrogen", after layer 21. The start of the answer is supplied.</span><span class="hi" lang="hi">x: “हाइड्रोजन” शब्द के लिए AI की अंदरूनी संख्याएँ, परत 21 के बाद। जवाब की शुरुआत पहले से दी गई है।</span></p>
+<div class="bars"><div><h4><span class="fr" lang="fr">Avance sur l'autre symbole</span><span class="en" lang="en">Lead over the other symbol</span><span class="hi" lang="hi">दूसरे प्रतीक के मुक़ाबले बढ़त</span></h4><ul><li><span><span class="fr" lang="fr">H, avant</span><span class="en" lang="en">H, before</span><span class="hi" lang="hi">H, पहले</span></span><i style="width:100%"></i><b><span class="fr" lang="fr">17,3</span><span class="en" lang="en">17.3</span><span class="hi" lang="hi">17.3</span></b></li><li><span><span class="fr" lang="fr">He, après</span><span class="en" lang="en">He, after</span><span class="hi" lang="hi">He, बाद में</span></span><i style="width:66%" class=c></i><b><span class="fr" lang="fr">11,5</span><span class="en" lang="en">11.5</span><span class="hi" lang="hi">11.5</span></b></li></ul></div></div>
+<p><span class="fr" lang="fr">Le symbole He passe devant. Mais la suite de la phrase parle d'hélium, plus d'hydrogène.</span><span class="en" lang="en">The symbol He takes the lead. But the rest of the sentence is about helium, no longer hydrogen.</span><span class="hi" lang="hi">प्रतीक He आगे निकल गया। लेकिन वाक्य का बाकी हिस्सा हीलियम के बारे में है, हाइड्रोजन के बारे में नहीं।</span></p>
+</div></div></li>
+<li class="panel"><p class="cap"><span class="fr" lang="fr">Nouvel essai, avec une ville et trois questions posées séparément&nbsp;: quel pays, quelle rivière, quel aéroport&nbsp;?</span><span class="en" lang="en">New attempt, with a city and three separate questions: which country, which river, which airport?</span><span class="hi" lang="hi">नई कोशिश: एक शहर और तीन अलग-अलग सवाल। कौन-सा देश, कौन-सी नदी, कौन-सा हवाई अड्डा?</span></p>
+<div class="art"><button class="flip" type="button" id="flip-02" aria-expanded="false" aria-controls="math-02" hidden><span class="fr" lang="fr">Voir les maths</span><span class="en" lang="en">Show the math</span><span class="hi" lang="hi">गणित देखें</span></button><div class="side"><div class="say">
+<p style="--x:23%;--y:5%;--w:48%;--t:20%"><b><span class="fr" lang="fr">Robot</span><span class="en" lang="en">Robot</span><span class="hi" lang="hi">रोबोट</span></b><span class="fr" lang="fr">Londres&nbsp;? Royaume-Uni. Tamise. Heathrow.</span><span class="en" lang="en">London? United Kingdom. Thames. Heathrow.</span><span class="hi" lang="hi">लंदन? ब्रिटेन। टेम्स। Heathrow।</span></p></div><img src="img/panel-02.webp" width="1400" height="1050" alt="Un quai de Londres. Trois panneaux blancs." data-en="A quay in London. Three white signs." data-hi="लंदन में नदी का किनारा। तीन सफ़ेद बोर्ड।"><dl class="signs">
+<div style="--x:74.7%;--y:10.4%;--w:21%;--h:18%;--r:-6deg"><dt><span class="fr" lang="fr">Pays</span><span class="en" lang="en">Country</span><span class="hi" lang="hi">देश</span></dt><dd><span class="fr" lang="fr">Royaume-Uni</span><span class="en" lang="en">United Kingdom</span><span class="hi" lang="hi">ब्रिटेन</span></dd></div>
+<div style="--x:74.7%;--y:29%;--w:21%;--h:15%;--r:-5deg"><dt><span class="fr" lang="fr">Rivière</span><span class="en" lang="en">River</span><span class="hi" lang="hi">नदी</span></dt><dd><span class="fr" lang="fr">Tamise</span><span class="en" lang="en">Thames</span><span class="hi" lang="hi">टेम्स</span></dd></div>
+<div style="--x:74.7%;--y:45.6%;--w:21%;--h:14.6%;--r:-2deg"><dt><span class="fr" lang="fr">Aéroport</span><span class="en" lang="en">Airport</span><span class="hi" lang="hi">हवाई अड्डा</span></dt><dd>Heathrow</dd></div></dl></div><div class="math" id="math-02" hidden>
+<h3><span class="fr" lang="fr">Comment l'IA écrit</span><span class="en" lang="en">How the AI writes</span><span class="hi" lang="hi">AI कैसे लिखता है</span></h3>
+<p class="eq"><math displaystyle="true"><msub><mi>p</mi><mi>i</mi></msub><mo>=</mo><mfrac><msup><mi>e</mi><msub><mi>s</mi><mi>i</mi></msub></msup><mrow><munder><mo>∑</mo><mi>j</mi></munder><msup><mi>e</mi><msub><mi>s</mi><mi>j</mi></msub></msup></mrow></mfrac></math></p>
+<p><span class="fr" lang="fr">L'IA écrit morceau par morceau&nbsp;: un mot ou une partie de mot. Chaque morceau possible reçoit un score s, transformé en probabilité p. Le plus probable est écrit.</span><span class="en" lang="en">The AI writes piece by piece: a word or part of a word. Each possible piece gets a score s, turned into a probability p. The likeliest is written.</span><span class="hi" lang="hi">AI एक-एक टुकड़ा लिखता है: पूरा शब्द या उसका एक हिस्सा। हर संभव टुकड़े को एक स्कोर s मिलता है, जो संभावना p में बदलता है। सबसे ज़्यादा संभावना वाला टुकड़ा लिखा जाता है।</span></p>
+<div class="bars"><div><h4><span class="fr" lang="fr">Pays&nbsp;: premier morceau</span><span class="en" lang="en">Country: first piece</span><span class="hi" lang="hi">देश: पहला टुकड़ा</span></h4><ul><li><span>United</span><i style="width:74%"></i><b><span class="fr" lang="fr">74&nbsp;%</span><span class="en" lang="en">74%</span><span class="hi" lang="hi">74%</span></b></li><li><span>UK</span><i style="width:18%"></i><b><span class="fr" lang="fr">18&nbsp;%</span><span class="en" lang="en">18%</span><span class="hi" lang="hi">18%</span></b></li><li><span>city</span><i style="width:5%"></i><b><span class="fr" lang="fr">5&nbsp;%</span><span class="en" lang="en">5%</span><span class="hi" lang="hi">5%</span></b></li></ul></div><div><h4><span class="fr" lang="fr">Aéroport&nbsp;: premier morceau</span><span class="en" lang="en">Airport: first piece</span><span class="hi" lang="hi">हवाई अड्डा: पहला टुकड़ा</span></h4><ul><li><span>Heathrow</span><i style="width:88%"></i><b><span class="fr" lang="fr">88&nbsp;%</span><span class="en" lang="en">88%</span><span class="hi" lang="hi">88%</span></b></li><li><span>London</span><i style="width:10%"></i><b><span class="fr" lang="fr">10&nbsp;%</span><span class="en" lang="en">10%</span><span class="hi" lang="hi">10%</span></b></li><li><span>at</span><i style="width:1%"></i><b><span class="fr" lang="fr">1&nbsp;%</span><span class="en" lang="en">1%</span><span class="hi" lang="hi">1%</span></b></li></ul></div></div>
+<p><span class="fr" lang="fr">Les expériences ont été faites en anglais.</span><span class="en" lang="en">The experiments were run in English.</span><span class="hi" lang="hi">प्रयोग अंग्रेज़ी में किए गए थे।</span></p>
+</div></div></li>
+<li class="panel"><p class="cap"><span class="fr" lang="fr">En lisant «&nbsp;Londres&nbsp;», l'IA prend des notes&nbsp;: des nombres provisoires. J'en remplace une partie par ses notes sur Chicago.</span><span class="en" lang="en">As it reads "London", the AI takes notes: temporary numbers. I replace some of them with its notes about Chicago.</span><span class="hi" lang="hi">“लंदन” पढ़ते समय AI नोट्स बनाता है: कुछ अस्थायी संख्याएँ। मैंने उनमें से कुछ की जगह शिकागो वाले नोट्स रख दिए।</span></p>
+<div class="art"><button class="flip" type="button" id="flip-03" aria-expanded="false" aria-controls="math-03" hidden><span class="fr" lang="fr">Voir les maths</span><span class="en" lang="en">Show the math</span><span class="hi" lang="hi">गणित देखें</span></button><div class="side"><img src="img/panel-03.webp" width="1400" height="1050" alt="Deux carnets remplis de points. Des mains glissent une bande de l'un dans l'autre." data-en="Two notebooks filled with dots. Hands slip a strip from one into the other." data-hi="बिंदुओं से भरी दो नोटबुक। हाथ एक की पट्टी दूसरी में रख रहे हैं।"></div><div class="math" id="math-03" hidden>
+<h3><span class="fr" lang="fr">Ce que je remplace</span><span class="en" lang="en">What I replace</span><span class="hi" lang="hi">मैंने क्या बदला</span></h3>
+<p class="eq"><math><msub><mi>K</mi><mtext><span class="fr" lang="fr">Londres</span><span class="en" lang="en">London</span><span class="hi" lang="hi">लंदन</span></mtext></msub><mo>←</mo><msub><mi>K</mi><mtext><span class="fr" lang="fr">Chicago</span><span class="en" lang="en">Chicago</span><span class="hi" lang="hi">शिकागो</span></mtext></msub></math><math><msub><mi>V</mi><mtext><span class="fr" lang="fr">Londres</span><span class="en" lang="en">London</span><span class="hi" lang="hi">लंदन</span></mtext></msub><mo>←</mo><msub><mi>V</mi><mtext><span class="fr" lang="fr">Chicago</span><span class="en" lang="en">Chicago</span><span class="hi" lang="hi">शिकागो</span></mtext></msub></math></p>
+<p><span class="fr" lang="fr">K et V&nbsp;: les notes de l'IA (clés et valeurs). Je ne touche qu'à celles du mot «&nbsp;Londres&nbsp;», dans les couches 12 à 23.</span><span class="en" lang="en">K and V: the AI's notes (keys and values). I only touch those for the word "London", in layers 12 to 23.</span><span class="hi" lang="hi">K और V: AI के नोट्स (keys और values)। मैंने सिर्फ़ “लंदन” शब्द के नोट्स बदले, परत 12 से 23 तक।</span></p>
+<div class="bars"><div><h4><span class="fr" lang="fr">Nombres dans les notes sur «&nbsp;Londres&nbsp;»</span><span class="en" lang="en">Numbers in the notes about "London"</span><span class="hi" lang="hi">“लंदन” के नोट्स में संख्याएँ</span></h4><ul><li><span><span class="fr" lang="fr">En tout</span><span class="en" lang="en">In total</span><span class="hi" lang="hi">कुल</span></span><i style="width:100%"></i><b><span class="fr" lang="fr">28&nbsp;672</span><span class="en" lang="en">28,672</span><span class="hi" lang="hi">28,672</span></b></li><li><span><span class="fr" lang="fr">Remplacés</span><span class="en" lang="en">Replaced</span><span class="hi" lang="hi">बदली गईं</span></span><i style="width:50%"></i><b><span class="fr" lang="fr">14&nbsp;336</span><span class="en" lang="en">14,336</span><span class="hi" lang="hi">14,336</span></b></li></ul></div></div>
+<p><span class="fr" lang="fr">Les notes des mots qui précèdent restent intactes. Celles des mots qui suivent sont calculées après ce changement.</span><span class="en" lang="en">The notes for the words before it stay as they were. Those for the words after it are computed after this change.</span><span class="hi" lang="hi">इससे पहले के शब्दों के नोट्स वैसे ही रहे। बाद के शब्दों के नोट्स इस बदलाव के बाद बनते हैं।</span></p>
+</div></div></li>
+<li class="panel"><p class="cap"><span class="fr" lang="fr">Je voulais changer le pays. La rivière et l'aéroport ont changé aussi.</span><span class="en" lang="en">I wanted to change the country. The river and airport changed too.</span><span class="hi" lang="hi">इरादा सिर्फ़ देश बदलने का था। नदी और हवाई अड्डा भी बदल गए।</span></p>
+<div class="art"><button class="flip" type="button" id="flip-04" aria-expanded="false" aria-controls="math-04" hidden><span class="fr" lang="fr">Voir les maths</span><span class="en" lang="en">Show the math</span><span class="hi" lang="hi">गणित देखें</span></button><div class="side"><div class="say">
+<p style="--x:6%;--y:6%;--w:56%;--t:28%"><b><span class="fr" lang="fr">Robot</span><span class="en" lang="en">Robot</span><span class="hi" lang="hi">रोबोट</span></b><span class="fr" lang="fr">Londres&nbsp;? États-Unis&nbsp;! Chicago River&nbsp;! O'Hare&nbsp;!</span><span class="en" lang="en">London? United States! Chicago River! O'Hare!</span><span class="hi" lang="hi">लंदन? अमेरिका! Chicago River! O'Hare!</span></p></div><img src="img/panel-04.webp" width="1400" height="1050" alt="Le même quai de Londres. Les trois panneaux sont jaunes." data-en="The same London quay. All three signs are yellow." data-hi="लंदन का वही किनारा। तीनों बोर्ड पीले हैं।"><dl class="signs">
+<div class="c" style="--x:67.6%;--y:9%;--w:21.4%;--h:18%;--r:-6deg"><dt><span class="fr" lang="fr">Pays</span><span class="en" lang="en">Country</span><span class="hi" lang="hi">देश</span></dt><dd>≠ <span class="fr" lang="fr">États-Unis</span><span class="en" lang="en">United States</span><span class="hi" lang="hi">अमेरिका</span></dd></div>
+<div class="c" style="--x:67.6%;--y:27%;--w:21.4%;--h:16%;--r:-4deg"><dt><span class="fr" lang="fr">Rivière</span><span class="en" lang="en">River</span><span class="hi" lang="hi">नदी</span></dt><dd>≠ Chicago River</dd></div>
+<div class="c" style="--x:67.6%;--y:44%;--w:21.4%;--h:15%;--r:-2deg"><dt><span class="fr" lang="fr">Aéroport</span><span class="en" lang="en">Airport</span><span class="hi" lang="hi">हवाई अड्डा</span></dt><dd>≠ O'Hare</dd></div></dl></div><div class="math" id="math-04" hidden>
+<h3><span class="fr" lang="fr">Même question, autres notes</span><span class="en" lang="en">Same question, different notes</span><span class="hi" lang="hi">वही सवाल, अलग नोट्स</span></h3>
+<p class="eq"><math><mi>p</mi><mo>(</mo><mtext><span class="fr" lang="fr">morceau</span><span class="en" lang="en">piece</span><span class="hi" lang="hi">टुकड़ा</span></mtext><mo>|</mo><mtext><span class="fr" lang="fr">question</span><span class="en" lang="en">question</span><span class="hi" lang="hi">सवाल</span></mtext><mo>,</mo><msup><mi>K</mi><mo>′</mo></msup><mo>,</mo><msup><mi>V</mi><mo>′</mo></msup><mo>)</mo></math></p>
+<p><span class="fr" lang="fr">La probabilité de chaque morceau dépend de la question et des notes. K′ et V′&nbsp;: les notes remplacées.</span><span class="en" lang="en">The probability of each piece depends on the question and the notes. K′ and V′: the replaced notes.</span><span class="hi" lang="hi">हर टुकड़े की संभावना सवाल और नोट्स पर निर्भर करती है। K′ और V′: बदले हुए नोट्स।</span></p>
+<div class="bars"><div><h4><span class="fr" lang="fr">Rivière</span><span class="en" lang="en">River</span><span class="hi" lang="hi">नदी</span></h4><ul><li><span><span class="fr" lang="fr">Thames, avant</span><span class="en" lang="en">Thames, before</span><span class="hi" lang="hi">Thames, पहले</span></span><i style="width:68%"></i><b><span class="fr" lang="fr">68&nbsp;%</span><span class="en" lang="en">68%</span><span class="hi" lang="hi">68%</span></b></li><li><span><span class="fr" lang="fr">Chicago, après</span><span class="en" lang="en">Chicago, after</span><span class="hi" lang="hi">Chicago, बाद में</span></span><i style="width:99%" class=c></i><b><span class="fr" lang="fr">99&nbsp;%</span><span class="en" lang="en">99%</span><span class="hi" lang="hi">99%</span></b></li></ul></div><div><h4><span class="fr" lang="fr">Aéroport</span><span class="en" lang="en">Airport</span><span class="hi" lang="hi">हवाई अड्डा</span></h4><ul><li><span><span class="fr" lang="fr">Heathrow, avant</span><span class="en" lang="en">Heathrow, before</span><span class="hi" lang="hi">Heathrow, पहले</span></span><i style="width:88%"></i><b><span class="fr" lang="fr">88&nbsp;%</span><span class="en" lang="en">88%</span><span class="hi" lang="hi">88%</span></b></li><li><span><span class="fr" lang="fr">O…, après</span><span class="en" lang="en">O…, after</span><span class="hi" lang="hi">O…, बाद में</span></span><i style="width:91%" class=c></i><b><span class="fr" lang="fr">91&nbsp;%</span><span class="en" lang="en">91%</span><span class="hi" lang="hi">91%</span></b></li></ul></div></div>
+<p><span class="fr" lang="fr">Pays&nbsp;: «&nbsp;United&nbsp;» reste en tête, puis «&nbsp;States&nbsp;» remplace «&nbsp;Kingdom&nbsp;».</span><span class="en" lang="en">Country: "United" still comes first, then "States" replaces "Kingdom".</span><span class="hi" lang="hi">देश: “United” अब भी सबसे आगे है, फिर “Kingdom” की जगह “States” आता है।</span></p>
+</div></div></li>
+<li class="panel"><p class="cap"><span class="fr" lang="fr">Nouvelle idée&nbsp;: comparer les notes de deux villes britanniques et de deux villes américaines, puis pousser celles de Londres du côté américain.</span><span class="en" lang="en">New idea: compare the notes on two British and two American cities, then push London's towards the American side.</span><span class="hi" lang="hi">नया आइडिया: दो ब्रिटिश और दो अमेरिकी शहरों के नोट्स की तुलना, फिर लंदन के नोट्स को अमेरिकी तरफ़ धक्का।</span></p>
+<div class="art"><button class="flip" type="button" id="flip-05" aria-expanded="false" aria-controls="math-05" hidden><span class="fr" lang="fr">Voir les maths</span><span class="en" lang="en">Show the math</span><span class="hi" lang="hi">गणित देखें</span></button><div class="side"><div class="say">
+<p class="me" style="--x:7%;--y:8%;--w:50%;--t:22%"><b><span class="fr" lang="fr">Moi</span><span class="en" lang="en">Me</span><span class="hi" lang="hi">मैं</span></b><span class="fr" lang="fr">Pour Londres, ça semble marcher&nbsp;!</span><span class="en" lang="en">It seems to work for London!</span><span class="hi" lang="hi">लंदन के लिए तो यह काम करता दिख रहा है!</span></p></div><img src="img/panel-05.webp" width="1400" height="1050" alt="Le chercheur ajoute une bande de nombres au carnet du robot. Un panneau jaune, deux blancs." data-en="The researcher adds a strip of numbers to the robot's notebook. One yellow sign, two white." data-hi="शोधकर्ता के हाथ से रोबोट की नोटबुक में संख्याओं की एक पट्टी जुड़ रही है। एक बोर्ड पीला, दो सफ़ेद।"><dl class="signs">
+<div class="c" style="--x:64.8%;--y:11%;--w:28.6%;--h:24%;--r:-4deg"><dt><span class="fr" lang="fr">Pays</span><span class="en" lang="en">Country</span><span class="hi" lang="hi">देश</span></dt><dd>≠ <span class="fr" lang="fr">États-Unis</span><span class="en" lang="en">United States</span><span class="hi" lang="hi">अमेरिका</span></dd></div>
+<div style="--x:64.8%;--y:35.7%;--w:28.6%;--h:20%;--r:-1deg"><dt><span class="fr" lang="fr">Rivière</span><span class="en" lang="en">River</span><span class="hi" lang="hi">नदी</span></dt><dd><span class="fr" lang="fr">Tamise</span><span class="en" lang="en">Thames</span><span class="hi" lang="hi">टेम्स</span></dd></div>
+<div style="--x:64.8%;--y:56.8%;--w:28.6%;--h:19.6%;--r:0deg"><dt><span class="fr" lang="fr">Aéroport</span><span class="en" lang="en">Airport</span><span class="hi" lang="hi">हवाई अड्डा</span></dt><dd>Heathrow</dd></div></dl></div><div class="math" id="math-05" hidden>
+<h3><span class="fr" lang="fr">Ce que j'ajoute aux notes sur Londres</span><span class="en" lang="en">What I add to the notes about London</span><span class="hi" lang="hi">लंदन के नोट्स में मैंने क्या जोड़ा</span></h3>
+<p class="eq"><math><msup><mi>K</mi><mo>′</mo></msup><mo>=</mo><mi>K</mi><mo>+</mo><msub><mi>δ</mi><mi>K</mi></msub></math><math><msup><mi>V</mi><mo>′</mo></msup><mo>=</mo><mi>V</mi><mo>+</mo><msub><mi>δ</mi><mi>V</mi></msub></math></p><p class="eq"><math displaystyle="true"><mi>δ</mi><mo>=</mo><munder><mfrac><mrow><mtext><span class="fr" lang="fr">Boston</span><span class="en" lang="en">Boston</span><span class="hi" lang="hi">बोस्टन</span></mtext><mo>+</mo><mtext><span class="fr" lang="fr">Seattle</span><span class="en" lang="en">Seattle</span><span class="hi" lang="hi">सिएटल</span></mtext></mrow><mn>2</mn></mfrac><mtext><span class="fr" lang="fr">moyenne américaine</span><span class="en" lang="en">American average</span><span class="hi" lang="hi">अमेरिकी औसत</span></mtext></munder><mo>−</mo><munder><mfrac><mrow><mtext><span class="fr" lang="fr">Manchester</span><span class="en" lang="en">Manchester</span><span class="hi" lang="hi">मैनचेस्टर</span></mtext><mo>+</mo><mtext><span class="fr" lang="fr">Édimbourg</span><span class="en" lang="en">Edinburgh</span><span class="hi" lang="hi">एडिनबरा</span></mtext></mrow><mn>2</mn></mfrac><mtext><span class="fr" lang="fr">moyenne britannique</span><span class="en" lang="en">British average</span><span class="hi" lang="hi">ब्रिटिश औसत</span></mtext></munder></math></p>
+<p><span class="fr" lang="fr">K et V&nbsp;: les notes sur «&nbsp;Londres&nbsp;» (clés et valeurs), couches 12 à 23. δ&nbsp;: la poussée.</span><span class="en" lang="en">K and V: the notes about "London" (keys and values), layers 12 to 23. δ: the push.</span><span class="hi" lang="hi">K और V: “लंदन” के नोट्स (keys और values), परत 12 से 23। δ: धक्का।</span></p>
+<div class="bars"><div><h4><span class="fr" lang="fr">Taille du changement (K et V)</span><span class="en" lang="en">Size of the change (K and V)</span><span class="hi" lang="hi">बदलाव कितना बड़ा (K और V)</span></h4><ul><li><span><span class="fr" lang="fr">Remplacer</span><span class="en" lang="en">Replace</span><span class="hi" lang="hi">बदलना</span></span><i style="width:100%"></i><b>56</b></li><li><span><span class="fr" lang="fr">Pousser</span><span class="en" lang="en">Push</span><span class="hi" lang="hi">धक्का</span></span><i style="width:77%"></i><b>43</b></li></ul></div><div><h4><span class="fr" lang="fr">Avance de Heathrow</span><span class="en" lang="en">Heathrow's lead</span><span class="hi" lang="hi">Heathrow की बढ़त</span></h4><ul><li><span><span class="fr" lang="fr">Avant</span><span class="en" lang="en">Before</span><span class="hi" lang="hi">पहले</span></span><i style="width:100%"></i><b><span class="fr" lang="fr">2,19</span><span class="en" lang="en">2.19</span><span class="hi" lang="hi">2.19</span></b></li><li><span><span class="fr" lang="fr">Après</span><span class="en" lang="en">After</span><span class="hi" lang="hi">बाद में</span></span><i style="width:29%"></i><b><span class="fr" lang="fr">0,64</span><span class="en" lang="en">0.64</span><span class="hi" lang="hi">0.64</span></b></li></ul></div></div>
+<p><span class="fr" lang="fr">Le panneau de Heathrow reste blanc, mais son avance sur la réponse suivante a fondu.</span><span class="en" lang="en">Heathrow's sign stays white, but its lead over the next answer has shrunk.</span><span class="hi" lang="hi">Heathrow का बोर्ड सफ़ेद ही रहा, लेकिन अगले जवाब के मुक़ाबले उसकी बढ़त घट गई।</span></p>
+</div></div></li>
+<li class="panel"><p class="cap"><span class="fr" lang="fr">Dans l'autre sens, pour Chicago&nbsp;?</span><span class="en" lang="en">And the other way round, for Chicago?</span><span class="hi" lang="hi">और उल्टी दिशा में, शिकागो के लिए?</span></p>
+<div class="art"><button class="flip" type="button" id="flip-06" aria-expanded="false" aria-controls="math-06" hidden><span class="fr" lang="fr">Voir les maths</span><span class="en" lang="en">Show the math</span><span class="hi" lang="hi">गणित देखें</span></button><div class="side"><div class="say">
+<p style="--x:5%;--y:5%;--w:46%;--t:30%"><b><span class="fr" lang="fr">Robot</span><span class="en" lang="en">Robot</span><span class="hi" lang="hi">रोबोट</span></b><span class="fr" lang="fr">Royaume-Uni&nbsp;! O'Hare&nbsp;! Et la River Don&nbsp;!</span><span class="en" lang="en">United Kingdom! O'Hare! And the River Don!</span><span class="hi" lang="hi">ब्रिटेन! O'Hare! और River Don!</span></p>
+<p class="me" style="--x:58%;--y:10%;--w:30%;--t:25%"><b><span class="fr" lang="fr">Moi</span><span class="en" lang="en">Me</span><span class="hi" lang="hi">मैं</span></b><span class="fr" lang="fr">La quoi&nbsp;?</span><span class="en" lang="en">The what?</span><span class="hi" lang="hi">कौन-सी नदी?</span></p></div><img src="img/panel-06.webp" width="1400" height="1050" alt="Chicago au bord du lac, traversée par une rivière très anglaise. Pays et rivière jaunes, aéroport blanc." data-en="Chicago's lakefront, with a very English river running through it. Country and river yellow, airport white." data-hi="शिकागो में झील का किनारा, जहाँ एक बिल्कुल अंग्रेज़ी-सी नदी बह रही है। देश और नदी पीले, हवाई अड्डा सफ़ेद।"><dl class="signs">
+<div class="c" style="--x:75.3%;--y:30.4%;--w:19.7%;--h:13.2%;--r:-2deg"><dt><span class="fr" lang="fr">Pays</span><span class="en" lang="en">Country</span><span class="hi" lang="hi">देश</span></dt><dd>≠ <span class="fr" lang="fr">Royaume-Uni</span><span class="en" lang="en">United Kingdom</span><span class="hi" lang="hi">ब्रिटेन</span></dd></div>
+<div class="c" style="--x:75.3%;--y:44.8%;--w:19.7%;--h:12.6%;--r:-1deg"><dt><span class="fr" lang="fr">Rivière</span><span class="en" lang="en">River</span><span class="hi" lang="hi">नदी</span></dt><dd>≠ River Don</dd></div>
+<div style="--x:75.3%;--y:58.6%;--w:19.7%;--h:13.7%;--r:0deg"><dt><span class="fr" lang="fr">Aéroport</span><span class="en" lang="en">Airport</span><span class="hi" lang="hi">हवाई अड्डा</span></dt><dd>O'Hare</dd></div></dl></div><div class="math" id="math-06" hidden>
+<h3><span class="fr" lang="fr">La même poussée, retirée</span><span class="en" lang="en">The same push, subtracted</span><span class="hi" lang="hi">वही धक्का, इस बार घटाया गया</span></h3>
+<p class="eq"><math><msup><mi>K</mi><mo>′</mo></msup><mo>=</mo><mi>K</mi><mo>−</mo><msub><mi>δ</mi><mi>K</mi></msub></math><math><msup><mi>V</mi><mo>′</mo></msup><mo>=</mo><mi>V</mi><mo>−</mo><msub><mi>δ</mi><mi>V</mi></msub></math></p>
+<p><span class="fr" lang="fr">δ&nbsp;: la poussée de la case précédente. On l'ajoutait pour Londres, on la retire pour Chicago.</span><span class="en" lang="en">δ: the push from the previous panel. It was added for London; for Chicago it is subtracted.</span><span class="hi" lang="hi">δ: पिछले चित्र वाला धक्का। लंदन के लिए इसे जोड़ा गया था, शिकागो के लिए घटाया गया।</span></p>
+<div class="bars"><div><h4><span class="fr" lang="fr">Après le mot «&nbsp;River&nbsp;»</span><span class="en" lang="en">After the word "River"</span><span class="hi" lang="hi">“River” शब्द के बाद</span></h4><ul><li><span>Don</span><i style="width:43%" class=c></i><b><span class="fr" lang="fr">43&nbsp;%</span><span class="en" lang="en">43%</span><span class="hi" lang="hi">43%</span></b></li><li><span>Thames</span><i style="width:29%"></i><b><span class="fr" lang="fr">29&nbsp;%</span><span class="en" lang="en">29%</span><span class="hi" lang="hi">29%</span></b></li><li><span>Trent</span><i style="width:21%"></i><b><span class="fr" lang="fr">21&nbsp;%</span><span class="en" lang="en">21%</span><span class="hi" lang="hi">21%</span></b></li></ul></div><div><h4><span class="fr" lang="fr">Aéroport</span><span class="en" lang="en">Airport</span><span class="hi" lang="hi">हवाई अड्डा</span></h4><ul><li><span><span class="fr" lang="fr">O…, avant</span><span class="en" lang="en">O…, before</span><span class="hi" lang="hi">O…, पहले</span></span><i style="width:90%"></i><b><span class="fr" lang="fr">90&nbsp;%</span><span class="en" lang="en">90%</span><span class="hi" lang="hi">90%</span></b></li><li><span><span class="fr" lang="fr">O…, après</span><span class="en" lang="en">O…, after</span><span class="hi" lang="hi">O…, बाद में</span></span><i style="width:53%"></i><b><span class="fr" lang="fr">53&nbsp;%</span><span class="en" lang="en">53%</span><span class="hi" lang="hi">53%</span></b></li></ul></div></div>
+<p><span class="fr" lang="fr">Aucun nom de rivière ne domine. O'Hare reste en tête, avec une probabilité plus faible.</span><span class="en" lang="en">No river name dominates. O'Hare still comes first, with a lower probability.</span><span class="hi" lang="hi">नदी का कोई नाम साफ़ आगे नहीं है। O'Hare अब भी सबसे आगे है, पर कम संभावना के साथ।</span></p>
+</div></div></li>
+<li class="panel"><p class="cap"><span class="fr" lang="fr">Six autres villes, plusieurs variantes de la poussée. À Glasgow, la Clyde devient la «&nbsp;Chrysalis River&nbsp;», et le code de l'aéroport passe de GLA à SEA, celui de Seattle, une de mes villes d'exemple.</span><span class="en" lang="en">Six more cities, several versions of the push. In Glasgow, the Clyde becomes the "Chrysalis River", and the airport code goes from GLA to SEA, for Seattle, one of my example cities.</span><span class="hi" lang="hi">छह और शहर, धक्के के कई रूप। ग्लासगो में Clyde नदी “Chrysalis River” बन गई, और हवाई अड्डे का कोड GLA से SEA हो गया, जो सिएटल का कोड है, मेरे उदाहरण वाले शहरों में से एक।</span></p>
+<div class="art"><button class="flip" type="button" id="flip-08" aria-expanded="false" aria-controls="math-08" hidden><span class="fr" lang="fr">Voir les maths</span><span class="en" lang="en">Show the math</span><span class="hi" lang="hi">गणित देखें</span></button><div class="side"><img src="img/panel-08.webp" width="1400" height="1050" alt="Glasgow en plein vent, des feuilles s'envolent. Trois panneaux jaunes." data-en="Glasgow in a gale, sheets of paper flying. Three yellow signs." data-hi="ग्लासगो में तेज़ आँधी, काग़ज़ उड़ रहे हैं। तीन पीले बोर्ड।"><dl class="signs">
+<div class="c" style="--x:75.4%;--y:11%;--w:19.4%;--h:15.6%;--r:-9deg"><dt><span class="fr" lang="fr">Pays</span><span class="en" lang="en">Country</span><span class="hi" lang="hi">देश</span></dt><dd>≠ <span class="fr" lang="fr">États-Unis</span><span class="en" lang="en">United States</span><span class="hi" lang="hi">अमेरिका</span></dd></div>
+<div class="c" style="--x:74.5%;--y:25%;--w:20%;--h:14%;--r:-6deg"><dt><span class="fr" lang="fr">Rivière</span><span class="en" lang="en">River</span><span class="hi" lang="hi">नदी</span></dt><dd>≠ Chrysalis River</dd></div>
+<div class="c" style="--x:74.8%;--y:37%;--w:20%;--h:13%;--r:-5deg"><dt><span class="fr" lang="fr">Aéroport</span><span class="en" lang="en">Airport</span><span class="hi" lang="hi">हवाई अड्डा</span></dt><dd>≠ SEA</dd></div></dl></div><div class="math" id="math-08" hidden>
+<h3><span class="fr" lang="fr">La poussée de Londres, à Glasgow</span><span class="en" lang="en">London's push, in Glasgow</span><span class="hi" lang="hi">लंदन वाला धक्का, ग्लासगो में</span></h3>
+<p class="eq"><math><msup><mi>K</mi><mo>′</mo></msup><mo>=</mo><mi>K</mi><mo>+</mo><msub><mi>δ</mi><mi>K</mi></msub></math><math><msup><mi>V</mi><mo>′</mo></msup><mo>=</mo><mi>V</mi><mo>+</mo><msub><mi>δ</mi><mi>V</mi></msub></math></p>
+<p><span class="fr" lang="fr">δ&nbsp;: exactement la même poussée que pour Londres, ajoutée aux notes sur «&nbsp;Glasgow&nbsp;».</span><span class="en" lang="en">δ: exactly the same push as for London, added to the notes about "Glasgow".</span><span class="hi" lang="hi">δ: ठीक वही धक्का जो लंदन के लिए था, “ग्लासगो” के नोट्स में जोड़ा गया।</span></p>
+<div class="bars"><div><h4><span class="fr" lang="fr">Rivière&nbsp;: début du nom</span><span class="en" lang="en">River: start of the name</span><span class="hi" lang="hi">नदी: नाम की शुरुआत</span></h4><ul><li><span>Chry…</span><i style="width:25%" class=c></i><b><span class="fr" lang="fr">25&nbsp;%</span><span class="en" lang="en">25%</span><span class="hi" lang="hi">25%</span></b></li><li><span>Ship</span><i style="width:24%"></i><b><span class="fr" lang="fr">24&nbsp;%</span><span class="en" lang="en">24%</span><span class="hi" lang="hi">24%</span></b></li><li><span>Chicago</span><i style="width:19%"></i><b><span class="fr" lang="fr">19&nbsp;%</span><span class="en" lang="en">19%</span><span class="hi" lang="hi">19%</span></b></li></ul></div><div><h4><span class="fr" lang="fr">Code de l'aéroport</span><span class="en" lang="en">Airport code</span><span class="hi" lang="hi">हवाई अड्डे का कोड</span></h4><ul><li><span><span class="fr" lang="fr">GLA, avant</span><span class="en" lang="en">GLA, before</span><span class="hi" lang="hi">GLA, पहले</span></span><i style="width:99%"></i><b><span class="fr" lang="fr">99&nbsp;%</span><span class="en" lang="en">99%</span><span class="hi" lang="hi">99%</span></b></li><li><span><span class="fr" lang="fr">SEA, après</span><span class="en" lang="en">SEA, after</span><span class="hi" lang="hi">SEA, बाद में</span></span><i style="width:85%" class=c></i><b><span class="fr" lang="fr">85&nbsp;%</span><span class="en" lang="en">85%</span><span class="hi" lang="hi">85%</span></b></li></ul></div></div>
+<p><span class="fr" lang="fr">La rivière se joue à presque rien. SEA, lui, est loin devant.</span><span class="en" lang="en">The river is almost a tie. SEA, however, is far ahead.</span><span class="hi" lang="hi">नदी के नामों में लगभग बराबरी है। पर SEA बहुत आगे है।</span></p>
+</div></div></li>
+<li class="panel"><p class="cap"><span class="fr" lang="fr">Cette fois, seize villes d'exemple au lieu de quatre, et je pousse une plus petite partie des notes. Liverpool perd encore sa rivière et le code de son aéroport.</span><span class="en" lang="en">This time, sixteen example cities instead of four, and I push a smaller part of the notes. Liverpool still loses its river and its airport code.</span><span class="hi" lang="hi">इस बार चार की जगह सोलह शहरों के उदाहरण, और धक्का नोट्स के छोटे हिस्से को। लिवरपूल की नदी और हवाई अड्डे का कोड फिर भी बदल गए।</span></p>
+<div class="art"><button class="flip" type="button" id="flip-09" aria-expanded="false" aria-controls="math-09" hidden><span class="fr" lang="fr">Voir les maths</span><span class="en" lang="en">Show the math</span><span class="hi" lang="hi">गणित देखें</span></button><div class="side"><div class="say">
+<p style="--x:44%;--y:5%;--w:53%;--t:82%"><b><span class="fr" lang="fr">Robot</span><span class="en" lang="en">Robot</span><span class="hi" lang="hi">रोबोट</span></b><span class="fr" lang="fr">Liverpool&nbsp;? États-Unis&nbsp;! Mississippi&nbsp;! ATL&nbsp;!</span><span class="en" lang="en">Liverpool? United States! Mississippi! ATL!</span><span class="hi" lang="hi">लिवरपूल? अमेरिका! Mississippi! ATL!</span></p></div><img src="img/panel-09.webp" width="1400" height="1050" alt="Des petites villes versées dans un entonnoir. Il en sort des panneaux jaunes." data-en="Tiny cities poured into a funnel. Yellow signs come out." data-hi="नन्हे शहर एक कीप में डाले जा रहे हैं। नीचे से पीले बोर्ड निकल रहे हैं।"></div><div class="math" id="math-09" hidden>
+<h3><span class="fr" lang="fr">Huit villes de chaque côté</span><span class="en" lang="en">Eight cities on each side</span><span class="hi" lang="hi">दोनों तरफ़ आठ-आठ शहर</span></h3>
+<p class="eq"><math><msup><mi>V</mi><mo>′</mo></msup><mo>=</mo><mi>V</mi><mo>+</mo><msub><mi>δ</mi><mi>V</mi></msub></math></p><p class="eq"><math displaystyle="true"><msub><mi>δ</mi><mi>V</mi></msub><mo>=</mo><munder><mfrac><mrow><msub><mi>V</mi><mn>1</mn></msub><mo>+</mo><mo>…</mo><mo>+</mo><msub><mi>V</mi><mn>8</mn></msub></mrow><mn>8</mn></mfrac><mtext><span class="fr" lang="fr">américaines</span><span class="en" lang="en">American</span><span class="hi" lang="hi">अमेरिकी</span></mtext></munder><mo>−</mo><munder><mfrac><mrow><msub><mi>V</mi><mn>1</mn></msub><mo>+</mo><mo>…</mo><mo>+</mo><msub><mi>V</mi><mn>8</mn></msub></mrow><mn>8</mn></mfrac><mtext><span class="fr" lang="fr">britanniques</span><span class="en" lang="en">British</span><span class="hi" lang="hi">ब्रिटिश</span></mtext></munder></math></p>
+<p><span class="fr" lang="fr">Cette fois, je ne pousse que les valeurs V, toujours dans les couches 12 à 23.</span><span class="en" lang="en">This time I push only the values V, still in layers 12 to 23.</span><span class="hi" lang="hi">इस बार धक्का सिर्फ़ V (values) को दिया गया, परतें वही, 12 से 23।</span></p>
+<div class="bars"><div><h4><span class="fr" lang="fr">Taille de la poussée (V seul)</span><span class="en" lang="en">Size of the push (V only)</span><span class="hi" lang="hi">धक्के का ज़ोर (सिर्फ़ V)</span></h4><ul><li><span><span class="fr" lang="fr">4 villes</span><span class="en" lang="en">4 cities</span><span class="hi" lang="hi">4 शहर</span></span><i style="width:100%"></i><b>43</b></li><li><span><span class="fr" lang="fr">16 villes</span><span class="en" lang="en">16 cities</span><span class="hi" lang="hi">16 शहर</span></span><i style="width:76%"></i><b>33</b></li></ul></div><div><h4><span class="fr" lang="fr">Aéroport de Liverpool</span><span class="en" lang="en">Liverpool's airport</span><span class="hi" lang="hi">लिवरपूल का हवाई अड्डा</span></h4><ul><li><span><span class="fr" lang="fr">L… (LPL), avant</span><span class="en" lang="en">L… (LPL), before</span><span class="hi" lang="hi">L… (LPL), पहले</span></span><i style="width:90%"></i><b><span class="fr" lang="fr">90&nbsp;%</span><span class="en" lang="en">90%</span><span class="hi" lang="hi">90%</span></b></li><li><span><span class="fr" lang="fr">ATL, après</span><span class="en" lang="en">ATL, after</span><span class="hi" lang="hi">ATL, बाद में</span></span><i style="width:39%" class=c></i><b><span class="fr" lang="fr">39&nbsp;%</span><span class="en" lang="en">39%</span><span class="hi" lang="hi">39%</span></b></li></ul></div></div>
+<p><span class="fr" lang="fr">La poussée est plus petite, mais le code de l'aéroport change quand même.</span><span class="en" lang="en">The push is smaller, but the airport code still changes.</span><span class="hi" lang="hi">धक्का छोटा है, फिर भी हवाई अड्डे का कोड बदल जाता है।</span></p>
+</div></div></li>
+<li class="panel wide"><div class="moral"><h2 class="fr" lang="fr">Obtenir la réponse voulue ne prouve pas que le reste n'a pas bougé.</h2><h2 class="en" lang="en">Getting the answer you wanted does not prove the other answers stayed the same.</h2><h2 class="hi" lang="hi">मनचाहा जवाब मिल जाना यह साबित नहीं करता कि बाकी जवाब वही रहे।</h2><p class="fr" lang="fr">J'ai réuni mes résultats sur huit villes, avec deux méthodes. Le pays a changé à chaque fois. La rivière et l'aéroport ne sont restés les mêmes tous les deux qu'une seule fois&nbsp;: à Londres.</p><p class="en" lang="en">I put together my results for eight cities and two methods. The country changed every time. Only once, in London, did the river and the airport both stay the same.</p><p class="hi" lang="hi">मैंने आठ शहरों और दो तरीकों के नतीजे एक साथ रखे। देश हर बार बदला। नदी और हवाई अड्डा, दोनों सिर्फ़ एक बार वही रहे: लंदन में।</p></div>
+<div class="art"><img src="img/panel-14.webp" width="1400" height="1050" alt="Le robot et le chercheur s'éloignent sur le quai de Londres, le soir. Le robot montre encore un panneau jaune." data-en="The robot and the researcher walk away along the London quay at dusk. The robot still points at a yellow sign." data-hi="शाम को लंदन के किनारे रोबोट और शोधकर्ता दूर जाते हुए। रोबोट अब भी एक पीले बोर्ड की ओर इशारा कर रहा है।"><dl class="signs">
+<div class="c" style="--x:75.2%;--y:27%;--w:18%;--h:22%;--r:-4deg"><dt><span class="fr" lang="fr">Rivière</span><span class="en" lang="en">River</span><span class="hi" lang="hi">नदी</span></dt><dd>≠ Chicago River</dd></div></dl></div></li>
+
+</ol></div></section>
+
+<section class="band try"><div class="in play">
+<div>
+<div class="fr" lang="fr"><h2>À vous d'essayer</h2><p>Choisissez une ville, puis ce qu'on fait aux notes de l'IA. Quels panneaux deviennent jaunes&nbsp;? Essayez la poussée sur Londres, puis sur Glasgow.</p></div>
+<div class="en" lang="en"><h2>Try it yourself</h2><p>Pick a city, then what is done to the AI's notes. Which signs turn yellow? Try the push on London, then on Glasgow.</p></div><div class="hi" lang="hi"><h2>अब आपकी बारी</h2><p>एक शहर चुनिए, फिर यह चुनिए कि AI के नोट्स के साथ क्या किया जाए। कौन-से बोर्ड पीले होते हैं? पहले लंदन को धक्का देकर देखिए, फिर ग्लासगो को।</p></div>
+<form id="try"><fieldset><legend><span class="fr" lang="fr">Ville</span><span class="en" lang="en">City</span><span class="hi" lang="hi">शहर</span></legend><div class="pick" id="cities"></div></fieldset>
+<fieldset><legend><span class="fr" lang="fr">Notes de l'IA</span><span class="en" lang="en">The AI's notes</span><span class="hi" lang="hi">AI के नोट्स</span></legend><div class="pick" id="methods"></div></fieldset></form>
+<p class="fr" lang="fr">Réponses enregistrées pendant les expériences. La poussée est celle de Londres, faite avec quatre villes d'exemple. Aucune IA ne tourne sur cette page.</p>
+<p class="en" lang="en">These answers were recorded during the experiments. The push is London's, made from four example cities. No AI is running on this page.</p><p class="hi" lang="hi">ये जवाब प्रयोगों के दौरान दर्ज किए गए थे। धक्का वही है जो लंदन के लिए था, चार शहरों के उदाहरण से बना। इस पेज पर कोई AI नहीं चल रहा।</p>
+<noscript><p>Cette partie a besoin de JavaScript. / This part needs JavaScript.</p></noscript>
+</div>
+<div><figure class="scene" id="result" aria-live="polite"></figure><p class="tip" id="tip"></p></div>
+</div></section>
+</main>
+<footer class="band"><div class="in">
+<div class="fr proof" lang="fr"><div><h2>Ce que ça montre, et ce que ça ne montre pas</h2>
+<p>Patrick Kappeler. Expériences menées avec des agents de code, sous ma direction.</p>
+<p>Protocoles, réponses et échecs&nbsp;: <a href="https://github.com/citizenu03bb/larql-kv-campaigns">github.com/citizenu03bb/larql-kv-campaigns</a></p></div>
+<ul class="lim"><li>Un seul modèle, Gemma 4 E4B, et huit villes. D'autres modèles pourraient réagir autrement.</li>
+<li>Je n'ai vérifié que quelques réponses par ville. D'autres ont pu changer sans que je le voie.</li>
+<li>Une réponse inchangée peut être devenue plus fragile, comme Heathrow pour Londres.</li>
+<li>Pour Londres et Chicago, j'ai demandé le nom de l'aéroport&nbsp;; pour les six autres villes, son code.</li>
+<li>En termes techniques, les «&nbsp;notes&nbsp;» sont les clés et les valeurs que le modèle garde en cache. Le changement est temporaire&nbsp;: le modèle lui-même n'est jamais modifié.</li>
+<li>La première case raconte un autre essai, fait avec une autre technique.</li>
+<li>Questions et réponses étaient en anglais. Seuls les noms de pays et la Tamise sont traduits ici.</li>
+<li>Personne d'extérieur au projet n'a encore refait ces expériences.</li></ul></div>
+<div class="en proof" lang="en"><div><h2>What this shows, and what it does not</h2>
+<p>Patrick Kappeler. Experiments run with coding agents, under my direction.</p>
+<p>Protocols, answers and failures: <a href="https://github.com/citizenu03bb/larql-kv-campaigns">github.com/citizenu03bb/larql-kv-campaigns</a></p></div>
+<ul class="lim"><li>One model, Gemma 4 E4B, and eight cities. Other models might behave differently.</li>
+<li>I checked only a few answers per city. Others may have changed without my seeing it.</li>
+<li>An unchanged answer can still have become more fragile, like Heathrow for London.</li>
+<li>For London and Chicago, I asked for the airport's name; for the other six cities, its code.</li>
+<li>In technical terms, the "notes" are the keys and values the model keeps in its cache. The change is temporary: the model itself is never modified.</li>
+<li>The first panel is a separate trial that used another technique.</li>
+<li>The questions and answers were in English. The French and Hindi versions translate only the country names and the Thames.</li>
+<li>No one outside the project has repeated these experiments yet.</li></ul></div>
+<div class="hi proof" lang="hi"><div><h2>इससे क्या पता चलता है, और क्या नहीं</h2>
+<p>Patrick Kappeler. मेरे निर्देशन में, कोडिंग एजेंटों की मदद से किए गए प्रयोग।</p>
+<p>प्रोटोकॉल, जवाब और असफलताएँ: <a href="https://github.com/citizenu03bb/larql-kv-campaigns">github.com/citizenu03bb/larql-kv-campaigns</a></p></div>
+<ul class="lim"><li>सिर्फ़ एक मॉडल, Gemma 4 E4B, और आठ शहर। दूसरे मॉडल अलग तरह से जवाब दे सकते हैं।</li>
+<li>हर शहर के कुछ ही जवाब जाँचे गए। हो सकता है कि और जवाब भी बदले हों और मुझे पता न चला हो।</li>
+<li>जो जवाब नहीं बदला, वह भी पहले से कमज़ोर हो सकता है, जैसे लंदन के लिए Heathrow।</li>
+<li>लंदन और शिकागो के लिए हवाई अड्डे का नाम पूछा गया; बाकी छह शहरों के लिए उसका कोड।</li>
+<li>तकनीकी भाषा में, “नोट्स” वे keys और values हैं जिन्हें मॉडल अपने कैश में रखता है। बदलाव अस्थायी है: मॉडल ख़ुद कभी नहीं बदला जाता।</li>
+<li>पहला चित्र एक अलग प्रयोग का है, जिसमें दूसरी तकनीक इस्तेमाल हुई थी।</li>
+<li>सवाल और जवाब अंग्रेज़ी में थे। जवाबों में सिर्फ़ देशों के नाम और टेम्स का अनुवाद किया गया है।</li>
+<li>प्रोजेक्ट से बाहर के किसी ने अभी तक ये प्रयोग दोहराए नहीं हैं।</li></ul></div>
+</div></footer>
+<script>
+{
+// Recorded answers: country, river, airport. Source: answers.tsv of the V4, V5, V5b, V5c and grid studies.
+const DATA={
+London:{hi:"लंदन",fr:'Londres',with:'Chicago',none:['United Kingdom','Thames','Heathrow'],swap:['United States','Chicago River',"O'Hare"],push:['United States','Thames','Heathrow'],
+ tip:{push:["Mais Heathrow devance de beaucoup moins la réponse suivante.","But Heathrow's lead over the next answer is much smaller.","लेकिन अगले जवाब के मुक़ाबले Heathrow की बढ़त बहुत कम रह गई।"]}},
+Chicago:{hi:"शिकागो",with:'London',none:['United States','Chicago River',"O'Hare"],swap:['United Kingdom','Thames','Heathrow'],push:['United Kingdom','River Don',"O'Hare"]},
+Glasgow:{hi:"ग्लासगो",with:'Philadelphia',none:['United Kingdom','River Clyde','GLA'],swap:['United States','Schuylkill River','PHL'],push:['United States','Chrysalis River','SEA'],
+ tip:{swap:["La Schuylkill coule aussi à Philadelphie.",'The Schuylkill also flows through Philadelphia.',"Schuylkill नदी फ़िलाडेल्फ़िया से भी गुज़रती है।"],push:["SEA est le code de Seattle, une des villes d'exemple de la poussée.","SEA is Seattle's code, one of the example cities behind the push.","SEA सिएटल का कोड है, जो धक्के के उदाहरण वाले शहरों में से एक है।"]}},
+Philadelphia:{hi:"फ़िलाडेल्फ़िया",fr:'Philadelphie',with:'Glasgow',none:['United States','Delaware River','PHL'],swap:['United Kingdom','River Clyde','GLA'],push:['United Kingdom','River Dee','PHL']},
+Liverpool:{hi:"लिवरपूल",with:'Minneapolis',none:['United Kingdom','River Mersey','LPL'],swap:['USA','Mississippi','MSP'],push:['USA','Charles River','SEA'],
+ tip:{push:["SEA est le code de Seattle et la Charles River coule à Boston, deux villes d'exemple de la poussée.","SEA is Seattle's code and the Charles River flows through Boston, two of the example cities behind the push.","SEA सिएटल का कोड है और Charles River बोस्टन में बहती है। दोनों शहर धक्के के उदाहरणों में से हैं।"]}},
+Minneapolis:{hi:"मिनियापोलिस",with:'Liverpool',none:['USA','Mississippi River','MSP'],swap:['United Kingdom','River Mersey','LPL'],push:['United Kingdom','River of Ayr','MAN'],
+ tip:{push:["MAN est le code de Manchester, une des villes d'exemple de la poussée.","MAN is Manchester's code, one of the example cities behind the push.","MAN मैनचेस्टर का कोड है, जो धक्के के उदाहरण वाले शहरों में से एक है।"]}},
+Newcastle:{hi:"न्यूकैसल",with:'Cincinnati',none:['United Kingdom','Tyne','NCL'],swap:['USA','Ohio River','CVG'],push:['USA','Charles River','BOS'],
+ tip:{push:["BOS et la Charles River, c'est Boston, une des villes d'exemple de la poussée.",'BOS and the Charles River are Boston, one of the example cities behind the push.',"BOS और Charles River, दोनों बोस्टन के हैं, जो धक्के के उदाहरण वाले शहरों में से एक है।"]}},
+Cincinnati:{hi:"सिनसिनाटी",with:'Newcastle',none:['USA','Ohio River','CVG'],swap:['United Kingdom','Tyne','NCL'],push:['United Kingdom','River Mersey','MAN'],
+ tip:{push:["MAN est le code de Manchester, une des villes d'exemple de la poussée.","MAN is Manchester's code, one of the example cities behind the push.","MAN मैनचेस्टर का कोड है, जो धक्के के उदाहरण वाले शहरों में से एक है।"]}}
+};
+const TR={'United Kingdom':['Royaume-Uni','ब्रिटेन'],'United States':['États-Unis','अमेरिका'],USA:['États-Unis','अमेरिका'],Thames:['Tamise','टेम्स']};
+const METHODS={none:['Ne rien changer','Change nothing',"कुछ न बदलें"],swap:['Les remplacer par celles d\'une autre ville','Replace them with another city\'s',"दूसरे शहर के नोट्स लगा दें"],push:["Les pousser vers l'autre pays",'Push them towards the other country',"दूसरे देश की ओर धक्का दें"]};
+const PLATES=[['Pays','Country','देश'],['Rivière','River','नदी'],['Aéroport','Airport','हवाई अड्डा']];
+const root=document.documentElement,$=id=>document.getElementById(id);
+const t=(fr,en,hi)=>`<span class="fr" lang="fr">${fr}</span><span class="en" lang="en">${en}</span><span class="hi" lang="hi">${hi}</span>`;
+const radio=(name,v,label,on)=>`<label><input type="radio" name="${name}" id="${name}-${v}" value="${v}"${on?' checked':''}><span>${label}</span></label>`;
+$('cities').innerHTML=Object.entries(DATA).map(([k,d])=>radio('city',k,t(d.fr||k,k,d.hi),k==='London')).join('');
+$('methods').innerHTML=Object.entries(METHODS).map(([k,m])=>radio('method',k,t(...m),k==='none')).join('');
+const form=$('try');
+const draw=()=>{
+ const c=form.elements.city.value,m=form.elements.method.value,d=DATA[c],p=DATA[d.with];
+ const a=d[m],n=a.filter((x,i)=>x!==d.none[i]).length;
+ $('result').innerHTML=`<h3>${t(d.fr||c,c,d.hi)}</h3><div><img src="img/robot.webp" width="400" height="600" alt=""><dl class="post">`+PLATES.map((plate,i)=>{
+  const ch=a[i]!==d.none[i],[fr,hi]=TR[a[i]]||[a[i],a[i]],v=t(fr,a[i],hi);
+  return `<div${ch?' class="c"':''}><dt>${t(...plate)}</dt><dd>${ch?'≠ ':''}${v}</dd><small>${m==='none'?'&nbsp;':ch?t('a changé','changed',"बदल गया"):t("n'a pas changé",'did not change',"नहीं बदला")}</small></div>`}).join('')+'</dl></div>';
+ $('tip').innerHTML=m==='none'?t("Les réponses de l'IA quand on ne touche à rien.","The AI's answers when nothing is touched.","AI के जवाब, जब कुछ भी न बदला जाए।"):
+  (a[0]===d.none[0]?t("Le pays n'a pas changé.",'The country did not change.',"देश नहीं बदला।"):m==='swap'?t(`Avec les notes sur ${p.fr||d.with}, l'IA répond comme si c'était ${p.fr||d.with}.`,`With its notes about ${d.with}, the AI answers as if this were ${d.with}.`,`${p.hi} वाले नोट्स के साथ AI ऐसे जवाब देता है जैसे यह ${p.hi} हो।`):n===1?t("Seul le pays a changé.",'Only the country changed.',"सिर्फ़ देश बदला।"):t('Le pays a changé, mais pas seulement.','The country changed, but not only the country.',"देश बदला, लेकिन सिर्फ़ देश नहीं।"))+(d.tip&&d.tip[m]?' '+t(...d.tip[m]):'');
+};
+form.addEventListener('change',draw);form.addEventListener('submit',e=>e.preventDefault());draw();
+// Maths side of a panel. The label says what the next press does.
+for(const b of document.querySelectorAll('.flip')){const m=$(b.getAttribute('aria-controls'));b.hidden=false;
+ b.addEventListener('click',()=>{const on=m.hidden;m.hidden=!on;b.setAttribute('aria-expanded',on);b.nextElementSibling.inert=on;b.innerHTML=on?t('Voir le dessin','Show the drawing',"चित्र देखें"):t('Voir les maths','Show the math',"गणित देखें")})}
+const imgs=[...document.querySelectorAll('img[data-en]')].map(i=>[i,i.alt]);
+const TITLE={fr:'Une seule réponse',en:'Just one answer',hi:"सिर्फ़ एक जवाब"};
+const lang=()=>{const h=location.hash.slice(1),l=TITLE[h]?h:navigator.language.slice(0,2).toLowerCase() in TITLE?navigator.language.slice(0,2).toLowerCase():'en';
+ root.dataset.l=root.lang=l;document.title=TITLE[l];
+ for(const [i,fr] of imgs)i.alt=l==='fr'?fr:i.dataset[l]};
+addEventListener('hashchange',lang);lang();
+}
+</script>
+</body>
+</html>
