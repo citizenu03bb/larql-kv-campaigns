@@ -6,6 +6,9 @@ subject's, are replaced or shifted? A ninth study fills in the missing city and 
 combinations, and an earlier exploratory trial, on the model's activations, is included for
 context.
 
+**[Illustrated page for non-specialists](https://citizenu03bb.github.io/larql-kv-campaigns/)**, in
+French, English and Hindi: the experiments told in nine panels. It is a draft, still under review.
+
 **In short**
 
 - Replacing the cached keys and values of the subject alone, in layers 12–23, is enough to
